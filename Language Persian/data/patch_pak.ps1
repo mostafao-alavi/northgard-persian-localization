@@ -21,7 +21,7 @@ function Write-Header($title) {
 
 # 1. Locate Northgard game directory (supports running either directly inside game dir OR inside "Language Persian\" subfolder)
 $GameDir = $null
-$cand1 = $PackageRoot.TrimEnd('\')
+$cand1 = $PackageRoot
 $cand2 = Split-Path -Path $cand1 -Parent
 
 if (Test-Path -LiteralPath (Join-Path $cand1 "res.client.pak")) {
@@ -36,9 +36,10 @@ if (Test-Path -LiteralPath (Join-Path $cand1 "res.client.pak")) {
     exit 1
 }
 
-$PakLive = Join-Path $GameDir "res.client.pak"
-$PakBak  = Join-Path $GameDir "res.client.pak.bak"
-$PakTmp  = Join-Path $GameDir "res.client.pak.tmp"
+$PakLive     = Join-Path $GameDir "res.client.pak"
+$PakBak      = Join-Path $GameDir "res.client.pak.bak"
+$PakTmp      = Join-Path $GameDir "res.client.pak.tmp"
+$LangsTarget = Join-Path $GameDir "langs\Persian"
 
 # 2. Ensure Northgard is NOT running
 $running = Get-Process -Name "Northgard" -ErrorAction SilentlyContinue
@@ -52,6 +53,10 @@ if ($running) {
 if ($Mode -eq "uninstall") {
     Write-Header "Northgard Persian Localization - Restore Original"
     Write-Host "Game folder: $GameDir"
+    if (Test-Path -LiteralPath $LangsTarget) {
+        Write-Host "Removing custom language folder: langs\Persian..." -ForegroundColor Yellow
+        Remove-Item -LiteralPath $LangsTarget -Recurse -Force
+    }
     if (-not (Test-Path -LiteralPath $PakBak)) {
         Write-Host "[ERROR] Backup file 'res.client.pak.bak' was not found!" -ForegroundColor Red
         exit 1
@@ -66,12 +71,13 @@ if ($Mode -eq "uninstall") {
 }
 
 # 4. Install mode
-Write-Header "Northgard Persian Localization Installer (Turkish Slot)"
+Write-Header "Northgard Persian Localization Installer (v1.1.0 - Standalone 'Persian')"
 Write-Host "Game folder: $GameDir"
 
-$PayloadDir = Join-Path $PackageRoot "data\files"
-if (-not (Test-Path -LiteralPath $PayloadDir)) {
-    Write-Host "[ERROR] Payload folder missing: $PayloadDir" -ForegroundColor Red
+$FontsDir = Join-Path $PackageRoot "data\fonts"
+$LangsSrc = Join-Path $PackageRoot "data\langs\Persian"
+if (-not (Test-Path -LiteralPath $FontsDir) -or -not (Test-Path -LiteralPath $LangsSrc)) {
+    Write-Host "[ERROR] Payload folders missing under: $PackageRoot\data" -ForegroundColor Red
     Write-Host "Please make sure you extracted the ENTIRE 'Language Persian.zip' archive before running." -ForegroundColor Yellow
     exit 1
 }
@@ -88,9 +94,9 @@ if ($driveInfo.AvailableFreeSpace -lt $needBytes) {
     exit 1
 }
 
-# Create original backup if not present
+# Step 1: Create original backup if not present
 if (-not (Test-Path -LiteralPath $PakBak)) {
-    Write-Host "[1/3] Creating original backup: res.client.pak.bak (~$([Math]::Round($pakSize/1GB, 2)) GB)..." -ForegroundColor Yellow
+    Write-Host "[1/4] Creating original backup: res.client.pak.bak (~$([Math]::Round($pakSize/1GB, 2)) GB)..." -ForegroundColor Yellow
     Copy-Item -LiteralPath $PakLive -Destination $PakBak -Force
     $bakSz = (Get-Item -LiteralPath $PakBak).Length
     if ($bakSz -ne $pakSize) {
@@ -99,10 +105,17 @@ if (-not (Test-Path -LiteralPath $PakBak)) {
     }
     Write-Host "      Backup created cleanly." -ForegroundColor Green
 } else {
-    Write-Host "[1/3] Existing backup found (res.client.pak.bak) - keeping original backup untouched." -ForegroundColor Green
+    Write-Host "[1/4] Existing backup found (res.client.pak.bak) - keeping original backup untouched." -ForegroundColor Green
 }
 
-# Compile fast inline C# Heaps PAK patcher (zero external dependencies, uses built-in .NET Framework)
+# Step 2: Install standalone custom language folder `langs\Persian\` (English, Turkish, and all other languages stay 100% untouched!)
+Write-Host "[2/4] Installing standalone language folder: langs\Persian..." -ForegroundColor Yellow
+New-Item -ItemType Directory -Path $LangsTarget -Force | Out-Null
+Copy-Item -LiteralPath (Join-Path $LangsSrc "texts.xml") -Destination (Join-Path $LangsTarget "texts.xml") -Force
+Copy-Item -LiteralPath (Join-Path $LangsSrc "export.xml") -Destination (Join-Path $LangsTarget "export.xml") -Force
+Write-Host "      Copied texts.xml and export.xml into langs\Persian." -ForegroundColor Green
+
+# Compile fast inline C# Heaps PAK patcher (patches ONLY the 32 Persian font files into res.client.pak!)
 $csharpCode = @"
 using System;
 using System.Collections.Generic;
@@ -213,7 +226,6 @@ public class HeapsPakPatcher
 
     public static void PatchAndVerify(string srcPakPath, string payloadDir, string tmpOutPath)
     {
-        // Load all payload files
         Dictionary<string, byte[]> replacements = new Dictionary<string, byte[]>(StringComparer.Ordinal);
         string normPayload = Path.GetFullPath(payloadDir).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
         foreach (string file in Directory.GetFiles(normPayload, "*", SearchOption.AllDirectories))
@@ -221,7 +233,7 @@ public class HeapsPakPatcher
             string rel = file.Substring(normPayload.Length + 1).Replace('\\', '/');
             replacements[rel] = File.ReadAllBytes(file);
         }
-        Console.WriteLine("      Loaded " + replacements.Count + " localization & font files.");
+        Console.WriteLine("      Loaded " + replacements.Count + " Persian font files.");
 
         byte ver;
         uint origDataOffset;
@@ -267,7 +279,7 @@ public class HeapsPakPatcher
             }
 
             if (matched != replacements.Count)
-                throw new InvalidDataException("Expected to match " + replacements.Count + " files in res.client.pak, but only matched " + matched + ". Game version may be incompatible.");
+                throw new InvalidDataException("Expected to match " + replacements.Count + " font files in res.client.pak, but matched " + matched + ".");
 
             byte[] treeBytes;
             using (MemoryStream ms = new MemoryStream())
@@ -281,7 +293,7 @@ public class HeapsPakPatcher
             uint newDataOffset = (uint)(12 + treeBytes.Length + 4);
             uint newDataSize = (uint)curPos;
 
-            Console.WriteLine("      Patching " + allFiles.Count + " entries (" + matched + " replaced)...");
+            Console.WriteLine("      Patching " + allFiles.Count + " entries (" + matched + " Persian font files replaced)...");
             byte[] buf = new byte[4 * 1024 * 1024];
             long writtenData = 0;
             int lastPct = -1;
@@ -331,8 +343,7 @@ public class HeapsPakPatcher
             }
         }
 
-        // Built-in post-write verification!
-        Console.WriteLine("[3/3] Verifying patched archive integrity & Adler-32 checksums...");
+        Console.WriteLine("[4/4] Verifying patched archive integrity & Adler-32 checksums...");
         using (FileStream vf = new FileStream(tmpOutPath, FileMode.Open, FileAccess.Read, FileShare.Read))
         using (BinaryReader vbr = new BinaryReader(vf, Encoding.UTF8, true))
         {
@@ -367,17 +378,17 @@ public class HeapsPakPatcher
             }
             if (verified != replacements.Count)
                 throw new InvalidDataException("Verification failed: replaced file count mismatch.");
-            Console.WriteLine("      Verified " + vfiles.Count + " total entries & " + verified + " patched files OK!");
+            Console.WriteLine("      Verified " + vfiles.Count + " total entries & " + verified + " font files OK!");
         }
     }
 }
 "@
 
-Write-Host "[2/3] Patching res.client.pak with Persian localization & fonts..." -ForegroundColor Yellow
+Write-Host "[3/4] Installing Persian Vazirmatn bitmap & SDF fonts into res.client.pak..." -ForegroundColor Yellow
 Add-Type -TypeDefinition $csharpCode -Language CSharp
 
 try {
-    [HeapsPakPatcher]::PatchAndVerify($PakBak, $PayloadDir, $PakTmp)
+    [HeapsPakPatcher]::PatchAndVerify($PakBak, $FontsDir, $PakTmp)
     Move-Item -LiteralPath $PakTmp -Destination $PakLive -Force
 } catch {
     if (Test-Path -LiteralPath $PakTmp) {
@@ -396,8 +407,8 @@ Write-Host "============================================================" -Foreg
 Write-Host ""
 Write-Host "  How to enable Persian in-game:" -ForegroundColor White
 Write-Host "    1. Launch the game (EOSAuthLauncher.exe or Northgard.exe)." -ForegroundColor Cyan
-Write-Host "    2. Go to: Options -> General -> Language -> select 'Turkce' (Turkish)." -ForegroundColor Cyan
-Write-Host "    3. Enjoy! English remains 100% original if you ever want to switch back." -ForegroundColor Gray
+Write-Host "    2. Go to: Options -> General -> Language -> select 'Persian' (at the bottom)." -ForegroundColor Cyan
+Write-Host "    3. Enjoy! English, Turkish, and all other official languages stay 100% untouched." -ForegroundColor Gray
 Write-Host ""
 Write-Host "  To uninstall later, run: Uninstall_Restore_Original.bat" -ForegroundColor Gray
 Write-Host ""

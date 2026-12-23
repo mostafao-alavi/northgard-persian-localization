@@ -1,4 +1,4 @@
-<cdb project="Northgard" version="88" lang="tr" date="2025-12-04 11:29:17" revision="42942" softwareVersion="2">
+<cdb project="Northgard" version="88" lang="fa" date="2025-12-04 11:29:17" revision="42942" softwareVersion="2">
     <sheet name="tech">
         <Lumber>
             <name>ﺰﯿﺗ ﯼﺎﻫﺮﺒﺗ</name>
@@ -16705,22 +16705,22 @@
     </sheet>
     <sheet name="input">
         <PanCameraUp>
-            <name>Move Camera Up</name>
+            <name>ﻻﺎﺑ ﻪﺑ ﻦﯿﺑﺭﻭﺩ ﺖﮐﺮﺣ</name>
         </PanCameraUp>
         <PanCameraDown>
-            <name>Move Camera Down</name>
+            <name>ﻦﯿﯾﺎﭘ ﻪﺑ ﻦﯿﺑﺭﻭﺩ ﺖﮐﺮﺣ</name>
         </PanCameraDown>
         <PanCameraLeft>
-            <name>Move Camera Left</name>
+            <name>ﭗﭼ ﻪﺑ ﻦﯿﺑﺭﻭﺩ ﺖﮐﺮﺣ</name>
         </PanCameraLeft>
         <PanCameraRight>
-            <name>Move Camera Right</name>
+            <name>ﺖﺳﺍﺭ ﻪﺑ ﻦﯿﺑﺭﻭﺩ ﺖﮐﺮﺣ</name>
         </PanCameraRight>
         <GoToTownhall>
-            <name>Return to Town Hall</name>
+            <name>ﺮﻬﺷ ﺭﻻﺎﺗ ﻪﺑ ﺖﺸﮔﺯﺎﺑ</name>
         </GoToTownhall>
         <ToggleFullscreen>
-            <name>Toggle Fullscreen</name>
+            <name>ﻪﺤﻔﺻﻡﺎﻤﺗ ﺖﻟﺎﺣ ﺮﯿﯿﻐﺗ</name>
         </ToggleFullscreen>
         <BuildingWindow>
             <name>ﺯﺎﺳﻭﺖﺧﺎﺳ</name>
@@ -16735,260 +16735,260 @@
             <name>(Military Paths) ﯽﻣﺎﻈﻧ ﯼﺎﻫﺮﯿﺴﻣ</name>
         </MilitaryPath>
         <ClanSpecialWindow>
-            <name>Clan Special Window</name>
+            <name>ﻪﻠﯿﺒﻗ ﻩﮋﯾﻭ ﻩﺮﺠﻨﭘ</name>
         </ClanSpecialWindow>
         <Diplomacy>
             <name>ﯽﺳﺎﻤﻠﭙﯾﺩ</name>
         </Diplomacy>
         <SelectWarband>
-            <name>Select Warband</name>
+            <name>ﻥﺎﯾﻮﺠﮕﻨﺟ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </SelectWarband>
         <SelectWarbandAlt>
-            <name>Select Warband Without Militia</name>
+            <name>ﻥﺎﯿﻣﺎﻈﻧﻪﺒﺷ ﻥﻭﺪﺑ ﻥﺎﯾﻮﺠﮕﻨﺟ ﺏﺎﺨﺘﻧﺍ</name>
         </SelectWarbandAlt>
         <SelectIdleWorkers>
-            <name>Select Idle Workers</name>
+            <name>ﺭﺎﮑﯿﺑ ﻥﺍﺮﮔﺭﺎﮐ ﺏﺎﺨﺘﻧﺍ</name>
         </SelectIdleWorkers>
         <SelectVillagers>
-            <name>Select All Villagers</name>
+            <name>ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ﻪﻤﻫ ﺏﺎﺨﺘﻧﺍ</name>
         </SelectVillagers>
         <SelectScouts>
-            <name>Select All Scouts</name>
+            <name>ﺎﻫﻥﺎﺑﻩﺪﯾﺩ ﻪﻤﻫ ﺏﺎﺨﺘﻧﺍ</name>
         </SelectScouts>
         <SelectCycle>
-            <name>Select next of same type</name>
+            <name>ﻉﻮﻧ ﻦﯿﻤﻫ ﺯﺍ ﯼﺪﻌﺑ ﺪﺣﺍﻭ ﺏﺎﺨﺘﻧﺍ</name>
         </SelectCycle>
         <AddUnit>
-            <name>Add / remove units from selection</name>
-            <desc>Pressing this when selecting units in any way will make them join or leave the selected group</desc>
+            <name>ﺏﺎﺨﺘﻧﺍ ﺯﺍ ﺎﻫﺪﺣﺍﻭ ﻑﺬﺣ / ﻥﺩﻭﺰﻓﺍ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﺩﻮﺷﯽﻣ ﺚﻋﺎﺑ ﺎﻫﺪﺣﺍﻭ ﺏﺎﺨﺘﻧﺍ ﻡﺎﮕﻨﻫ ﺪﯿﻠﮐ ﻦﯾﺍ ﻥﺩﺮﺸﻓ<br/>.ﺪﻧﻮﺷ ﻑﺬﺣ ﻥﺁ ﺯﺍ ﺎﯾ ﻪﻓﺎﺿﺍ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻩﻭﺮﮔ ﻪﺑ&lt;/p&gt;</desc>
         </AddUnit>
         <FlipBuilding>
             <name>ﻥﺎﻤﺘﺧﺎﺳ ﻥﺪﻧﺎﺧﺮﭼ</name>
         </FlipBuilding>
         <SplitUnit>
-            <name>Single Unit Order</name>
-            <desc>Only one unit from the selection group will respond to your order</desc>
+            <name>ﯽﮑﺗ ﺪﺣﺍﻭ ﮏﯾ ﻪﺑ ﺭﻮﺘﺳﺩ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﺎﻤﺷ ﺭﻮﺘﺳﺩ ﻪﺑ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻩﻭﺮﮔ ﺯﺍ ﺪﺣﺍﻭ ﮏﯾ ﻂﻘﻓ<br/>.ﺪﻨﮐﯽﻣ ﻞﻤﻋ&lt;/p&gt;</desc>
         </SplitUnit>
         <CancelOrder>
-            <name>Cancel Order</name>
+            <name>ﺭﻮﺘﺳﺩ ﻮﻐﻟ</name>
         </CancelOrder>
         <Ability1>
-            <name>Use first ability</name>
-            <desc>Use the first ability of the selection</desc>
+            <name>ﻝﻭﺍ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﻥﺎﻤﺘﺧﺎﺳ ﺎﯾ ﺪﺣﺍﻭ ﻝﻭﺍ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ<br/>ﻩﺪﺷﺏﺎﺨﺘﻧﺍ&lt;/p&gt;</desc>
         </Ability1>
         <Ability2>
-            <name>Use second ability</name>
-            <desc>Use the second ability of the selection</desc>
+            <name>ﻡﻭﺩ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﻥﺎﻤﺘﺧﺎﺳ ﺎﯾ ﺪﺣﺍﻭ ﻡﻭﺩ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ<br/>ﻩﺪﺷﺏﺎﺨﺘﻧﺍ&lt;/p&gt;</desc>
         </Ability2>
         <Ability3>
-            <name>Use third ability</name>
-            <desc>Use the third ability of the selection</desc>
+            <name>ﻡﻮﺳ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﻥﺎﻤﺘﺧﺎﺳ ﺎﯾ ﺪﺣﺍﻭ ﻡﻮﺳ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ<br/>ﻩﺪﺷﺏﺎﺨﺘﻧﺍ&lt;/p&gt;</desc>
         </Ability3>
         <Ability4>
-            <name>Use fourth ability</name>
-            <desc>Use the fourth ability of the selection</desc>
+            <name>ﻡﺭﺎﻬﭼ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﻥﺎﻤﺘﺧﺎﺳ ﺎﯾ ﺪﺣﺍﻭ ﻡﺭﺎﻬﭼ ﺕﺭﺎﻬﻣ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ<br/>ﻩﺪﺷﺏﺎﺨﺘﻧﺍ&lt;/p&gt;</desc>
         </Ability4>
         <MinimapDisplay>
-            <name>Minimap Display Type</name>
+            <name>ﮏﭼﻮﮐ ﻪﺸﻘﻧ ﺶﯾﺎﻤﻧ ﻉﻮﻧ</name>
         </MinimapDisplay>
         <WorldInfos>
-            <name>Show World Info</name>
+            <name>ﻥﺎﻬﺟ ﺕﺎﻋﻼﻃﺍ ﺶﯾﺎﻤﻧ</name>
         </WorldInfos>
         <GoToNotification>
-            <name>View Notification</name>
+            <name>ﻥﻼﻋﺍ ﻩﺪﻫﺎﺸﻣ</name>
         </GoToNotification>
         <PingMap>
-            <name>Map Ping (Team)</name>
+            <name>(ﯽﻤﯿﺗ) ﻪﺸﻘﻧ ﯼﻭﺭ ﮓﻨﯿﭘ</name>
         </PingMap>
         <Pause>
-            <name>Pause</name>
+            <name>ﯼﺯﺎﺑ ﻒﻗﻮﺗ</name>
         </Pause>
         <ChatFocus>
-            <name>Chat</name>
+            <name>(ﺖﭼ) ﻮﮕﺘﻔﮔ</name>
         </ChatFocus>
         <ControlGroup1>
-            <name>Select control group 1</name>
-            <desc>Select all the units or building that are parts of the control group.</desc>
+            <name>1 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﻦﯾﺍ ﻮﻀﻋ ﻪﮐ ﯽﯾﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﺎﯾ ﺎﻫﺪﺣﺍﻭ ﻡﺎﻤﺗ ﺏﺎﺨﺘﻧﺍ<br/>.ﺪﻨﺘﺴﻫ ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ&lt;/p&gt;</desc>
         </ControlGroup1>
         <ControlGroup2>
-            <name>Select control group 2</name>
+            <name>2 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup2>
         <ControlGroup3>
-            <name>Select control group 3</name>
+            <name>3 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup3>
         <ControlGroup4>
-            <name>Select control group 4</name>
+            <name>4 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup4>
         <ControlGroup5>
-            <name>Select control group 5</name>
+            <name>5 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup5>
         <ControlGroup6>
-            <name>Select control group 6</name>
+            <name>6 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup6>
         <ControlGroup7>
-            <name>Select control group 7</name>
+            <name>7 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup7>
         <ControlGroup8>
-            <name>Select control group 8</name>
+            <name>8 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup8>
         <ControlGroup9>
-            <name>Select control group 9</name>
+            <name>9 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup9>
         <ControlGroup10>
-            <name>Select control group 10</name>
+            <name>10 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺏﺎﺨﺘﻧﺍ</name>
         </ControlGroup10>
         <CreateControlGroup1>
-            <name>Create control group 1</name>
-            <desc>Create a control group with all the selected units or building.</desc>
+            <name>1 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﺎﯾ ﺎﻫﺪﺣﺍﻭ ﻡﺎﻤﺗ ﺎﺑ ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﮏﯾ ﺖﺧﺎﺳ<br/>.ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ&lt;/p&gt;</desc>
         </CreateControlGroup1>
         <CreateControlGroup2>
-            <name>Create control group 2</name>
+            <name>2 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup2>
         <CreateControlGroup3>
-            <name>Create control group 3</name>
+            <name>3 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup3>
         <CreateControlGroup4>
-            <name>Create control group 4</name>
+            <name>4 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup4>
         <CreateControlGroup5>
-            <name>Create control group 5</name>
+            <name>5 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup5>
         <CreateControlGroup6>
-            <name>Create control group 6</name>
+            <name>6 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup6>
         <CreateControlGroup7>
-            <name>Create control group 7</name>
+            <name>7 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup7>
         <CreateControlGroup8>
-            <name>Create control group 8</name>
+            <name>8 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup8>
         <CreateControlGroup9>
-            <name>Create control group 9</name>
+            <name>9 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup9>
         <CreateControlGroup10>
-            <name>Create control group 10</name>
+            <name>10 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺖﺧﺎﺳ</name>
         </CreateControlGroup10>
         <RemoveFromControlGroup1>
-            <name>Remove from control group 1</name>
+            <name>1 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup1>
         <RemoveFromControlGroup2>
-            <name>Remove from control group 2</name>
+            <name>2 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup2>
         <RemoveFromControlGroup3>
-            <name>Remove from control group 3</name>
+            <name>3 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup3>
         <RemoveFromControlGroup4>
-            <name>Remove from control group 4</name>
+            <name>4 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup4>
         <RemoveFromControlGroup5>
-            <name>Remove from control group 5</name>
+            <name>5 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup5>
         <RemoveFromControlGroup6>
-            <name>Remove from control group 6</name>
+            <name>6 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup6>
         <RemoveFromControlGroup7>
-            <name>Remove from control group 7</name>
+            <name>7 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup7>
         <RemoveFromControlGroup8>
-            <name>Remove from control group 8</name>
+            <name>8 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup8>
         <RemoveFromControlGroup9>
-            <name>Remove from control group 9</name>
+            <name>9 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup9>
         <RemoveFromControlGroup10>
-            <name>Remove from control group 10</name>
+            <name>10 ﯽﻟﺮﺘﻨﮐ ﻩﻭﺮﮔ ﺯﺍ ﻑﺬﺣ</name>
         </RemoveFromControlGroup10>
         <CycleLookUp1>
-            <name>Cycle through objects 1</name>
+            <name>1 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp1>
         <CycleLookUp2>
-            <name>Cycle through objects 2</name>
+            <name>2 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp2>
         <CycleLookUp3>
-            <name>Cycle through objects 3</name>
+            <name>3 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp3>
         <CycleLookUp4>
-            <name>Cycle through objects 4</name>
+            <name>4 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp4>
         <CycleLookUp5>
-            <name>Cycle through objects 5</name>
+            <name>5 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp5>
         <CycleLookUp6>
-            <name>Cycle through objects 6</name>
+            <name>6 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp6>
         <CycleLookUp7>
-            <name>Cycle through objects 7</name>
+            <name>7 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp7>
         <CycleLookUp8>
-            <name>Cycle through objects 8</name>
+            <name>8 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp8>
         <CycleLookUp9>
-            <name>Cycle through objects 9</name>
+            <name>9 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp9>
         <CycleLookUp10>
-            <name>Cycle through objects 10</name>
+            <name>10 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﯼﺎﯿﺷﺍ ﻦﯿﺑ ﺶﺧﺮﭼ</name>
         </CycleLookUp10>
         <CreateLookUp1>
-            <name>Create lookup 1</name>
-            <desc>Create a lookup using the type of the selected unit or building.</desc>
+            <name>1 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﺎﯾ ﺪﺣﺍﻭ ﻉﻮﻧ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﮏﯾ ﺖﺧﺎﺳ<br/>.ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻥﺎﻤﺘﺧﺎﺳ&lt;/p&gt;</desc>
         </CreateLookUp1>
         <CreateLookUp2>
-            <name>Create lookup 2</name>
+            <name>2 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp2>
         <CreateLookUp3>
-            <name>Create lookup 3</name>
+            <name>3 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp3>
         <CreateLookUp4>
-            <name>Create lookup 4</name>
+            <name>4 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp4>
         <CreateLookUp5>
-            <name>Create lookup 5</name>
+            <name>5 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp5>
         <CreateLookUp6>
-            <name>Create lookup 6</name>
+            <name>6 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp6>
         <CreateLookUp7>
-            <name>Create lookup 7</name>
+            <name>7 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp7>
         <CreateLookUp8>
-            <name>Create lookup 8</name>
+            <name>8 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp8>
         <CreateLookUp9>
-            <name>Create lookup 9</name>
+            <name>9 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp9>
         <CreateLookUp10>
-            <name>Create lookup 10</name>
+            <name>10 ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateLookUp10>
         <CreateOwnedLookUp1>
-            <name>Create lookup by owner 1</name>
-            <desc>Create a lookup using the type of the selected unit or building owned by its player.</desc>
+            <name>1 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
+            <desc>&lt;p align="multiline-right"&gt;ﺎﯾ ﺪﺣﺍﻭ ﻉﻮﻧ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﮏﯾ ﺖﺧﺎﺳ<br/>.ﻥﺁ ﻦﮑﯾﺯﺎﺑ ﻪﺑ ﻖﻠﻌﺘﻣ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻥﺎﻤﺘﺧﺎﺳ&lt;/p&gt;</desc>
         </CreateOwnedLookUp1>
         <CreateOwnedLookUp2>
-            <name>Create lookup by owner 2</name>
+            <name>2 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp2>
         <CreateOwnedLookUp3>
-            <name>Create lookup by owner 3</name>
+            <name>3 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp3>
         <CreateOwnedLookUp4>
-            <name>Create lookup by owner 4</name>
+            <name>4 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp4>
         <CreateOwnedLookUp5>
-            <name>Create lookup by owner 5</name>
+            <name>5 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp5>
         <CreateOwnedLookUp6>
-            <name>Create lookup by owner 6</name>
+            <name>6 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp6>
         <CreateOwnedLookUp7>
-            <name>Create lookup by owner 7</name>
+            <name>7 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp7>
         <CreateOwnedLookUp8>
-            <name>Create lookup by owner 8</name>
+            <name>8 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp8>
         <CreateOwnedLookUp9>
-            <name>Create lookup by owner 9</name>
+            <name>9 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp9>
         <CreateOwnedLookUp10>
-            <name>Create lookup by owner 10</name>
+            <name>10 ﮏﻟﺎﻣ ﺱﺎﺳﺍ ﺮﺑ ﻊﯾﺮﺳ ﯼﻮﺠﺘﺴﺟ ﺖﺧﺎﺳ</name>
         </CreateOwnedLookUp10>
     </sheet>
     <sheet name="settings">
