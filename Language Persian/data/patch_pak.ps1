@@ -4,7 +4,9 @@ param(
     [string]$Mode,
 
     [Parameter(Mandatory=$true)]
-    [string]$PackageRoot
+    [string]$PackageRoot,
+
+    [string]$TargetGameDir = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -24,7 +26,9 @@ $GameDir = $null
 $cand1 = $PackageRoot
 $cand2 = Split-Path -Path $cand1 -Parent
 
-if (Test-Path -LiteralPath (Join-Path $cand1 "res.client.pak")) {
+if ($TargetGameDir -and (Test-Path -LiteralPath (Join-Path $TargetGameDir "res.client.pak"))) {
+    $GameDir = $TargetGameDir
+} elseif (Test-Path -LiteralPath (Join-Path $cand1 "res.client.pak")) {
     $GameDir = $cand1
 } elseif ($cand2 -and (Test-Path -LiteralPath (Join-Path $cand2 "res.client.pak"))) {
     $GameDir = $cand2
@@ -71,13 +75,12 @@ if ($Mode -eq "uninstall") {
 }
 
 # 4. Install mode
-Write-Header "Northgard Persian Localization Installer (v1.1.0 - Standalone 'Persian')"
+Write-Header "Northgard Persian Localization Installer (v1.2.0 - 100% Complete)"
 Write-Host "Game folder: $GameDir"
 
-$FontsDir = Join-Path $PackageRoot "data\fonts"
-$LangsSrc = Join-Path $PackageRoot "data\langs\Persian"
-if (-not (Test-Path -LiteralPath $FontsDir) -or -not (Test-Path -LiteralPath $LangsSrc)) {
-    Write-Host "[ERROR] Payload folders missing under: $PackageRoot\data" -ForegroundColor Red
+$PayloadDir = Join-Path $PackageRoot "data\files"
+if (-not (Test-Path -LiteralPath $PayloadDir)) {
+    Write-Host "[ERROR] Payload folder missing: $PayloadDir" -ForegroundColor Red
     Write-Host "Please make sure you extracted the ENTIRE 'Language Persian.zip' archive before running." -ForegroundColor Yellow
     exit 1
 }
@@ -108,12 +111,14 @@ if (-not (Test-Path -LiteralPath $PakBak)) {
     Write-Host "[1/4] Existing backup found (res.client.pak.bak) - keeping original backup untouched." -ForegroundColor Green
 }
 
-# Step 2: Install standalone custom language folder `langs\Persian\` (English, Turkish, and all other languages stay 100% untouched!)
-Write-Host "[2/4] Installing standalone language folder: langs\Persian..." -ForegroundColor Yellow
-New-Item -ItemType Directory -Path $LangsTarget -Force | Out-Null
-Copy-Item -LiteralPath (Join-Path $LangsSrc "texts.xml") -Destination (Join-Path $LangsTarget "texts.xml") -Force
-Copy-Item -LiteralPath (Join-Path $LangsSrc "export.xml") -Destination (Join-Path $LangsTarget "export.xml") -Force
-Write-Host "      Copied texts.xml and export.xml into langs\Persian." -ForegroundColor Green
+# Step 2: Clean up any legacy langs\Persian folder (Northgard v4.0.2 ignores export.xml in langs/, so full PAK slot is used)
+if (Test-Path -LiteralPath $LangsTarget) {
+    Write-Host "[2/3] Removing legacy langs\Persian folder so no partial language entry remains..." -ForegroundColor Yellow
+    Remove-Item -LiteralPath $LangsTarget -Recurse -Force
+    Write-Host "      Cleaned up langs\Persian." -ForegroundColor Green
+} else {
+    Write-Host "[2/3] Clean language state verified." -ForegroundColor Green
+}
 
 # Compile fast inline C# Heaps PAK patcher (patches ONLY the 32 Persian font files into res.client.pak!)
 $csharpCode = @"
@@ -378,17 +383,17 @@ public class HeapsPakPatcher
             }
             if (verified != replacements.Count)
                 throw new InvalidDataException("Verification failed: replaced file count mismatch.");
-            Console.WriteLine("      Verified " + vfiles.Count + " total entries & " + verified + " font files OK!");
+            Console.WriteLine("      Verified " + vfiles.Count + " total entries & " + verified + " patched files OK!");
         }
     }
 }
 "@
 
-Write-Host "[3/4] Installing Persian Vazirmatn bitmap & SDF fonts into res.client.pak..." -ForegroundColor Yellow
+Write-Host "[3/3] Patching Persian fonts + complete localization (11,067 strings) into res.client.pak..." -ForegroundColor Yellow
 Add-Type -TypeDefinition $csharpCode -Language CSharp
 
 try {
-    [HeapsPakPatcher]::PatchAndVerify($PakBak, $FontsDir, $PakTmp)
+    [HeapsPakPatcher]::PatchAndVerify($PakBak, $PayloadDir, $PakTmp)
     Move-Item -LiteralPath $PakTmp -Destination $PakLive -Force
 } catch {
     if (Test-Path -LiteralPath $PakTmp) {
@@ -407,8 +412,9 @@ Write-Host "============================================================" -Foreg
 Write-Host ""
 Write-Host "  How to enable Persian in-game:" -ForegroundColor White
 Write-Host "    1. Launch the game (EOSAuthLauncher.exe or Northgard.exe)." -ForegroundColor Cyan
-Write-Host "    2. Go to: Options -> General -> Language -> select 'Persian' (at the bottom)." -ForegroundColor Cyan
-Write-Host "    3. Enjoy! English, Turkish, and all other official languages stay 100% untouched." -ForegroundColor Gray
+Write-Host "    2. Go to: Options -> General -> Language -> select 'Turkce' (Turkish)." -ForegroundColor Cyan
+Write-Host "    3. Enjoy 100% Persian (Clans, Lore Tree, Story Mode, Conquest, Bifrost, Achievements)!" -ForegroundColor Green
+Write-Host "       English and all other official languages stay 100% untouched." -ForegroundColor Gray
 Write-Host ""
 Write-Host "  To uninstall later, run: Uninstall_Restore_Original.bat" -ForegroundColor Gray
 Write-Host ""

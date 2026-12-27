@@ -1,4 +1,4 @@
-<texts project="Northgard" version="88" lang="fa" date="2025-12-04 11:29:31" revision="42942" softwareVersion="2">
+<texts project="Northgard" version="88" lang="tr" date="2025-12-04 11:29:31" revision="42942" softwareVersion="2">
     <g id="clan">
         <g id="dragon">
             <t id="captured_units">ﻩﺪﺷﺮﯿﺳﺍ ﯼﺎﻫﻭﺮﯿﻧ</t>
@@ -74,12 +74,12 @@
             <t id="ongoing_ignite">ﺍﺮﺟﺍ ﻝﺎﺣ ﺭﺩ [Ignite]</t>
         </g>
     </g>
-    <t id="ia_names">Arvid|Asger|Audun|Balder|Bard|Bjorn|Brandt|Canute|Colby|Corey|Einar|Eirik|Erling|Fiske|Floki|Frey|Garth|Gunnar|Halstein|Haxe|Holger|Ivar|Jerrik|Keld|Knud|Lamont|Leif|Olaf|Olsen|Stein|Sven|Thorsen|Torvalds|Hindaorf|Brynhild|Freydis|Gunnhild|Ranveig|Siv|Torunn|Vigdis|Harald|Magnus|Ulf</t>
-    <t id="men_names">Diarf|Gils|Thorvid|Ref|Hreidar|Rodmar|Jarn|Jarnseggid|Balli|Aron|Asgaut|Agram|Valandr|Sebashdian|Orrin|Brihoc|Broddi|Gardi|Ingimar|Bui|Thorlak|Arn|Bragi|Frodi|Floki|Ordr|Thorson|Slothi|Gnuppi|Suit|Wary|Ottar|Iarung|Iarund|Kalf|Throst|Ingi|Erp|Saxi|Valgard|Hreitar|Hallmund|Alfgeir|Solvi|Sigvhat|Gudvaer|Vandil|Snajbjorn|Thorred|Aslak|Arni|Ketil|Ingemar|Engil|Jomar|Anund|Thidrik|Geiterik|Haf|Bretakollr|Beinir|Steinhoff|Bjarko|Kori|Guthork|Skegg|Skopti|Sigfus|Bersi|Ham|Audun|Hrilfa|Arnvild|Arnid|Gudrod|Snorri|Ainrif|Ragnar|Veleif|Iric|Ongul|Hjord|Sighaerd|Audbjorn|Gamli|Thjodsoff|Sigehelm|Geirmund|Grimolf|Sigfast|Iorth|Skuli|Rodmar|Lopt|Bragi|Gaethir|Gunnleif|Orok|Orokia|Kaetilfast|Sigeferst|Hoskuld|Mursi|Thorberg|Odinkar|Styr|Olae|Grimolf|Grim|Gaut|Grimlof|Thorgauf|Skopti|Oybiorn|Bork|Ingvar|Skuld|Kotkell|Sketill|Knutr|Steinktill|Frodi|Bard|Orn|Käre|Osvald|Ivar|Alvi|Lodin|Geri|Bjarni|Kveldulf|Auti|Koptmann|Skuff|Thorfst|Hagi|Haeng|Guthere|Vekel|Orest|Mord|Ulfik|Gils|Alti|Steintor|Firthgeist|Vigbjorg|Torsten|Fugr|Krout|Nikhu|Hemak|Sakkam</t>
-    <t id="women_names">Asa|Ormhild|Jodis|Gyrid|Gaeielaug|Jolfrid|Flokser|Ranveig|Ljufu|Thorve|Torgärd|Jarngerd|Hungerd|Ginnlaug|Freydis|Arnkalta|Gudney|Asny|Salbjorg|Gudfrid|Tofa|Frida|Hallberta|Yri|Asa|Thora|Bothild|Melkorka|Aestrid|Siv|Liv|Borgild|Dotta|Skulk|Hallbera|Gunnvar|Meid|Hilde|Freygerd|Gerrid|Odindis|Oddbjord|Ragneid|Estrid|Hrefna|Malkorka|Saeunn|Ashild|Grelod|Turid|Gudny|Svala|Sala|Ragnhild|Thras|Thrasla|Inga|Vigdis|Kadlin|Luda|Luta|Lusa|Lura|Geirny|Isgerd|Inga|Tonna|Ingunn|Brynhild|Svanhild|Vigdis|Herkja|Gyrd|Gyrid|Geirny|Shaton|Gro|Olof|Ingegärd|Hervar|Hervor|Frifgerd|Fridgard|Fridal|Fridoh|Toffa|Freide|Frideburg|Osk|Oskmaer|Oski|Oska|Oskku|Malthilda|Matild|Herkja|Drifa|Asfrida|Inggrid|Ingridd|Asfny|Steinnun|Steinunn|Ingeltore|Abi|Abbi|Abbnis|Abisth|Holmfrid|Yri|Jofrid|Nodbiorg|Nibdjorg|Gudny|Gubny</t>
-    <t id="carolingian_ia_names">Adelaïde|Alienor|Rotrude|Berthe|Gisele|Fastrade|Ermentrude|Judith|Galswinthe|Otton|Pepin|Louis|Charles|Robert|Hugues|Alain|Richard|Herbert|Arnoul</t>
-    <t id="carolingian_men_names">Alaric|Ambroise|Sigebert|Gontran|Childeric|Theodebert|Sulpice|Eusebe|Odoacre|Avit|Yrieix|Florentin|Adalberon|Hilperic|Baudemer|Bertheric|Charibert|Gaïlen|Gondebald|Grimoald|Dagon|Chlodion</t>
-    <t id="carolingian_women_names">Clotilde|Brunehaut|Fredegonde|Alboin|Cividale|Benevent|Spolète|Artaud|Roccolene|Alpaïde|Amalia|Arnegonde|Basine|Clotilde|Goïswinthe|Leocadie|Venerande|Plectrude|Mogiane|Tetradie|Bertila|Aude</t>
+    <t id="ia_names">ﺪﯾﻭﺭﺁ|ﺮﮕﺳﺁ|ﻥﻭﺩﻭﺁ|ﺭﺪﻟﺎﺑ|ﺩﺭﺎﺑ|ﻥﺭﻮﯿﺑ|ﺖﻧﺍﺮﺑ|ﺕﻮﻧﺎﮐ|ﯽﺒﻟﻮﮐ|ﯼﺭﻮﮐ|ﺭﺎﻨﯾﺍ|ﮏﯾﺮﯾﺍ|ﮓﻨﯿﻟﺭﺍ|ﻪﮑﺴﯿﻓ|ﯽﮐﻮﻠﻓ|ﯼﺮﻓ|ﺙﺭﺎﮔ|ﺭﺎﻧﻮﮔ|ﻦﯾﺎﺘﺸﻟﺎﻫ|ﻪﺴﮐﺎﻫ|ﺮﮕﻟﻮﻫ|ﺭﺍﻮﯾﺍ|ﮏﯾﺮﺟ|ﺪﻠﮐ|ﺩﻮﻨﮐ|ﺖﻧﻮﻣﻻ|ﻒﯿﻟ|ﻑﻻﻭﺍ|ﻦﺴﻟﻭﺍ|ﻦﯾﺎﺘﺷﺍ|ﻥﻮﺳﺍ|ﻦﺳﺭﻮﺗ|ﺯﺪﻟﺍﻭﺭﻮﺗ|ﻑﺭﻮﺋﺍﺪﻨﯿﻫ|ﺪﻠﯿﻬﻨﯾﺮﺑ|ﺲﯾﺪﯾﺮﻓ|ﺪﻠﯿﻬﻧﺎﮔ|ﮓﯾﻮﻧﺍﺭ|ﻮﯿﺳ|ﻥﻭﺭﻮﺗ|ﺲﯾﺪﮕﯾﻭ|ﺪﻟﺍﺭﺎﻫ|ﺱﻮﻨﮔﺎﻣ|ﻒﻟﻭﺍ</t>
+    <t id="men_names">ﻑﺭﺎﯾﺩ|ﺲﻠﯿﮔ|ﺪﯾﻭﺭﻮﺗ|ﻑﺭ|ﺭﺍﺪﯾﺮﻫ|ﺭﺎﻣﺩﻭﺭ|ﻥﺭﺎﯾ|ﺪﯿﮕﺴﻧﺭﺎﯾ|ﯽﻟﺎﺑ|ﻥﻭﺭﺁ|ﺕﻮﺋﺎﮕﺳﺁ|ﻡﺍﺮﮔﺁ|ﺭﺪﻧﻻﺍﻭ|ﻥﺎﯾﺪﺷﺎﺒﺳ|ﻦﯾﺭﻭﺍ|ﮎﻮﻬﯾﺮﺑ|ﯼﺩﻭﺮﺑ|ﯼﺩﺭﺎﮔ|ﺭﺎﻤﯿﮕﻨﯾﺍ|ﯽﯾﻮﺑ|ﮎﻻﺭﻮﺗ|ﻥﺭﺁ|ﯽﮔﺍﺮﺑ|ﯼﺩﻭﺮﻓ|ﯽﮐﻮﻠﻓ|ﺭﺩﺭﻭﺍ|ﻥﻮﺳﺭﻮﺗ|ﯽﺗﻮﻠﺳﺍ|ﯽﭘﻮﻨﮔ|ﺖﯿﺋﻮﺳ|ﯼﺭﺍﻭ|ﺭﺎﺗﻭﺍ|ﮓﻧﻭﺭﺎﯾ|ﺪﻧﻭﺭﺎﯾ|ﻒﻟﺎﮐ|ﺖﺳﻭﺮﺗ|ﯽﮕﻨﯾﺍ|ﭖﺭﺍ|ﯽﺴﮐﺎﺳ|ﺩﺭﺎﮕﻟﺍﻭ|ﺭﺎﺘﯾﺮﻫ|ﺪﻧﻮﻤﻟﺎﻫ|ﺮﯿﮕﻔﻟﺁ|ﯼﻮﻟﻮﺳ|ﺕﺎﻫﻮﮕﯿﺳ|ﺮﺋﺍﻭﺩﻮﮔ|ﻞﯾﺪﻧﺍﻭ|ﻥﺭﻮﯿﺒﯾﺎﻨﺳﺍ|ﺩﺭﻮﺗ|ﮎﻼﺳﺁ|ﯽﻧﺭﺁ|ﻞﯿﺘﮐ|ﺭﺎﻤﮕﻨﯾﺍ|ﻞﯿﮕﻧﺍ|ﺭﺎﻣﻮﯾ|ﺪﻧﻮﻧﺁ|ﮏﯾﺭﺪﯿﺗ|ﮏﯾﺮﺘﯿﮔ|ﻑﺎﻫ|ﺮﻟﻮﮐﺎﺗﺮﺑ|ﺮﯿﻨﯿﺑ|ﻑﻮﻬﻨﯾﺎﺘﺷﺍ|ﻮﮐﺭﺎﯿﺑ|ﯼﺭﻮﮐ|ﮎﺭﻮﺗﻮﮔ|ﮓﮑﺳﺍ|ﯽﺘﭘﻮﮑﺳﺍ|ﺱﻮﻔﮕﯿﺳ|ﯽﺳﺮﺑ|ﻡﺎﻫ|ﻥﻭﺩﻭﺁ|ﺎﻔﻠﯾﺮﻫ|ﺪﻠﯾﻮﻧﺭﺁ|ﺪﯿﻧﺭﺁ|ﺩﻭﺭﺩﻮﮔ|ﯼﺭﻮﻨﺳﺍ|ﻒﯾﺮﻨﯾﺁ|ﺭﺎﻨﮔﺍﺭ|ﻒﯿﻟﻭ|ﮏﯾﺮﯾﺍ|ﻝﻮﮕﻧﻭﺍ|ﺩﺭﻮﯿﻫ|ﺩﺭﺎﻬﮕﯿﺳ|ﻥﺭﻮﯿﺑﺩﻭﺁ|ﯽﻠﻣﺎﮔ|ﻑﻮﺳﺩﻮﯿﺗ|ﻢﻠﻬﮕﯿﺳ|ﺪﻧﻮﻣﺮﯿﮔ|ﻒﻟﻮﻤﯾﺮﮔ|ﺖﺳﺎﻔﮕﯿﺳ|ﺙﺭﻮﯾ|ﯽﻟﻮﮑﺳﺍ|ﺭﺎﻣﺩﻭﺭ|ﺖﭘﻮﻟ|ﯽﮔﺍﺮﺑ|ﺮﯿﺘﺋﺎﮔ|ﻒﯿﻠﻧﻮﮔ|ﮎﻭﺭﻭﺍ|ﺎﯿﮐﻭﺭﻭﺍ|ﺖﺳﺎﻔﻠﯿﺘﺋﺎﮐ|ﺖﺳﺮﻔﮕﯿﺳ|ﺪﻟﻮﮑﺳﻮﻫ|ﯽﺳﺭﻮﻣ|ﮒﺮﺑﺭﻮﺗ|ﺭﺎﮑﻨﯾﺩﻭﺍ|ﺮﯿﺘﺳﺍ|ﻪﺋﻻﻭﺍ|ﻒﻟﻮﻤﯾﺮﮔ|ﻢﯾﺮﮔ|ﺕﻮﺋﺎﮔ|ﻑﻮﻠﻤﯾﺮﮔ|ﻑﻮﺋﺎﮔﺭﻮﺗ|ﯽﺘﭘﻮﮑﺳﺍ|ﻥﺭﻮﯿﺒﯾﻭﺍ|ﮎﺭﻮﺑ|ﺭﺍﻮﮕﻨﯾﺍ|ﺪﻟﻮﮑﺳﺍ|ﻞﮑﺗﻮﮐ|ﻞﯿﺘﮑﺳﺍ|ﺮﺗﻮﻨﮐ|ﻞﯿﺘﮑﻨﯾﺎﺘﺷﺍ|ﯼﺩﻭﺮﻓ|ﺩﺭﺎﺑ|ﻥﺭﻭﺍ|ﻩﺭﺎﮐ|ﺪﻟﺍﻮﺳﺍ|ﺭﺍﻮﯾﺍ|ﯼﻮﻟﺁ|ﻦﯾﺩﻮﻟ|ﯼﺮﮔ|ﯽﻧﺭﺎﯿﺑ|ﻒﻟﻭﺪﻟﻮﮐ|ﯽﺗﻭﺁ|ﻥﺎﻤﺘﭘﻮﮐ|ﻑﻮﮑﺳﺍ|ﺖﺴﻓﺭﻮﺗ|ﯽﮔﺎﻫ|ﮓﻨﺋﺎﻫ|ﻩﺮﯿﺗﻮﮔ|ﻞﮐﻭ|ﺖﺳﺭﻭﺍ|ﺩﺭﻮﻣ|ﮏﯿﻔﻟﻭﺍ|ﺲﻠﯿﮔ|ﯽﺘﻟﺁ|ﺭﻮﺘﻨﯾﺎﺘﺷﺍ|ﺖﺴﯾﺎﮔﺕﺮﯿﻓ|ﮒﺭﻮﯿﺒﮕﯾﻭ|ﻦﺘﺳﺭﻮﺗ|ﺮﮔﻮﻓ|ﺕﻭﺮﮐ|ﻮﺨﯿﻧ|ﮎﺎﻤﻫ|ﻡﺎﮐﺎﺳ</t>
+    <t id="women_names">ﺎﺳﺁ|ﺪﻠﯿﻬﻣﺭﻭﺍ|ﺲﯾﺩﻮﯾ|ﺪﯾﺮﯿﮔ|ﮒﻮﺋﻼﯾﺎﮔ|ﺪﯾﺮﻔﻟﻮﯾ|ﺮﺴﮐﻮﻠﻓ|ﮓﯾﻮﻧﺍﺭ|ﻮﻓﻮﯿﻟ|ﻩﻭﺭﻮﺗ|ﺩﺭﺎﮔﺭﻮﺗ|ﺩﺮﮕﻧﺭﺎﯾ|ﺩﺮﮕﻧﺎﻫ|ﮒﻮﺋﻼﻨﯿﮔ|ﺲﯾﺪﯾﺮﻓ|ﺎﺘﻟﺎﮑﻧﺭﺁ|ﯽﻧﺩﻮﮔ|ﯽﻨﺳﺁ|ﮒﺭﻮﯿﺒﻟﺎﺳ|ﺪﯾﺮﻓﺩﻮﮔ|ﺎﻓﻮﺗ|ﺍﺪﯾﺮﻓ|ﺎﺗﺮﺒﻟﺎﻫ|ﯼﺮﯾﺍ|ﺎﺳﺁ|ﺍﺭﻮﺗ|ﺪﻠﯿﻬﺗﻮﺑ|ﺎﮐﺭﻮﮑﻠﻣ|ﺪﯾﺮﺘﺳﺁ|ﻮﯿﺳ|ﻮﯿﻟ|ﺪﻠﯿﮔﺭﻮﺑ|ﺎﺗﻭﺩ|ﮏﻟﻮﮑﺳﺍ|ﺍﺮﺒﻟﺎﻫ|ﺭﺍﻮﻧﻮﮔ|ﺪﯿﻣ|ﻩﺪﻠﯿﻫ|ﺩﺮﮕﯾﺮﻓ|ﺪﯾﺮﮔ|ﺲﯾﺪﻨﯾﺩﻭﺍ|ﺩﺭﻮﯿﺑﺩﻭﺍ|ﺪﯿﻨﮔﺍﺭ|ﺪﯾﺮﺘﺳﺍ|ﺎﻨﻓﺮﻫ|ﺎﮐﺭﻮﮑﻟﺎﻣ|ﻥﻮﺋﺎﺳ|ﺪﻠﯿﺷﺁ|ﺩﻮﻟﺮﮔ|ﺪﯾﺭﻮﺗ|ﯽﻧﺩﻮﮔ|ﻻﺍﻮﺳﺍ|ﻻﺎﺳ|ﺪﻠﯿﻬﻨﮔﺍﺭ|ﺱﺍﺮﺗ|ﻼﺳﺍﺮﺗ|ﺎﮕﻨﯾﺍ|ﺲﯾﺪﮕﯾﻭ|ﻦﯿﻟﺩﺎﮐ|ﺍﺩﻮﻟ|ﺎﺗﻮﻟ|ﺎﺳﻮﻟ|ﺍﺭﻮﻟ|ﯽﻧﺮﯿﮔ|ﺩﺮﮕﺴﯾﺍ|ﺎﮕﻨﯾﺍ|ﺎﻧﻮﺗ|ﻥﻮﮕﻨﯾﺍ|ﺪﻠﯿﻬﻨﯾﺮﺑ|ﺪﻠﯿﻬﻧﺍﻮﺳ|ﺲﯾﺪﮕﯾﻭ|ﺎﯿﮐﺮﻫ|ﺩﺮﯿﮔ|ﺪﯾﺮﯿﮔ|ﯽﻧﺮﯿﮔ|ﻥﻮﺗﺎﺷ|ﻭﺮﮔ|ﻑﻮﻟﻭﺍ|ﺩﺭﺎﮕﮕﻨﯾﺍ|ﺭﺍﻭﺮﻫ|ﺭﻭﺮﻫ|ﺩﺮﮕﻔﯾﺮﻓ|ﺩﺭﺎﮔﺪﯾﺮﻓ|ﻝﺍﺪﯾﺮﻓ|ﻩﻭﺪﯾﺮﻓ|ﺎﻓﻮﺗ|ﻩﺪﯾﺮﻓ|ﮒﺭﻮﺑﺪﯾﺮﻓ|ﮏﺳﻭﺍ|ﺮﺋﺎﻤﮑﺳﻭﺍ|ﯽﮑﺳﻭﺍ|ﺎﮑﺳﻭﺍ|ﻮﮑﺳﻭﺍ|ﺍﺪﻠﯿﺘﻟﺎﻣ|ﺪﻠﯿﺗﺎﻣ|ﺎﯿﮐﺮﻫ|ﺎﻔﯾﺭﺩ|ﺍﺪﯾﺮﻔﺳﺁ|ﺪﯾﺮﮕﻨﯾﺍ|ﺪﯾﺮﮕﻨﯾﺍ|ﯽﻨﻔﺳﺁ|ﻥﻮﻨﯾﺎﺘﺷﺍ|ﻥﻮﻨﯾﺎﺘﺷﺍ|ﻩﺭﻮﺘﻠﮕﻨﯾﺍ|ﯽﺑﺍ|ﯽﺑﺍ|ﺲﯿﻨﺑﺍ|ﺖﺴﯿﺑﺍ|ﺪﯾﺮﻔﻤﻟﻮﻫ|ﯼﺮﯾﺍ|ﺪﯾﺮﻓﻮﯾ|ﮒﺭﻮﯿﺑﺩﻮﻧ|ﮒﺭﻮﯾﺪﺒﯿﻧ|ﯽﻧﺩﻮﮔ|ﯽﻨﺑﻮﮔ</t>
+    <t id="carolingian_ia_names">ﺪﯾﻻﺩﺁ|ﺭﻮﻨﯿﻟﺁ|ﺩﻭﺮﺗﻭﺭ|ﺕﺮﺑ|ﻝﺰﯾﮊ|ﺩﺍﺮﺘﺳﺎﻓ|ﺩﺮﺘﻨﻣﺭﺍ|ﺖﯾﺩﻮﺟ|ﺖﻨﯾﻮﺴﻟﺎﮔ|ﻥﻮﺗﺍ|ﻦﭙﭘ|ﯽﺋﻮﻟ|ﻝﺭﺎﺷ|ﺮﺑﻭﺭ|ﮒﻭﺍ|ﻦﻟﺁ|ﺭﺎﺸﯾﺭ|ﺮﺑﺮﻫ|ﻝﻮﻧﺭﺁ</t>
+    <t id="carolingian_men_names">ﮏﯾﺭﻻﺁ|ﺯﺍﻭﺮﺒﻣﺁ|ﺮﺑﮋﯿﺳ|ﻥﺍﺮﺘﻧﻮﮔ|ﮏﯾﺭﺪﻠﯿﺷ|ﺮﺑﺩﻮﺌﺗ|ﺲﯿﭙﻟﻮﺳ|ﺏﺯﻭﺍ|ﺮﮐﺁﻭﺩﻭﺍ|ﺖﯾﻭﺁ|ﺲﮑﯾﺮﯾﺍ|ﻦﺘﻧﺭﻮﻠﻓ|ﻥﻭﺮﺒﻟﺍﺩﺁ|ﮏﯾﺮﭙﻠﯿﻫ|ﺮﻣﺩﻮﺑ|ﺶﯾﺮﺗﺮﺑ|ﺮﺒﯾﺭﺎﺷ|ﻦﻠﯾﺎﮔ|ﺪﻟﺎﺑﺪﻧﻮﮔ|ﺪﻟﺍﻮﻤﯾﺮﮔ|ﻥﻮﮔﺍﺩ|ﻥﻮﯾﺩﻮﻠﮐ</t>
+    <t id="carolingian_women_names">ﺪﻠﯿﺗﻮﻠﮐ|ﻮﻬﻧﻭﺮﺑ|ﺪﻧﻮﮔﺩﺮﻓ|ﻦﺋﻮﺒﻟﺁ|ﻪﻟﺍﺪﯾﻮﯿﭼ|ﺖﻧﻮﻨﺑ|ﺖﻟﻮﭙﺳﺍ|ﻮﺗﺭﺁ|ﻦﻟﻮﮐﻭﺭ|ﺪﯾﺎﭙﻟﺁ|ﺎﯿﻟﺎﻣﺁ|ﺪﻧﻮﮕﻧﺭﺁ|ﻦﯾﺯﺎﺑ|ﺪﻠﯿﺗﻮﻠﮐ|ﺖﻨﯾﻮﺴﯾﻮﮔ|ﯼﺩﺎﮐﻮﺌﻟ|ﺪﻧﺍﺮﻧﻭ|ﺩﻭﺮﺘﮑﻠﭘ|ﻥﺎﯾﮊﻮﻣ|ﯼﺩﺍﺮﺘﺗ|ﻼﯿﺗﺮﺑ|ﺩﻭﺍ</t>
     <g id="carolingians">
         <g id="lords">
             <g id="women">
@@ -160,7 +160,7 @@
     <t id="soon">...ﯼﺩﻭﺯﻪﺑ</t>
     <t id="yes">ﻪﻠﺑ</t>
     <t id="no">ﺮﯿﺧ</t>
-    <t id="shiro_games">Shiro Games</t>
+    <t id="shiro_games">ﺰﻤﯿﮔ ﻭﺮﯿﺷ</t>
     <t id="flavor_quote">- "::text::"</t>
     <t id="unknown_clan">ﻪﺘﺧﺎﻨﺷﺎﻧ</t>
     <t id="random">ﯽﻓﺩﺎﺼﺗ</t>
@@ -169,19 +169,19 @@
     <t id="date">::month:: - ::year:: ﻝﺎﺳ</t>
     <t id="dateCampaign">::month:: - ::year:: ﻝﺎﺳ</t>
     <g id="issue_report">
-        <t id="title">Problem Report</t>
-        <t id="button">Report a problem</t>
-        <t id="explanation">Describe your problem in English or French with as much details as possible <i>(What were you doing before the issue? Did anything specific trigger the issue? Etc...)</i></t>
-        <t id="max_warning"><font color="#T" opacity="0.5"><i>::chars:: characters left, ::lines:: lines left</i></font></t>
-        <t id="send">Send</t>
-        <t id="send_failure"><i>An error occured while trying to send your report</i></t>
-        <t id="send_success"><i>Your report has been sent successfully!</i></t>
+        <t id="title">ﻞﮑﺸﻣ ﺵﺭﺍﺰﮔ</t>
+        <t id="button">ﻞﮑﺸﻣ ﮏﯾ ﺵﺭﺍﺰﮔ</t>
+        <t id="explanation"><i>(...ﻩﺮﯿﻏ ﻭ ؟ﺪﺷ ﻥﺁ ﺚﻋﺎﺑ ﯽﺻﺎﺧ ﻕﺎﻔﺗﺍ ﺎﯾﺁ ؟ﺪﯾﺩﺮﮐﯽﻣ ﺭﺎﮐ ﻪﭼ ﻞﮑﺸﻣ ﺯﻭﺮﺑ ﺯﺍ ﺶﯿﭘ)</i> ﺪﯿﻫﺩ ﺡﺮﺷ ﻦﮑﻤﻣ ﺕﺎﯿﺋﺰﺟ ﻦﯾﺮﺘﺸﯿﺑ ﺎﺑ ﯼﻮﺴﻧﺍﺮﻓ ﺎﯾ ﯽﺴﯿﻠﮕﻧﺍ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻞﮑﺸﻣ</t>
+        <t id="max_warning"><font color="#T" opacity="0.5"><i>ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﻂﺧ ::lines:: ،ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﺮﺘﮐﺍﺭﺎﮐ ::chars::</i></font></t>
+        <t id="send">ﻝﺎﺳﺭﺍ</t>
+        <t id="send_failure"><i>ﺩﺍﺩ ﺥﺭ ﯽﯾﺎﻄﺧ ﺎﻤﺷ ﺵﺭﺍﺰﮔ ﻝﺎﺳﺭﺍ ﻡﺎﮕﻨﻫ</i></t>
+        <t id="send_success"><i>!ﺪﺷ ﻝﺎﺳﺭﺍ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﺎﻤﺷ ﺵﺭﺍﺰﮔ</i></t>
         <g id="exception">
-            <t id="title">Sorry</t>
-            <t id="explanation">A problem occured &amp; the game now might be unstable. To help us fix this problem in the future, you can describe in English or French what you were doing before the issue appeared. Thanks for your comprehension.</t>
-            <t id="keep_playing">Continue</t>
-            <t id="keep_playing_warning">If you continue playing, there might be more issues</t>
-            <t id="exit">Exit Game</t>
+            <t id="title">ﻢﯿﻔﺳﺄﺘﻣ</t>
+            <t id="explanation">.ﻢﯾﺭﺍﺰﮕﺳﺎﭙﺳ ﺎﻤﺷ ﮎﺭﺩ ﺯﺍ .ﺪﯾﺩﺮﮐﯽﻣ ﺭﺎﮐ ﻪﭼ ﻞﮑﺸﻣ ﺯﻭﺮﺑ ﺯﺍ ﺶﯿﭘ ﺪﯿﻫﺩ ﺢﯿﺿﻮﺗ ﯼﻮﺴﻧﺍﺮﻓ ﺎﯾ ﯽﺴﯿﻠﮕﻧﺍ ﻪﺑ ﺪﯿﻧﺍﻮﺗﯽﻣ ،ﻩﺪﻨﯾﺁ ﺭﺩ ﻞﮑﺸﻣ ﻦﯾﺍ ﻊﻓﺭ ﺭﺩ ﺎﻣ ﻪﺑ ﮏﻤﮐ ﯼﺍﺮﺑ .ﺪﺷﺎﺑ ﺭﺍﺪﯾﺎﭘﺎﻧ ﻥﻮﻨﮐﺍ ﯼﺯﺎﺑ ﺖﺳﺍ ﻦﮑﻤﻣ ﻭ ﻩﺩﺍﺩ ﺥﺭ ﯽﻠﮑﺸﻣ</t>
+            <t id="keep_playing">ﻪﻣﺍﺩﺍ</t>
+            <t id="keep_playing_warning">ﺪﻫﺩ ﺥﺭ ﯼﺮﺘﺸﯿﺑ ﺕﻼﮑﺸﻣ ﺖﺳﺍ ﻦﮑﻤﻣ ،ﺪﯿﻫﺩ ﻪﻣﺍﺩﺍ ﯼﺯﺎﺑ ﻪﺑ ﺮﮔﺍ</t>
+            <t id="exit">ﯼﺯﺎﺑ ﺯﺍ ﺝﻭﺮﺧ</t>
         </g>
     </g>
     <g id="force_leave">
@@ -1126,8 +1126,8 @@
                 <t id="discovered">ﻥﺎﯾﺍﺪﺧ ﻢﺸﺧ ﺎﺑ ﺎﯾ - ﺪﯿﺑﺎﯿﺑ ﻩﻮﮑﺷ ﻭ ﺪﯿﻫﺩ ﺶﮑﺸﯿﭘ<br/>.ﺪﯾﻮﺷ ﻭﺭﻪﺑﻭﺭ</t>
                 <t id="lose">.ﺪﻧﺩﻮﻨﺸﺧﺎﻧ ﻥﺎﯾﺍﺪﺧ</t>
                 <t id="attack">ﻪﺑ [GiantValkyrie]s .ﺩﻮﺑ ﻥﺎﯾﺍﺪﺧ ﻪﺘﺳﺍﻮﺧ ﺯﺍ ﺮﺘﻤﮐ ﺎﻤﺷ ﺶﮑﺸﯿﭘ<br/>.ﺪﻨﺸﮐﯽﻣ ﺮﮑﺸﻟ ﺎﻤﺷ ﻪﻠﯿﺒﻗ ﯼﻮﺳ</t>
-                <t id="win">Your tribute has pleased the gods. Their favors shine upon your clan.
-                ::bonus::</t>
+                <t id="win">ﻥﺎﻧﺁ ﺖﮐﺮﺑ ﻭ ﻒﻄﻟ .ﺖﺧﺎﺳ ﺩﻮﻨﺸﺧ ﺍﺭ ﻥﺎﯾﺍﺪﺧ ﺎﻤﺷ ﺶﮑﺸﯿﭘ<br/>.ﺪﺑﺎﺗﯽﻣ ﺎﻤﺷ ﻪﻠﯿﺒﻗ ﺮﺑ
+::bonus::                </t>
             </g>
         </g>
         <g id="events">
@@ -1230,55 +1230,55 @@
     </g>
     <g id="specialCampaign">
         <g id="ui">
-            <t id="play_intro">Play cutscene and introduction</t>
+            <t id="play_intro">ﻪﻣﺪﻘﻣ ﻭ ﻩﺩﺮﭘﻥﺎﯿﻣ ﺶﺨﭘ</t>
         </g>
-        <t id="foothold_goat">Halvard and the Heidrun Clan have met their end.</t>
-        <t id="skirmish_renfort">The mercenary search party will arrive in ::value:: months.</t>
-        <t id="giants_giantAttack">The [GiantFaction]s are attacking you.</t>
-        <t id="fire_giant_attack">The [GiantFire]s are attacking you.</t>
-        <t id="undead_giant_attack">The [UndeadGiantDragon]s are attacking you.</t>
-        <t id="bifrost_bifrostEvent">Hvedrung will soon blow the Gjallarhorn. You should brace yourself!</t>
-        <t id="carloman_attack">Carloman has launched an assault against you.</t>
-        <t id="lothaire_attack">Lothaire has launched an assault against you.</t>
-        <t id="egil_attack">Egil has launched an assault against you.</t>
-        <t id="surtr_attack">Surtr has launched an assault against you.</t>
-        <t id="mystery_attack">The wolves are coming.</t>
-        <t id="footholdSwampDesc">This zone is uninhabitable due to toxic fumes, sullied water and disease-bearing insects.</t>
-        <t id="footholdSwampName">Noxious Swamp</t>
-        <t id="giantSwordName">Ancient Jötunn Relic</t>
-        <t id="giantHeroNameA">Jafnadr</t>
-        <t id="giantHeroDescA">The powerful Champion of Jötunnheim's workers, here to help you overthrow the lords who have inherited the land.</t>
-        <t id="giantHeroFlavorA">Seize the means of wool production!</t>
+        <t id="foothold_goat">.ﺪﻧﺪﯿﺳﺭ ﺩﻮﺧ ﺭﺎﮐ ﻥﺎﯾﺎﭘ ﻪﺑ ﻥﻭﺭﺪﯿﻫ ﻪﻠﯿﺒﻗ ﻭ ﺩﺭﺍﻮﻟﺎﻫ</t>
+        <t id="skirmish_renfort">.ﺪﺳﺭﯽﻣ ﺮﮕﯾﺩ ﻩﺎﻣ ::value:: ﺎﺗ ﻥﺍﺭﻭﺩﺰﻣ ﯼﻮﺠﺘﺴﺟ ﻩﻭﺮﮔ</t>
+        <t id="giants_giantAttack">.ﺪﻨﻨﮐﯽﻣ ﻪﻠﻤﺣ ﺎﻤﺷ ﻪﺑ [GiantFaction]s</t>
+        <t id="fire_giant_attack">.ﺪﻨﻨﮐﯽﻣ ﻪﻠﻤﺣ ﺎﻤﺷ ﻪﺑ [GiantFire]s</t>
+        <t id="undead_giant_attack">.ﺪﻨﻨﮐﯽﻣ ﻪﻠﻤﺣ ﺎﻤﺷ ﻪﺑ [UndeadGiantDragon]s</t>
+        <t id="bifrost_bifrostEvent">!ﺪﯿﺷﺎﺑ ﻩﺩﺎﻣﺁ .ﺪﯿﻣﺩ ﺪﻫﺍﻮﺧ ﻥﺭﻮﻫﺭﻻﺎﯿﮔ ﺭﺩ ﯼﺩﻭﺯﻪﺑ ﮓﻧﺍﺭﺩﻮﻫ</t>
+        <t id="carloman_attack">.ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺎﻤﺷ ﻪﯿﻠﻋ ﯼﺍﻪﻠﻤﺣ ﻥﺎﻣﻮﻟﺭﺎﮐ</t>
+        <t id="lothaire_attack">.ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺎﻤﺷ ﻪﯿﻠﻋ ﯼﺍﻪﻠﻤﺣ ﺭﺎﺗﻮﻟ</t>
+        <t id="egil_attack">.ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺎﻤﺷ ﻪﯿﻠﻋ ﯼﺍﻪﻠﻤﺣ ﻞﯿﮔﺍ</t>
+        <t id="surtr_attack">.ﺖﺳﺍ ﻩﺩﺮﮐ ﺯﺎﻏﺁ ﺎﻤﺷ ﻪﯿﻠﻋ ﯼﺍﻪﻠﻤﺣ ﺭﻮﺗﺭﻮﺳ</t>
+        <t id="mystery_attack">.ﺪﻨﯾﺁﯽﻣ ﺪﻧﺭﺍﺩ ﺎﻫﮒﺮﮔ</t>
+        <t id="footholdSwampDesc">.ﺖﺳﺍ ﺖﻧﻮﮑﺳ ﻞﺑﺎﻗﺮﯿﻏ ﯼﺭﺎﻤﯿﺑ ﻞﻗﺎﻧ ﺕﺍﺮﺸﺣ ﻭ ﻩﺩﻮﻟﺁ ﺏﺁ ،ﯽﻤﺳ ﯼﺎﻫﺭﺎﺨﺑ ﻞﯿﻟﺩ ﻪﺑ ﻪﻘﻄﻨﻣ ﻦﯾﺍ</t>
+        <t id="footholdSwampName">ﯽﻤﺳ ﻕﻼﺗﺎﺑ</t>
+        <t id="giantSwordName">ﻥﻮﺗﻮﯾ ﯽﻧﺎﺘﺳﺎﺑ ﺭﺎﮔﺩﺎﯾ</t>
+        <t id="giantHeroNameA">ﺭﺩﺎﻨﻓﺎﯾ</t>
+        <t id="giantHeroDescA">.ﺖﺳﺍ ﻩﺪﻣﺁ ﺪﻧﺍﻩﺩﺮﺑ ﺙﺭﺍ ﻪﺑ ﺍﺭ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﻪﮐ ﯽﻧﺎﺑﺎﺑﺭﺍ ﯽﻧﻮﮕﻧﺮﺳ ﺭﺩ ﺎﻤﺷ ﻪﺑ ﮏﻤﮐ ﯼﺍﺮﺑ ﻪﮐ ،ﻢﯾﺎﻫﻥﻮﺗﻮﯾ ﻥﺍﺮﮔﺭﺎﮐ ﺪﻨﻣﻭﺮﯿﻧ ﻥﺎﻣﺮﻬﻗ</t>
+        <t id="giantHeroFlavorA">!ﺪﯿﻨﮐ ﺐﺣﺎﺼﺗ ﺍﺭ ﻢﺸﭘ ﺪﯿﻟﻮﺗ ﺭﺍﺰﺑﺍ</t>
         <t id="giantHeroNameB">Lög</t>
-        <t id="giantHeroDescB">The dreaded Judicator of Jötunnheim, supreme enforcer of the lords' inherited authority and defender of private property.</t>
-        <t id="giantHeroFlavorB">I am the law!</t>
-        <t id="giantBuildingAName">Fjolsvin's Lair</t>
-        <t id="giantBuildingBName">Skrymir's Lair</t>
-        <t id="chooseGiantClan">Choose a faction or assist in crushing the other.</t>
-        <t id="chooseGiantSkrymirDesc">Skrymir is the king of Jötunnheim and owner of the land. His people strongly believe this entitles them to the products of the sheep.</t>
-        <t id="chooseGiantFjolsvinDesc">Fjolsvin leads the workers of Jötunnheim. This faction believes their hard work should prevail over inherited property in the distribution of goods.</t>
-        <t id="chooseGiantConfirm">Join Faction</t>
-        <t id="greatOutpost">Main Trading Post</t>
-        <t id="rig_invasion">Rig has taken control of a trading outpost!</t>
-        <t id="reinforcements">Reinforcements are coming!</t>
-        <t id="wurmSlayerForge">Assign your villagers to become [Smith]s. Allows you to forge better tools and weapons. You can also forge the mighty Wurmslayer using [RimeSteel].</t>
-        <t id="wurmSlayerSmith">Only a Smith of the Bear Clan can forge the famed Wurmslayer.</t>
-        <t id="forgeWurm_desc">Forge the Wurmslayer</t>
-        <t id="forgeWurmTip">Assign your villagers to become [Smith]s and forge the Wurmslayer.</t>
-        <t id="startForge">Collect enough [RimeSteel] and you'll be able to start forging the Wurmslayer.</t>
+        <t id="giantHeroDescB">.ﯽﺻﻮﺼﺧ ﺖﯿﮑﻟﺎﻣ ﻊﻓﺍﺪﻣ ﻭ ﻥﺎﺑﺎﺑﺭﺍ ﯽﺛﻭﺭﻮﻣ ﺭﺍﺪﺘﻗﺍ ﺪﺷﺭﺍ ﯼﺮﺠﻣ ،ﻢﯾﺎﻫﻥﻮﺗﻮﯾ ﮎﺎﻨﻟﻮﻫ ﺭﻭﺍﺩ</t>
+        <t id="giantHeroFlavorB">!ﻢﻨﻣ ﻥﻮﻧﺎﻗ</t>
+        <t id="giantBuildingAName">ﻦﯾﻮﺴﻟﻮﯿﻓ ﻪﻧﻻ</t>
+        <t id="giantBuildingBName">ﺮﯿﻤﯾﺮﮑﺳﺍ ﻪﻧﻻ</t>
+        <t id="chooseGiantClan">.ﺪﯿﻨﮐ ﮏﻤﮐ ﺮﮕﯾﺩ ﺡﺎﻨﺟ ﻥﺪﯿﺑﻮﮐﻢﻫﺭﺩ ﺭﺩ ﺎﯾ ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ ﺡﺎﻨﺟ ﮏﯾ</t>
+        <t id="chooseGiantSkrymirDesc">.ﺪﻫﺩﯽﻣ ﺎﻫﻥﺁ ﻪﺑ ﺍﺭ ﻥﺍﺪﻨﻔﺳﻮﮔ ﺕﻻﻮﺼﺤﻣ ﺯﺍ ﯼﺭﺍﺩﺭﻮﺧﺮﺑ ﻖﺣ ﺖﯿﮑﻟﺎﻣ ﻦﯾﺍ ﺪﻧﺭﺍﺩ ﺭﻭﺎﺑ ﺎﻘﯿﻤﻋ ﻭﺍ ﻡﺩﺮﻣ .ﺖﺳﺍ ﻦﯿﻣﺯﺮﺳ ﻦﯾﺍ ﮏﻟﺎﻣ ﻭ ﻢﯾﺎﻫﻥﻮﺗﻮﯾ ﻩﺎﺷﺩﺎﭘ ﺮﯿﻤﯾﺮﮑﺳﺍ</t>
+        <t id="chooseGiantFjolsvinDesc">.ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺖﯾﻮﻟﻭﺍ ﯽﺛﻭﺭﻮﻣ ﺖﯿﮑﻟﺎﻣ ﺮﺑ ﺪﯾﺎﺑ ﺎﻫﻻﺎﮐ ﻊﯾﺯﻮﺗ ﺭﺩ ﺎﻫﻥﺁ ﺖﺨﺳ ﺭﺎﮐ ﻭ ﺵﻼﺗ ﺩﺭﺍﺩ ﺭﻭﺎﺑ ﺡﺎﻨﺟ ﻦﯾﺍ .ﺖﺳﺍ ﻢﯾﺎﻫﻥﻮﺗﻮﯾ ﻥﺍﺮﮔﺭﺎﮐ ﺮﺒﻫﺭ ﻦﯾﻮﺴﻟﻮﯿﻓ</t>
+        <t id="chooseGiantConfirm">ﺡﺎﻨﺟ ﻪﺑ ﻦﺘﺳﻮﯿﭘ</t>
+        <t id="greatOutpost">ﯽﻠﺻﺍ ﯼﺭﺎﺠﺗ ﻩﺎﮕﯾﺎﭘ</t>
+        <t id="rig_invasion">!ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﺖﺳﺩ ﻪﺑ ﺍﺭ ﯼﺭﺎﺠﺗ ﻩﺎﮕﯾﺎﭘ ﮏﯾ ﻝﺮﺘﻨﮐ ﮓﯾﺭ</t>
+        <t id="reinforcements">!ﺪﻧﺍﻩﺍﺭ ﺭﺩ ﯽﮑﻤﮐ ﯼﺎﻫﻭﺮﯿﻧ</t>
+        <t id="wurmSlayerForge">.ﺪﯾﺯﺎﺴﺑ [RimeSteel] ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺎﺑ ﺍﺭ ﺶﮐﺎﻫﺩﮊﺍ ﺪﻨﻣﻭﺮﯿﻧ ﺮﯿﺸﻤﺷ ﺪﯿﻧﺍﻮﺗﯽﻣ ﻦﯿﻨﭽﻤﻫ .ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ ﺍﺭ ﺮﺘﻬﺑ ﯼﺎﻫﺡﻼﺳ ﻭ ﺎﻫﺭﺍﺰﺑﺍ ﺖﺧﺎﺳ ﻥﺎﮑﻣﺍ .ﺪﯾﺭﺎﻤﮕﺑ [Smith]s ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ</t>
+        <t id="wurmSlayerSmith">.ﺩﺯﺎﺴﺑ ﺍﺭ ﺶﮐﺎﻫﺩﮊﺍ ﺭﺍﺪﻣﺎﻧ ﺮﯿﺸﻤﺷ ﺪﻧﺍﻮﺗﯽﻣ ﺱﺮﺧ ﻪﻠﯿﺒﻗ ﺯﺍ ﺮﮕﻨﻫﺁ ﮏﯾ ﺎﻬﻨﺗ</t>
+        <t id="forgeWurm_desc">ﺶﮐﺎﻫﺩﮊﺍ ﺖﺧﺎﺳ</t>
+        <t id="forgeWurmTip">.ﺪﯾﺯﺎﺴﺑ ﺍﺭ ﺶﮐﺎﻫﺩﮊﺍ ﻭ ﺪﯾﺭﺎﻤﮕﺑ [Smith]s ﻥﺍﻮﻨﻋ ﻪﺑ ﺍﺭ ﺩﻮﺧ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ</t>
+        <t id="startForge">.ﺪﯿﻨﮐ ﺯﺎﻏﺁ ﺍﺭ ﺶﮐﺎﻫﺩﮊﺍ ﺖﺧﺎﺳ ﺪﯿﻧﺍﻮﺘﺑ ﺎﺗ ﺪﯿﻨﮐ ﯼﺭﻭﺁﻊﻤﺟ [RimeSteel] ﯽﻓﺎﮐ ﺭﺍﺪﻘﻣ</t>
         <g id="swordPartCampaign">
             <t _id="wurmslayer">(Wurmslayer) ﺮﯿﻠﺳﺍﻡﺭﻭﻭ</t>
             <t _id="grip">ﻪﺘﺳﺩ</t>
             <t _id="blade">ﻪﻐﯿﺗ</t>
         </g>
-        <t id="bannerRecovering">[::unit::] is gravely wounded and will return to fight the Hrímgandr after recovering.</t>
-        <t id="lothaire_gift">Lothaire just sent a gift to the Gayants. Your relationship with non-befriended factions was deteriorated.</t>
-        <t id="neustria_attack">A liberated outpost is being attacked!</t>
-        <t id="fenrir_heal">Come to me, I will take care of your wounds!</t>
-        <t id="fenrir_shield">Come to me, I will protect you from this!</t>
-        <t id="ability_locked">You need to complete objectives to unlock this ability.</t>
-        <t id="ability_used">The sword is already being used.</t>
-        <t id="ally_helping">An ally is already helping you.</t>
+        <t id="bannerRecovering">.ﺖﺸﮔ ﺪﻫﺍﻮﺧﺯﺎﺑ ﺭﺪﻧﺎﮕﻤﯾﺮﻫ ﺎﺑ ﺩﺮﺒﻧ ﯼﺍﺮﺑ ﯼﺩﻮﺒﻬﺑ ﺯﺍ ﺲﭘ ﻭ ﻩﺪﺷ ﯽﻤﺧﺯ ﺕﺪﺷﻪﺑ [::unit::]</t>
+        <t id="lothaire_gift">.ﺪﺷ ﻩﺮﯿﺗ ﺪﯾﺭﺍﺪﻧ ﯽﺘﺳﻭﺩ ﺎﻫﻥﺁ ﺎﺑ ﻪﮐ ﯽﯾﺎﻫﺡﺎﻨﺟ ﺎﺑ ﺎﻤﺷ ﻂﺑﺍﻭﺭ .ﺩﺎﺘﺳﺮﻓ ﺎﻫﺖﻧﺎﯾﺎﮔ ﯼﺍﺮﺑ ﯼﺍﻪﯾﺪﻫ ﯽﮔﺯﺎﺗﻪﺑ ﺭﺎﺗﻮﻟ</t>
+        <t id="neustria_attack">!ﺖﺳﺍ ﻪﺘﻓﺮﮔ ﺭﺍﺮﻗ ﻪﻠﻤﺣ ﺩﺭﻮﻣ ﻩﺪﺷﺩﺍﺯﺁ ﻩﺎﮕﯾﺎﭘ ﮏﯾ</t>
+        <t id="fenrir_heal">!ﻢﺸﺨﺑﯽﻣ ﻡﺎﯿﺘﻟﺍ ﺍﺭ ﻥﺎﺘﯾﺎﻫﻢﺧﺯ ،ﺪﯿﯾﺎﯿﺑ ﻦﻣ ﺩﺰﻧ</t>
+        <t id="fenrir_shield">!ﻢﻨﮐﯽﻣ ﺖﻈﻓﺎﺤﻣ ﻦﯾﺍ ﺮﺑﺍﺮﺑ ﺭﺩ ﺍﺭ ﺎﻤﺷ ،ﺪﯿﯾﺎﯿﺑ ﻦﻣ ﺩﺰﻧ</t>
+        <t id="ability_locked">.ﺪﯿﻨﮐ ﻞﯿﻤﮑﺗ ﺍﺭ ﻑﺍﺪﻫﺍ ﺪﯾﺎﺑ ﺕﺭﺎﻬﻣ ﻦﯾﺍ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+        <t id="ability_used">.ﺖﺳﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻝﺎﺣ ﺭﺩ ﻥﻮﻨﮐﺍﻢﻫ ﺮﯿﺸﻤﺷ ﻦﯾﺍ</t>
+        <t id="ally_helping">.ﺖﺳﺎﻤﺷ ﻪﺑ ﮏﻤﮐ ﻝﺎﺣ ﺭﺩ ﻥﻮﻨﮐﺍﻢﻫ ﺪﺤﺘﻣ ﮏﯾ</t>
     </g>
     <g id="dialogs">
         <t id="button_ok">ﺪﯿﯾﺎﺗ</t>
@@ -1586,20 +1586,20 @@
         <t id="kraken_inc">ﻦﮐﺍﺮﮐ ﺖﮐﺮﺑ</t>
         <t id="population_desc"><p align="multiline-right">ﯽﻓﺎﮐ [House]s .ﺖﺳﺎﻤﺷ ﻪﻠﯿﺒﻗ ﯽﻧﻮﻨﮐ ﻩﺯﺍﺪﻧﺍ ﻦﯾﺍ<br/>.ﺪﯾﺭﺍﺩ ﺮﻔﻧ <font color="#R">::max::</font> ﯼﺍﺮﺑ</p></t>
         <t id="population_desc_alt"><p align="multiline-right">ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﻦﮑﺴﻣ .ﺖﺳﺎﻤﺷ ﻪﻠﯿﺒﻗ ﯽﻧﻮﻨﮐ ﻩﺯﺍﺪﻧﺍ ﻦﯾﺍ<br/>.ﺪﯾﺭﺍﺩ ﺮﻔﻧ <font color="#R">::max::</font></p></t>
-        <t id="population_reserve_desc">
-		Those are additional villagers waiting in your [TownHall] who will appear as soon as there is room for them.
-		The reserve can hold a maximum of <font color="#R">::max::</font> people.
-        </t>
-        <t id="slaves_desc">
-		This is the current number of [Slave]s in your clan.
-		The more you have compared to your Vikings population, the quicker your [Blood] will be consumed.
-        </t>
-        <t id="hawk_desc">
-		For each creature killed on a [Boneyard], a [Hawk] is called to gather the natural resources from the zone.
-		[Falconry]s increase the maximum number you can call.
+        <t id="population_reserve_desc"><p align="multiline-right">
+[TownHall] ﺭﺩ ﻪﮐ ﺪﻨﺘﺴﻫ ﯽﻓﺎﺿﺍ ﻥﺎﯿﯾﺎﺘﺳﻭﺭ ﺎﻫﻦﯾﺍ		<br/>ﺮﻫﺎﻇ ﺎﻫﻥﺁ ﯼﺍﺮﺑ ﺎﺟ ﺩﺎﺠﯾﺍ ﺾﺤﻣﻪﺑ ﻭ ﺪﻧﺮﻈﺘﻨﻣ ﺎﻤﺷ<br/>.ﺪﻧﻮﺷﯽﻣ
+<font color="#R">::max::</font> ﺪﻧﺍﻮﺗﯽﻣ ﺮﺜﮐﺍﺪﺣ ﺖﯿﻌﻤﺟ ﻩﺮﯿﺧﺫ		<br/>.ﺪﻫﺩ ﯼﺎﺟ ﺩﻮﺧ ﺭﺩ ﺍﺭ ﺮﻔﻧ
+        </p></t>
+        <t id="slaves_desc"><p align="multiline-right">
+ﻪﻠﯿﺒﻗ ﺭﺩ [Slave]s ﯽﻠﻌﻓ ﺩﺍﺪﻌﺗ ﻦﯾﺍ		<br/>.ﺖﺳﺎﻤﺷ
+ﺖﯿﻌﻤﺟ ﻪﺑ ﺖﺒﺴﻧ ﺎﻫﻥﺁ ﺩﺍﺪﻌﺗ ﻪﭼﺮﻫ		<br/>ﺎﻤﺷ [Blood] ،ﺪﺷﺎﺑ ﺮﺘﺸﯿﺑ ﺎﻤﺷ ﯼﺎﻫﮓﻨﯿﮑﯾﺍﻭ<br/>.ﺩﻮﺷﯽﻣ ﻑﺮﺼﻣ ﺮﺗﻊﯾﺮﺳ
+        </p></t>
+        <t id="hawk_desc"><p align="multiline-right">
+،ﺩﻮﺷ ﻪﺘﺸﮐ [Boneyard] ﺭﺩ ﻪﮐ ﯼﺩﻮﺟﻮﻣ ﺮﻫ ﯼﺍﺯﺍ ﻪﺑ		<br/>ﻪﻘﻄﻨﻣ ﯽﻌﯿﺒﻃ ﻊﺑﺎﻨﻣ ﯼﺭﻭﺁﻊﻤﺟ ﯼﺍﺮﺑ [Hawk] ﮏﯾ<br/>.ﺩﻮﺷﯽﻣ ﻩﺪﻧﺍﻮﺧﺍﺮﻓ
+ﻞﺑﺎﻗ ﺩﺍﺪﻌﺗ ﺮﺜﮐﺍﺪﺣ [Falconry]s		<br/>.ﺪﻨﻫﺩﯽﻣ ﺶﯾﺍﺰﻓﺍ ﺍﺭ ﯽﻧﺍﻮﺧﺍﺮﻓ
 
-		You currently can call a maximum of <font color="#R">::max::</font>
-        </t>
+ﻥﻮﻨﮐﺍﻢﻫ		<br/>ﺪﯿﻨﮐ ﯽﻧﺍﻮﺧﺍﺮﻓ ﺩﺪﻋ <font color="#R">::max::</font> ﺮﺜﮐﺍﺪﺣ ﺪﯿﻧﺍﻮﺗﯽﻣ
+      <br/> </p></t>
         <t id="warband_default"><p align="multiline-right">ﻥﺁ ﺶﯾﺍﺰﻓﺍ ﯼﺍﺮﺑ .ﺎﻤﺷ ﻩﺎﭙﺳ ﯽﻧﻮﻨﮐ ﻩﺯﺍﺪﻧﺍ<br/>.ﺪﯾﺯﺎﺴﺑ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﺎﮔﻭﺩﺭﺍ</p></t>
         <t id="warband_maxed"><p align="multiline-right">ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﺎﮔﻭﺩﺭﺍ ﺩﻮﺧ ﻩﺎﭙﺳ ﺖﯿﻓﺮﻇ ﺶﯾﺍﺰﻓﺍ ﯼﺍﺮﺑ<br/>!ﺪﯾﺯﺎﺴﺑ ﯼﺮﺘﺸﯿﺑ</p></t>
         <t id="varangian_warband_default"><p align="multiline-right">ﻥﺁ ﺶﯾﺍﺰﻓﺍ ﯼﺍﺮﺑ .ﺎﻤﺷ [VarangianGuard] ﻩﺎﭙﺳ ﯽﻧﻮﻨﮐ ﻩﺯﺍﺪﻧﺍ<br/>.ﺪﯾﺯﺎﺴﺑ [VarangianCamp]</p></t>
@@ -1690,17 +1690,17 @@
             <t id="population_full"><p align="multiline-right">.ﻢﯾﺭﺍﺪﻧ ﯼﺮﺘﺸﯿﺑ [::id::] ﻥﺎﮑﺳﺍ ﯼﺎﺟ</p></t>
             <t id="turtle_no_new_recruit"><p align="multiline-right">.ﺩﺮﯿﮔﯽﻤﻧ ﺪﯾﺪﺟ [Villager]s ﺭﺎﮐﺩﻮﺧ ﺭﻮﻃﻪﺑ [Turtle]<br/>.ﺪﯾﺮﺨﺑ [TownHall] ﺯﺍ ﺍﺭ ﺎﻫﻥﺁ ﺪﯿﻧﺍﻮﺗﯽﻣ ﺽﻮﻋ ﺭﺩ</p></t>
             <t id="feast_time"><p align="multiline-right">ﻪﻣﺍﺩﺍ ﺯﻭﺭ ::day_number:: ﺎﺗ !ﺖﺳﺍ ﻦﺸﺟ ﻝﺎﺣ ﺭﺩ ﺎﻤﺷ ﯼﺎﺘﺳﻭﺭ<br/>.ﺩﺭﺍﺩ</p></t>
-            <t id="overwork_time">
-			Your units are overworking!
-			It will last for ::day_number:: days.
-            </t>
-            <t id="ignite_time">
-			Your [FurnaceKeeper] produce more for ::day_number:: days.
-            </t>
-            <t id="purification_time">
-			The [Purification] is ignited!
-			It will last for ::day_number:: days.
-            </t>
+            <t id="overwork_time"><p align="multiline-right">
+ﯼﺭﺎﮐﻪﻓﺎﺿﺍ ﻝﺎﺣ ﺭﺩ ﺎﻤﺷ ﯼﺎﻫﺪﺣﺍﻭ			<br/>!ﺪﻨﺘﺴﻫ
+ﺪﻫﺍﻮﺧ ﻪﻣﺍﺩﺍ ﺯﻭﺭ ::day_number:: ﺖﯿﻌﺿﻭ ﻦﯾﺍ			<br/>.ﺖﺷﺍﺩ
+            </p></t>
+            <t id="ignite_time"><p align="multiline-right">
+ﯼﺮﺘﺸﯿﺑ ﺪﯿﻟﻮﺗ ﺯﻭﺭ ::day_number:: ﺕﺪﻣ ﻪﺑ ﺎﻤﺷ [FurnaceKeeper]			<br/>.ﺩﺭﺍﺩ
+            </p></t>
+            <t id="purification_time"><p align="multiline-right">
+!ﺖﺳﺍ ﻩﺪﺷ ﺭﻭﻪﻠﻌﺷ [Purification]			
+ﺖﯿﻌﺿﻭ ﻦﯾﺍ			<br/>.ﺖﺷﺍﺩ ﺪﻫﺍﻮﺧ ﻪﻣﺍﺩﺍ ﺯﻭﺭ ::day_number::
+            </p></t>
             <t id="stockpiling"><p align="multiline-right">ﻪﺑ ﻥﺎﺘﺴﻣﺯ ﯼﺯﺎﺳﻩﺩﺎﻣﺁ ﯼﺍﺮﺑ ﺎﻤﺷ ﻪﻠﯿﺒﻗ ﺪﯿﻟﻮﺗ<br/>.ﺖﺳﺍ ﻪﺘﻓﺎﯾ ﺶﯾﺍﺰﻓﺍ ::percent:: ﻥﺍﺰﯿﻣ</p></t>
             <t id="cooking_end"><p align="multiline-right">.ﺪﺑﺎﯾﯽﻣ ﻥﺎﯾﺎﭘ ﺮﮕﯾﺩ ﺯﻭﺭ ::day_number:: ﺎﺗ ﺮﺛﺍ</p></t>
             <t id="next_specter"><p align="multiline-right">.ﺪﺳﺭﯽﻣ ﺮﮕﯾﺩ ﺯﻭﺭ ::day_number:: ﺎﺗ ﺪﯾﺪﺟ [SpecterWarrior] ﮏﯾ</p></t>
@@ -2064,13 +2064,13 @@
         <t id="levy_bonus_gain">ﺖﻓﺎﯾﺭﺩ</t>
         <t id="levy_no_effect">ﺵﺍﺩﺎﭘ ﻥﻭﺪﺑ</t>
         <t id="levy_timer"><p align="multiline-right">ﻦﯾﺍ ﻭ ﺩﺭﺍﺩ ﻪﻣﺍﺩﺍ ﺯﻭﺭ ::days:: ﺎﺗ ﯼﺭﺎﺟ ﺕﺎﯿﻟﺎﻣ<br/>:ﺪﻫﺩﯽﻣ ﺍﺭ ﺎﻫﺵﺍﺩﺎﭘ</p></t>
-        <t id="shared_levy_explanation">
-		Switch to shared Levies:
+        <t id="shared_levy_explanation"><p align="multiline-right">
+:ﮎﺮﺘﺸﻣ ﯼﺎﻫﻥﺍﻮﺧﺍﺮﻓ ﻪﺑ ﺮﯿﯿﻐﺗ		
 
-		::techDesc::
+::techDesc::		
 
-		You'll have to pay a [Money] fee during shared Levies. The stronger the effects of the Levy, the higher the fee will be (max: [Money] ::max::).
-        </t>
+ﺭﺩ		<br/>[Money] ﻪﻨﯾﺰﻫ ﺪﯾﺎﺑ ﮎﺮﺘﺸﻣ ﯼﺎﻫﻥﺍﻮﺧﺍﺮﻓ ﻝﻮﻃ<br/>،ﺪﺷﺎﺑ ﺮﺗﯼﻮﻗ ﻥﺍﻮﺧﺍﺮﻓ ﺕﺍﺮﺛﺍ ﻪﭼﺮﻫ .ﺪﯾﺯﺍﺩﺮﭙﺑ<br/>ﺩﻮﺑ ﺪﻫﺍﻮﺧ ﺮﺘﺸﯿﺑ ﻥﺁ ﻪﻨﯾﺰﻫ<br/>.(::max:: [Money] :ﺮﺜﮐﺍﺪﺣ)
+        </p></t>
         <t id="normal_levy_explanation">.ﯼﺩﺎﻋ ﺕﺎﯿﻟﺎﻣ ﻪﺑ ﺮﯿﯿﻐﺗ</t>
         <t id="stats_levy_shared">ﮎﺮﺘﺸﻣ</t>
         <t id="levy_fame_gain_alone"><p align="multiline-right">.ﺩﺮﮐ ﺪﯿﻫﺍﻮﺧ ﺖﻓﺎﯾﺭﺩ [Fame] ::fame:: ﺵﺍﺩﺎﭘ ﻦﯾﺍ ﺯﺍ</p></t>
@@ -2168,66 +2168,66 @@
     </g>
     <g id="temp">
         <g id="owl">
-            <t id="ceremonial_bonfire_alternate_desc">Assign [OwlNorn]s to the [CeremonialBonfire] to halt their progress and gain [Lore].</t>
-            <t id="warning_place_tech">This knowledge won't have any effect in this zone.</t>
-            <t id="at_least">at least</t>
-            <t id="no_place_branch_when_warring">[OwlBranch]s cannot be placed in combat zones.</t>
-            <t id="grove_alternate_desc">Generates +::value:: [Lore].</t>
-            <t id="sheep_alternate_desc">Reduces [Food] consumption in zone for specialized workers by ::percent_value::% during winter.</t>
-            <t id="meat_alternate_desc">Provides +::value:: [Happy].</t>
-            <t id="max_branch_in_zone_reached">This zone already contains the maximum number of [OwlBranch]s it can.</t>
-            <t id="no_same_tech_twice_in_zone">This zone already contains this [OwlBranch] knowledge.</t>
-            <t id="blessing_branch">Owl Clan's Blessing</t>
+            <t id="ceremonial_bonfire_alternate_desc">.ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ [Lore] ﻭ ﻩﺩﺮﮐ ﻒﻗﻮﺘﻣ ﺍﺭ ﺎﻫﻥﺁ ﯼﻭﺮﺸﯿﭘ ﺎﺗ ﺪﯾﺭﺎﻤﮕﺑ [CeremonialBonfire] ﻪﺑ ﺍﺭ [OwlNorn]s</t>
+            <t id="warning_place_tech">.ﺖﺷﺍﺩ ﺪﻫﺍﻮﺨﻧ ﯼﺮﺛﺍ ﭻﯿﻫ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺭﺩ ﺶﻧﺍﺩ ﻦﯾﺍ</t>
+            <t id="at_least">ﻞﻗﺍﺪﺣ</t>
+            <t id="no_place_branch_when_warring">.ﺩﺍﺩ ﺭﺍﺮﻗ ﯽﮕﻨﺟ ﻖﻃﺎﻨﻣ ﺭﺩ ﻥﺍﻮﺗﯽﻤﻧ ﺍﺭ [OwlBranch]s</t>
+            <t id="grove_alternate_desc">.ﺪﻨﮐﯽﻣ ﺪﯿﻟﻮﺗ [Lore] +::value::</t>
+            <t id="sheep_alternate_desc">.ﺪﻫﺩﯽﻣ ﺶﻫﺎﮐ ::percent_value::% ﻥﺍﺰﯿﻣ ﻪﺑ ﻥﺎﺘﺴﻣﺯ ﻝﻮﻃ ﺭﺩ ﺍﺭ ﻪﻘﻄﻨﻣ ﺭﺩ ﺺﺼﺨﺘﻣ ﻥﺍﺮﮔﺭﺎﮐ [Food] ﻑﺮﺼﻣ</t>
+            <t id="meat_alternate_desc">.ﺪﻨﮐﯽﻣ ﻢﻫﺍﺮﻓ [Happy] +::value::</t>
+            <t id="max_branch_in_zone_reached">.ﺖﺳﺍ ﻩﺪﯿﺳﺭ [OwlBranch]s ﺯﺎﺠﻣ ﺩﺍﺪﻌﺗ ﺮﺜﮐﺍﺪﺣ ﻪﺑ ﻥﻮﻨﮐﺍﻢﻫ ﻪﻘﻄﻨﻣ ﻦﯾﺍ</t>
+            <t id="no_same_tech_twice_in_zone">.ﺖﺳﺍ [OwlBranch] ﺶﻧﺍﺩ ﻦﯾﺍ ﯼﺍﺭﺍﺩ ﻥﻮﻨﮐﺍﻢﻫ ﻪﻘﻄﻨﻣ ﻦﯾﺍ</t>
+            <t id="blessing_branch">ﺪﻐﺟ ﻪﻠﯿﺒﻗ ﺖﮐﺮﺑ</t>
             <t id="mutual_interests">
-			You both generate [Lore] based on how many knowledge you both acquired.
+.ﺪﯿﻨﮐﯽﻣ ﺪﯿﻟﻮﺗ [Lore] ،ﺪﯾﺍﻩﺩﺭﻭﺁ ﺖﺳﺩ ﻪﺑ ﻭﺩ ﺮﻫ ﻪﮐ ﯽﯾﺎﻫﺶﻧﺍﺩ ﺩﺍﺪﻌﺗ ﺱﺎﺳﺍ ﺮﺑ ﺎﻤﺷ ﻭﺩ ﺮﻫ			
 
-			If this clan has [OwlBranch]s in your territory, you'll gain the benefits they can provide.
+.ﺪﺷ ﺪﯿﻫﺍﻮﺧ ﺪﻨﻣﻩﺮﻬﺑ ﺎﻫﻥﺁ ﯼﺎﯾﺍﺰﻣ ﺯﺍ ،ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ [OwlBranch]s ﺎﻤﺷ ﻭﺮﻤﻠﻗ ﺭﺩ ﻪﻠﯿﺒﻗ ﻦﯾﺍ ﺮﮔﺍ			
             </t>
-            <t id="branches_impacting_you">[OwlBranch]s in your territory.</t>
-            <t id="scout_to_destroy">Assign a [::scout::] to this building to destroy it.</t>
-            <t id="blizzard_alt_desc">The weather is cold this year. We'll have a [Blizzard] this winter, so we need to store a large amount of [Food]!</t>
-            <t id="earthquake_alt_desc">Tremors have been reported. A big earthquake would seriously damage our buildings unless we store [Lore] to repair them.</t>
+            <t id="branches_impacting_you">.ﺎﻤﺷ ﻭﺮﻤﻠﻗ ﺭﺩ [OwlBranch]s</t>
+            <t id="scout_to_destroy">.ﺪﻨﮐ ﺩﻮﺑﺎﻧ ﺍﺭ ﻥﺁ ﺎﺗ ﺪﯾﺭﺎﻤﮕﺑ ﻥﺎﻤﺘﺧﺎﺳ ﻦﯾﺍ ﻪﺑ ﺍﺭ [::scout::] ﮏﯾ</t>
+            <t id="blizzard_alt_desc">!ﻢﯿﻨﮐ ﻩﺮﯿﺧﺫ [Food] ﯼﺩﺎﯾﺯ ﺭﺍﺪﻘﻣ ﺪﯾﺎﺑ ﺲﭘ ،ﺖﺷﺍﺩ ﻢﯿﻫﺍﻮﺧ [Blizzard] ﮏﯾ ﻥﺎﺘﺴﻣﺯ ﻦﯾﺍ .ﺖﺳﺍ ﺩﺮﺳ ﺍﻮﻫ ﻝﺎﺴﻣﺍ</t>
+            <t id="earthquake_alt_desc">.ﻢﯿﻨﮐ ﻩﺮﯿﺧﺫ ﺎﻫﻥﺁ ﺮﯿﻤﻌﺗ ﯼﺍﺮﺑ [Lore] ﻪﮑﻨﯾﺍ ﺮﮕﻣ ،ﺪﻧﺯﯽﻣ ﯼﺪﺟ ﺐﯿﺳﺁ ﺎﻣ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﻪﺑ ﮒﺭﺰﺑ ﻩﺯﺮﻟﻦﯿﻣﺯ ﮏﯾ .ﺖﺳﺍ ﻩﺪﺷ ﺵﺭﺍﺰﮔ ﯽﯾﺎﻫﺵﺯﺮﻟ</t>
             <g id="terraforming_ground">
                 <t id="production">+::value:: [::resource::]</t>
-                <t id="attack_power">+::value::% Attack Power</t>
-                <t id="build_repair_speed">+::value::% Build and Repair Speed</t>
-                <t id="healer_healing">::value::% faster Healing for Healers</t>
+                <t id="attack_power">ﻪﻠﻤﺣ ﺕﺭﺪﻗ +::value::%</t>
+                <t id="build_repair_speed">ﺮﯿﻤﻌﺗ ﻭ ﺖﺧﺎﺳ ﺖﻋﺮﺳ +::value::%</t>
+                <t id="healer_healing">ﻥﺍﺮﮔﺎﻔﺷ ﯼﺍﺮﺑ ﺮﺗﻊﯾﺮﺳ ﻥﺎﻣﺭﺩ ::value::%</t>
             </g>
-            <t id="become_neutral_with_owl">You need to have favorable relations with ::owl:: to benefit from their [OwlBranch]s.</t>
-            <t id="owl_diplo_neutral">You benefit from their branches.</t>
-            <t id="need_link">You need to research the previous tech</t>
-            <t id="need_one_blessing_link">At least one blessing needs to be researched to unlock the final blessing</t>
-            <t id="tech_kind_growth">Growth</t>
-            <t id="tech_kind_wealth">Wealth</t>
-            <t id="tech_kind_might">Might</t>
-            <t id="owl_self"><b><font color="#R">Your Clan</font></b></t>
-            <t id="owl_other"><b>The Owl Clan</b></t>
-            <t id="runic_roots_current">(current +<font color="#G">::value::</font>)</t>
-            <t id="runic_roots_gain">+<font color="#G">::value::</font> if placed here.</t>
+            <t id="become_neutral_with_owl">.ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ ﻭﺍ ﺎﺑ ﯽﺑﻮﻠﻄﻣ ﻂﺑﺍﻭﺭ ﺪﯾﺎﺑ ::owl:: ﻪﺑ ﻁﻮﺑﺮﻣ [OwlBranch]s ﺯﺍ ﯼﺪﻨﻣﻩﺮﻬﺑ ﯼﺍﺮﺑ</t>
+            <t id="owl_diplo_neutral">.ﺪﯾﻮﺷﯽﻣ ﺪﻨﻣﻩﺮﻬﺑ ﺎﻫﻥﺁ ﯼﺎﻫﻪﺧﺎﺷ ﺯﺍ ﺎﻤﺷ</t>
+            <t id="need_link">ﺪﯿﻨﮐ ﺶﻫﻭﮋﭘ ﺍﺭ ﯽﻠﺒﻗ ﺶﻧﺍﺩ ﺪﯾﺎﺑ ﺍﺪﺘﺑﺍ</t>
+            <t id="need_one_blessing_link">ﺪﺷﺎﺑ ﻩﺪﺷ ﺶﻫﻭﮋﭘ ﺪﯾﺎﺑ ﺖﮐﺮﺑ ﮏﯾ ﻞﻗﺍﺪﺣ ،ﯽﯾﺎﻬﻧ ﺖﮐﺮﺑ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+            <t id="tech_kind_growth">ﺪﺷﺭ</t>
+            <t id="tech_kind_wealth">ﺕﻭﺮﺛ</t>
+            <t id="tech_kind_might">ﺕﺭﺪﻗ</t>
+            <t id="owl_self"><b><font color="#R">ﺎﻤﺷ ﻪﻠﯿﺒﻗ</font></b></t>
+            <t id="owl_other"><b>ﺪﻐﺟ ﻪﻠﯿﺒﻗ</b></t>
+            <t id="runic_roots_current">(<font color="#G">::value::</font>+ ﯽﻠﻌﻓ)</t>
+            <t id="runic_roots_gain">.ﺎﺠﻨﯾﺍ ﯼﺮﯿﮔﺭﺍﺮﻗ ﺕﺭﻮﺻ ﺭﺩ <font color="#G">::value::</font>+</t>
             <t id="parasitic_fruits_addition">
-			<b><font color="#R">Your Clan</font></b> gains:
+:ﺩﺭﻭﺁﯽﻣ ﺖﺳﺩ ﻪﺑ <b><font color="#R">ﺎﻤﺷ ﻪﻠﯿﺒﻗ</font></b>			
 
-			::techDesc::
+::techDesc::			
             </t>
             <g id="branch_inspect">
-                <t id="place_only">::input:: Place this [OwlBranch]</t>
-                <t id="see_only">::input:: See this [OwlBranch]</t>
-                <t id="place_and_see">::placeInput:: Place or ::seeInput:: See this [OwlBranch]</t>
+                <t id="place_only">[OwlBranch] ﻦﯾﺍ ﻥﺩﺍﺩ ﺭﺍﺮﻗ ::input::</t>
+                <t id="see_only">[OwlBranch] ﻦﯾﺍ ﻩﺪﻫﺎﺸﻣ ::input::</t>
+                <t id="place_and_see">[OwlBranch] ﻦﯾﺍ ﻩﺪﻫﺎﺸﻣ ::seeInput:: ﺎﯾ ﻥﺩﺍﺩ ﺭﺍﺮﻗ ::placeInput::</t>
                 <t id="complex_see_input">::input:: + ::altOne:: / ::altTwo::</t>
             </g>
-            <t id="titan_victory">Help it decolonize enemy territories to achieve victory.</t>
-            <t id="titan_base_victory">After the guardian has awakened, help it reclaim the land and decolonize enemy territories in the name of Yggdrasil to achieve victory.</t>
-            <t id="titan_unit_victory">Help it reclaim ::goal:: enemy territories and achieve victory for the world-tree and your clan.</t>
-            <t id="belongs_to">Belongs to ::player::</t>
-            <t id="impacts">Impacts ::player:: and can benefit them if they have <b>Favorable Relations</b> with ::creator::.</t>
-            <t id="need_relation">This clan will not benefit from this Knowledge unless you have <b>Favorable Relations</b> with them.</t>
-            <t id="unknown_player">Unknown</t>
-            <t id="wisdom">Owl Wisdom</t>
-            <t id="skuld_bonus_attack_current"><font color="#R">(current <font color="#G">::value::%</font>)</font></t>
-            <t id="verdandi_boost_current"><font color="#R">(current <font color="#G">::value::%</font>)</font></t>
-            <t id="urdr_lore_prod_current"><font color="#R">(current <font color="#G">::value::</font>)</font></t>
-            <t id="beware_already_owned">This clan already possesses this Knowledge</t>
-            <t id="iron_wood_neutral_warning">One or more players are friends with the faction present in this zone. This branch's effect is disabled.</t>
+            <t id="titan_victory">.ﺪﯿﺳﺮﺑ ﯼﺯﻭﺮﯿﭘ ﻪﺑ ﺎﺗ ﺪﻨﮐ ﺝﺭﺎﺧ ﻑﺮﺼﺗ ﺯﺍ ﺍﺭ ﻦﻤﺷﺩ ﯼﺎﻫﻦﯿﻣﺯﺮﺳ ﺪﯿﻨﮐ ﮏﻤﮐ ﻥﺁ ﻪﺑ</t>
+            <t id="titan_base_victory">.ﺪﯿﺳﺮﺑ ﯼﺯﻭﺮﯿﭘ ﻪﺑ ﺎﺗ ﺪﻨﮐ ﺝﺭﺎﺧ ﻑﺮﺼﺗ ﺯﺍ ﻞﯿﺳﺍﺭﺪﮕﯾﺍ ﻡﺎﻧ ﻪﺑ ﺍﺭ ﻦﻤﺷﺩ ﯼﺎﻫﻭﺮﻤﻠﻗ ﻭ ﺩﺮﯿﮕﺑ ﺲﭘ ﺍﺭ ﻦﯿﻣﺯﺮﺳ ﺪﯿﻨﮐ ﮏﻤﮐ ﻥﺁ ﻪﺑ ،ﻥﺎﺒﻬﮕﻧ ﻥﺪﺷ ﺭﺍﺪﯿﺑ ﺯﺍ ﺲﭘ</t>
+            <t id="titan_unit_victory">.ﺪﻧﺰﺑ ﻢﻗﺭ ﺎﻤﺷ ﻪﻠﯿﺒﻗ ﻭ ﻥﺎﻬﺟ ﺖﺧﺭﺩ ﯼﺍﺮﺑ ﺍﺭ ﯼﺯﻭﺮﯿﭘ ﻭ ﺩﺮﯿﮕﺑ ﺲﭘ ﺍﺭ ﻦﻤﺷﺩ ﻦﯿﻣﺯﺮﺳ ::goal:: ﺪﯿﻨﮐ ﮏﻤﮐ ﻥﺁ ﻪﺑ</t>
+            <t id="belongs_to">::player:: ﻪﺑ ﻖﻠﻌﺘﻣ</t>
+            <t id="impacts">.ﺩﺮﺒﺑ ﺩﻮﺳ ﻥﺁ ﺯﺍ ﺪﻧﺍﻮﺗﯽﻣ ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ::creator:: ﺎﺑ <b>ﺏﻮﻠﻄﻣ ﻂﺑﺍﻭﺭ</b> ﺮﮔﺍ ﻭ ﺩﺭﺍﺬﮔﯽﻣ ﺮﺛﺍ ::player:: ﺮﺑ</t>
+            <t id="need_relation">.ﺪﯿﺷﺎﺑ ﻪﺘﺷﺍﺩ <b>ﺏﻮﻠﻄﻣ ﻂﺑﺍﻭﺭ</b> ﺎﻫﻥﺁ ﺎﺑ ﻪﮑﻨﯾﺍ ﺮﮕﻣ ﺩﻮﺷﯽﻤﻧ ﺪﻨﻣﻩﺮﻬﺑ ﺶﻧﺍﺩ ﻦﯾﺍ ﺯﺍ ﻪﻠﯿﺒﻗ ﻦﯾﺍ</t>
+            <t id="unknown_player">ﺱﺎﻨﺷﺎﻧ</t>
+            <t id="wisdom">ﺪﻐﺟ ﺩﺮﺧ</t>
+            <t id="skuld_bonus_attack_current"><font color="#R">(<font color="#G">::value::%</font> ﯽﻠﻌﻓ)</font></t>
+            <t id="verdandi_boost_current"><font color="#R">(<font color="#G">::value::%</font> ﯽﻠﻌﻓ)</font></t>
+            <t id="urdr_lore_prod_current"><font color="#R">(<font color="#G">::value::</font> ﯽﻠﻌﻓ)</font></t>
+            <t id="beware_already_owned">ﺩﺭﺍﺩ ﺍﺭ ﺶﻧﺍﺩ ﻦﯾﺍ ﻥﻮﻨﮐﺍﻢﻫ ﻪﻠﯿﺒﻗ ﻦﯾﺍ</t>
+            <t id="iron_wood_neutral_warning">.ﺖﺳﺍ ﻝﺎﻌﻓﺮﯿﻏ ﻪﺧﺎﺷ ﻦﯾﺍ ﺮﺛﺍ .ﺪﻨﺘﺴﻫ ﺖﺳﻭﺩ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺭﺩ ﺮﺿﺎﺣ ﺡﺎﻨﺟ ﺎﺑ ﻦﮑﯾﺯﺎﺑ ﺪﻨﭼ ﺎﯾ ﮏﯾ</t>
         </g>
     </g>
     <g id="desc">
@@ -2782,223 +2782,223 @@
     </g>
     <g id="expe">
         <t id="menu_button">ﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
-        <t id="ach_complete">Completed</t>
-        <t id="uncomplete">Ongoing</t>
-        <t id="expedition_complete">Completed</t>
-        <t id="remaining_days">::nb:: days left</t>
-        <t id="remaining_one_day">1 day left</t>
-        <t id="remaining_hours">::nb:: hours left</t>
-        <t id="remaining_one_hour">1 hour left</t>
-        <t id="new_expeditions">New Expeditions available!</t>
-        <t id="need_network">A new week has begun. Please connect to the Internet to get new weekly Expeditions.</t>
-        <t id="need_client_update">A new week has begun. Please update your game on ::platformName:: to get new weekly Expeditions.</t>
-        <t id="waiting_network">Trying to connect with server. Please wait.</t>
-        <t id="no_expeditions">New expeditions coming soon.</t>
-        <t id="no_reward_ingame">Finish the game to claim</t>
-        <t id="go_expedition">Go to Expeditions.</t>
-        <t id="unlock_thskin">Unlock [!TownHall] Skin!</t>
-        <t id="unlock_skin">You have unlocked this skin!</t>
+        <t id="ach_complete">ﻩﺪﺷﻞﯿﻤﮑﺗ</t>
+        <t id="uncomplete">ﻡﺎﺠﻧﺍ ﻝﺎﺣ ﺭﺩ</t>
+        <t id="expedition_complete">ﻩﺪﺷﻞﯿﻤﮑﺗ</t>
+        <t id="remaining_days">ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﺯﻭﺭ ::nb::</t>
+        <t id="remaining_one_day">ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﺯﻭﺭ ۱</t>
+        <t id="remaining_hours">ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﺖﻋﺎﺳ ::nb::</t>
+        <t id="remaining_one_hour">ﻩﺪﻧﺎﻣﯽﻗﺎﺑ ﺖﻋﺎﺳ ۱</t>
+        <t id="new_expeditions">!ﺪﻨﺘﺴﻫ ﺱﺮﺘﺳﺩ ﺭﺩ ﺪﯾﺪﺟ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+        <t id="need_network">.ﺪﯾﻮﺷ ﻞﺼﺘﻣ ﺖﻧﺮﺘﻨﯾﺍ ﻪﺑ ﺪﯾﺪﺟ ﯽﮕﺘﻔﻫ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ ﺎﻔﻄﻟ .ﺖﺳﺍ ﻩﺪﺷ ﺯﺎﻏﺁ ﺪﯾﺪﺟ ﻪﺘﻔﻫ</t>
+        <t id="need_client_update">.ﺪﯿﻨﮐ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ::platformName:: ﺭﺩ ﺍﺭ ﺩﻮﺧ ﯼﺯﺎﺑ ،ﺪﯾﺪﺟ ﯽﮕﺘﻔﻫ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ ﺎﻔﻄﻟ .ﺖﺳﺍ ﻩﺪﺷ ﺯﺎﻏﺁ ﺪﯾﺪﺟ ﻪﺘﻔﻫ</t>
+        <t id="waiting_network">.ﺪﯿﻨﮐ ﺮﺒﺻ ﺎﻔﻄﻟ .ﺭﻭﺮﺳ ﻪﺑ ﻝﺎﺼﺗﺍ ﯼﺍﺮﺑ ﺵﻼﺗ ﻝﺎﺣ ﺭﺩ</t>
+        <t id="no_expeditions">.ﺪﻧﻮﺷﯽﻣ ﻪﻓﺎﺿﺍ ﯼﺩﻭﺯﻪﺑ ﺪﯾﺪﺟ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+        <t id="no_reward_ingame">ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ﺍﺭ ﯼﺯﺎﺑ ،ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ</t>
+        <t id="go_expedition">.ﺎﻫﺖﯾﺭﻮﻣﺎﻣ ﻪﺑ ﻦﺘﻓﺭ</t>
+        <t id="unlock_thskin">![!TownHall] ﻪﺘﺳﻮﭘ ﻥﺩﺮﮐ ﺯﺎﺑ</t>
+        <t id="unlock_skin">!ﺪﯾﺩﺮﮐ ﺯﺎﺑ ﺍﺭ ﻪﺘﺳﻮﭘ ﻦﯾﺍ ﺎﻤﺷ</t>
         <g id="goals">
-            <t id="GProduce">Produce ::value:: {Resource}</t>
-            <t id="GGather">Collect ::value:: {Resource}</t>
-            <t id="GGain">Gain ::value:: {Resource}</t>
-            <t id="GSpend">Spend ::value:: {Resource}</t>
-            <t id="GUnlockTechGeneric">Unlock Knowledge: ::value::</t>
-            <t id="GUnlockTech">Unlock ::value:: times {Tech} Knowledge</t>
-            <t id="GUnlockBlessingGeneric">Unlock ::value:: Blessings</t>
-            <t id="GUnlockBlessing">Unlock {Tech} ::value:: times</t>
-            <t id="GMilitaryPath">Choose the {Path} Military Path ::value:: times</t>
-            <t id="GUnlockAbility">Unlock {Ability} ::value:: times</t>
-            <t id="GReach">Reach ::value:: {Resource}</t>
-            <t id="GExplore">Explore ::value:: {Building}</t>
-            <t id="GDiscover">Discover ::value:: zones</t>
-            <t id="GColonizeBuilding">Colonize ::value:: {Building}</t>
-            <t id="GColonizeZone">Colonize ::value:: zones</t>
-            <t id="GDevelopZone">Develop ::value:: zones</t>
-            <t id="GBuildGeneric">Build ::value:: buildings</t>
-            <t id="GBuild">Build ::value:: {Building}</t>
-            <t id="GImproveBuildingGeneric">Improve ::value:: buildings</t>
-            <t id="GImproveBuilding">Improve ::value:: {Building}</t>
-            <t id="GRepair">Repair ::value:: buildings</t>
-            <t id="GDestroyTH">Destroy ::value:: {Building}</t>
-            <t id="GDestroyBuilding">Destroy ::value:: {Building}</t>
-            <t id="GRecruit">Recruit ::value:: {Unit}</t>
-            <t id="GRecruitOfClan">Recruit ::value:: {Unit} of {TheClanOfTheAnimal}</t>
-            <t id="GSacrifice">Sacrifice ::value:: {Unit}</t>
-            <t id="GAssign">Assign ::value:: {Unit}</t>
-            <t id="GInvoke">Summon ::value:: {Unit}</t>
-            <t id="GDmgWithUnitGeneric">Deal ::value:: damage with your units</t>
-            <t id="GDmgWithUnit">Deal ::value:: damage with {Unit}</t>
-            <t id="GDmgWithUnitOfClan">Deal ::value:: damage with {Unit} of {TheClanOfTheAnimal}</t>
-            <t id="GMjollnir">Deal ::value:: damage with [RelicHammer]</t>
-            <t id="GGleipnir">Deal ::value:: damage with [RelicLynx]</t>
-            <t id="GKill">Kill ::value:: {Unit}</t>
-            <t id="GHeal">Heal ::value:: hitpoints</t>
-            <t id="GHealUnit">Heal ::value:: units</t>
-            <t id="GHealVedr">Heal ::value:: {Unit}</t>
-            <t id="GBefriend">Befriend the {Unit}s ::value:: times</t>
-            <t id="GTrade">Trade ::value:: {Resource}</t>
-            <t id="GBuyRes">Buy ::value:: {Resource}</t>
-            <t id="GForgeToolGeneric">Improve ::value:: tools</t>
-            <t id="GForgeTool">Improve ::value:: {Unit}'s tools</t>
-            <t id="GForgeWeaponGeneric">Improve ::value:: weapons</t>
-            <t id="GForgeWeapon">Improve ::value:: {Unit}'s weapons</t>
-            <t id="GSurviveKraken">Go through the [KrakenAttack] ::value:: times unscathed</t>
-            <t id="GFeast">Throw ::value:: feasts</t>
-            <t id="GClean">Clean ::value:: {Building}</t>
-            <t id="GWinYears">Achieve a victory in less than ::value:: years</t>
-            <t id="GWinKind">Achieve a {WinKind} victory</t>
-            <t id="GEquipTH">Equip ::value:: Town Hall skins from the Treasures menu</t>
-            <t id="GEquipWC">Equip ::value:: Warchief skins from the Treasures menu</t>
-            <t id="GEquipPlaceable">Equip ::value:: decorations from the Treasures menu</t>
-            <t id="GFinishBattle">Finish the "{Battle}" battle ::value:: times</t>
-            <t id="GFinishGame">Finish one game</t>
-            <t id="GFinishGameBiome">Finish one game in Draugrheim</t>
-            <t id="GWinGame">Win one game</t>
-            <t id="GRank">Reach level ::value:: to unlock the {Title} title</t>
-            <t id="GReachLvl">Reach level ::value::</t>
-            <t id="GWinXP">Win ::value:: XP</t>
-            <t id="GWinGP">Win ::value:: [Elo]</t>
-            <t id="GMultiplayer">Play ::value:: games in Multiplayer</t>
-            <t id="GLeague">Reach at least the {League} rank</t>
+            <t id="GProduce">ﺪﯿﻨﮐ ﺪﯿﻟﻮﺗ {Resource} ﺪﺣﺍﻭ ::value::</t>
+            <t id="GGather">ﺪﯿﻨﮐ ﯼﺭﻭﺁﻊﻤﺟ {Resource} ﺪﺣﺍﻭ ::value::</t>
+            <t id="GGain">ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ {Resource} ﺪﺣﺍﻭ ::value::</t>
+            <t id="GSpend">ﺪﯿﻨﮐ ﺝﺮﺧ {Resource} ﺪﺣﺍﻭ ::value::</t>
+            <t id="GUnlockTechGeneric">::value:: :ﺶﻧﺍﺩ ﻥﺩﺮﮐ ﺯﺎﺑ</t>
+            <t id="GUnlockTech">ﺪﯿﻨﮐ ﺯﺎﺑ ﺭﺎﺑ ::value:: ﺍﺭ {Tech} ﺶﻧﺍﺩ</t>
+            <t id="GUnlockBlessingGeneric">ﺪﯿﻨﮐ ﺯﺎﺑ ﺖﮐﺮﺑ ::value::</t>
+            <t id="GUnlockBlessing">ﺪﯿﻨﮐ ﺯﺎﺑ ﺭﺎﺑ ::value:: ﺍﺭ {Tech}</t>
+            <t id="GMilitaryPath">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺭﺎﺑ ::value:: ﺍﺭ {Path} ﯽﻣﺎﻈﻧ ﺮﯿﺴﻣ</t>
+            <t id="GUnlockAbility">ﺪﯿﻨﮐ ﺯﺎﺑ ﺭﺎﺑ ::value:: ﺍﺭ {Ability}</t>
+            <t id="GReach">ﺪﯿﺳﺮﺑ {Resource} ﺪﺣﺍﻭ ::value:: ﻪﺑ</t>
+            <t id="GExplore">ﺪﯿﻨﮐ ﺵﻭﺎﮐ ﺍﺭ {Building} ﺩﺭﻮﻣ ::value::</t>
+            <t id="GDiscover">ﺪﯿﻨﮐ ﻒﺸﮐ ﺍﺭ ﻪﻘﻄﻨﻣ ::value::</t>
+            <t id="GColonizeBuilding">ﺪﯿﻨﮐ ﻑﺮﺼﺗ ﺍﺭ {Building} ﺩﺭﻮﻣ ::value::</t>
+            <t id="GColonizeZone">ﺪﯿﻨﮐ ﻑﺮﺼﺗ ﺍﺭ ﻪﻘﻄﻨﻣ ::value::</t>
+            <t id="GDevelopZone">ﺪﯿﻫﺩ ﻪﻌﺳﻮﺗ ﺍﺭ ﻪﻘﻄﻨﻣ ::value::</t>
+            <t id="GBuildGeneric">ﺪﯾﺯﺎﺴﺑ ﻥﺎﻤﺘﺧﺎﺳ ::value::</t>
+            <t id="GBuild">ﺪﯾﺯﺎﺴﺑ {Building} ﺩﺪﻋ ::value::</t>
+            <t id="GImproveBuildingGeneric">ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺍﺭ ﻥﺎﻤﺘﺧﺎﺳ ::value::</t>
+            <t id="GImproveBuilding">ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺍﺭ {Building} ﺩﺪﻋ ::value::</t>
+            <t id="GRepair">ﺪﯿﻨﮐ ﺮﯿﻤﻌﺗ ﺍﺭ ﻥﺎﻤﺘﺧﺎﺳ ::value::</t>
+            <t id="GDestroyTH">ﺪﯿﻨﮐ ﺩﻮﺑﺎﻧ ﺍﺭ {Building} ﺩﺪﻋ ::value::</t>
+            <t id="GDestroyBuilding">ﺪﯿﻨﮐ ﺩﻮﺑﺎﻧ ﺍﺭ {Building} ﺩﺪﻋ ::value::</t>
+            <t id="GRecruit">ﺪﯿﻨﮐ ﻡﺍﺪﺨﺘﺳﺍ {Unit} ﺩﺪﻋ ::value::</t>
+            <t id="GRecruitOfClan">ﺪﯿﻨﮐ ﻡﺍﺪﺨﺘﺳﺍ {TheClanOfTheAnimal} ﺯﺍ {Unit} ﺩﺪﻋ ::value::</t>
+            <t id="GSacrifice">ﺪﯿﻨﮐ ﯽﻧﺎﺑﺮﻗ {Unit} ﺩﺪﻋ ::value::</t>
+            <t id="GAssign">ﺪﯾﺭﺎﻤﮕﺑ {Unit} ﺩﺪﻋ ::value::</t>
+            <t id="GInvoke">ﺪﯿﻨﮐ ﺭﺎﻀﺣﺍ {Unit} ﺩﺪﻋ ::value::</t>
+            <t id="GDmgWithUnitGeneric">ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺐﯿﺳﺁ ::value:: ﺩﻮﺧ ﯼﺎﻫﻭﺮﯿﻧ ﺎﺑ</t>
+            <t id="GDmgWithUnit">ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺐﯿﺳﺁ ::value:: ﺭﺍﺪﻘﻣ {Unit} ﺎﺑ</t>
+            <t id="GDmgWithUnitOfClan">ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺐﯿﺳﺁ ::value:: ﺭﺍﺪﻘﻣ {TheClanOfTheAnimal} ﺯﺍ {Unit} ﺎﺑ</t>
+            <t id="GMjollnir">ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺐﯿﺳﺁ ::value:: ﺭﺍﺪﻘﻣ [RelicHammer] ﺎﺑ</t>
+            <t id="GGleipnir">ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺐﯿﺳﺁ ::value:: ﺭﺍﺪﻘﻣ [RelicLynx] ﺎﺑ</t>
+            <t id="GKill">ﺪﯿﺸﮑﺑ ﺍﺭ {Unit} ﺩﺪﻋ ::value::</t>
+            <t id="GHeal">ﺪﯿﻨﮐ ﯽﺑﺎﯾﺯﺎﺑ ﯽﺘﻣﻼﺳ ﺯﺎﯿﺘﻣﺍ ::value::</t>
+            <t id="GHealUnit">ﺪﯿﻨﮐ ﻥﺎﻣﺭﺩ ﺍﺭ ﻭﺮﯿﻧ ::value::</t>
+            <t id="GHealVedr">ﺪﯿﻨﮐ ﻥﺎﻣﺭﺩ ﺍﺭ {Unit} ﺩﺪﻋ ::value::</t>
+            <t id="GBefriend">ﺪﯾﻮﺷ ﺖﺳﻭﺩ ﺎﻫ{Unit} ﺎﺑ ﺭﺎﺑ ::value::</t>
+            <t id="GTrade">ﺪﯿﻨﮐ ﻪﻟﺩﺎﺒﻣ {Resource} ﺪﺣﺍﻭ ::value::</t>
+            <t id="GBuyRes">ﺪﯾﺮﺨﺑ {Resource} ﺪﺣﺍﻭ ::value::</t>
+            <t id="GForgeToolGeneric">ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺍﺭ ﺭﺍﺰﺑﺍ ::value::</t>
+            <t id="GForgeTool">ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺍﺭ {Unit} ﺭﺍﺰﺑﺍ ::value::</t>
+            <t id="GForgeWeaponGeneric">ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺍﺭ ﺡﻼﺳ ::value::</t>
+            <t id="GForgeWeapon">ﺪﯿﻫﺩ ﺎﻘﺗﺭﺍ ﺍﺭ {Unit} ﺡﻼﺳ ::value::</t>
+            <t id="GSurviveKraken">ﺪﯾﺮﺒﺑ ﺭﺩ ﻪﺑ ﻢﻟﺎﺳ ﻥﺎﺟ [KrakenAttack] ﺯﺍ ﺭﺎﺑ ::value::</t>
+            <t id="GFeast">ﺪﯿﻨﮐ ﺎﭘﺮﺑ ﻦﺸﺟ ::value::</t>
+            <t id="GClean">ﺪﯿﻨﮐ ﯼﺯﺎﺳﮎﺎﭘ ﺍﺭ {Building} ﺩﺭﻮﻣ ::value::</t>
+            <t id="GWinYears">ﺪﯿﺳﺮﺑ ﯼﺯﻭﺮﯿﭘ ﻪﺑ ﻝﺎﺳ ::value:: ﺯﺍ ﺮﺘﻤﮐ ﺭﺩ</t>
+            <t id="GWinKind">ﺪﯾﺭﻭﺁ ﺖﺳﺩ ﻪﺑ {WinKind} ﯼﺯﻭﺮﯿﭘ ﮏﯾ</t>
+            <t id="GEquipTH">ﺪﯿﻨﮐ ﺰﻬﺠﻣ ﺎﻫﻪﻨﯿﺠﻨﮔ ﯼﻮﻨﻣ ﺯﺍ ﺍﺭ ﺮﻬﺷ ﺭﻻﺎﺗ ﻪﺘﺳﻮﭘ ::value::</t>
+            <t id="GEquipWC">ﺪﯿﻨﮐ ﺰﻬﺠﻣ ﺎﻫﻪﻨﯿﺠﻨﮔ ﯼﻮﻨﻣ ﺯﺍ ﺍﺭ ﻩﺪﻧﺎﻣﺮﻓ ﻪﺘﺳﻮﭘ ::value::</t>
+            <t id="GEquipPlaceable">ﺪﯿﻨﮐ ﺰﻬﺠﻣ ﺎﻫﻪﻨﯿﺠﻨﮔ ﯼﻮﻨﻣ ﺯﺍ ﺍﺭ ﺕﺎﻨﯿﺋﺰﺗ ::value::</t>
+            <t id="GFinishBattle">ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ﺭﺎﺑ ::value:: ﺍﺭ «{Battle}» ﺩﺮﺒﻧ</t>
+            <t id="GFinishGame">ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ﺍﺭ ﯼﺯﺎﺑ ﮏﯾ</t>
+            <t id="GFinishGameBiome">ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ﻢﯾﺎﻫﺮﮔﻭﺍﺭﺩ ﺭﺩ ﺍﺭ ﯼﺯﺎﺑ ﮏﯾ</t>
+            <t id="GWinGame">ﺪﯾﺮﺒﺑ ﺍﺭ ﯼﺯﺎﺑ ﮏﯾ</t>
+            <t id="GRank">ﺪﯿﺳﺮﺑ ::value:: ﺢﻄﺳ ﻪﺑ {Title} ﺐﻘﻟ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+            <t id="GReachLvl">ﺪﯿﺳﺮﺑ ::value:: ﺢﻄﺳ ﻪﺑ</t>
+            <t id="GWinXP">ﺪﯿﻨﮐ ﺐﺴﮐ ﻪﺑﺮﺠﺗ ﺯﺎﯿﺘﻣﺍ ::value::</t>
+            <t id="GWinGP">ﺪﯿﻨﮐ ﺐﺴﮐ [Elo] ::value::</t>
+            <t id="GMultiplayer">ﺪﯿﻫﺩ ﻡﺎﺠﻧﺍ ﻩﺮﻔﻧﺪﻨﭼ ﯼﺯﺎﺑ ::value::</t>
+            <t id="GLeague">ﺪﯿﺳﺮﺑ {League} ﻪﺒﺗﺭ ﻪﺑ ﻞﻗﺍﺪﺣ</t>
         </g>
-        <t id="step_conquest_desc">Finish the "::battleName::" Conquest battle with ::theClanOfTheAnimal::.</t>
+        <t id="step_conquest_desc">.ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ::theClanOfTheAnimal:: ﺎﺑ ﺍﺭ «::battleName::» ﺢﺘﻓ ﺩﺮﺒﻧ</t>
         <g id="tabs_name">
-            <t id="settler">Discovery Expeditions</t>
-            <t id="weekly">Periodic Expeditions</t>
-            <t id="feats">Master Expeditions</t>
-            <t id="season">Seasonal Expeditions</t>
+            <t id="settler">ﺵﻭﺎﮐ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="weekly">ﯼﺍﻩﺭﻭﺩ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="feats">ﯼﺩﺎﺘﺳﺍ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="season">ﯽﻠﺼﻓ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
         </g>
         <g id="cat_name">
-            <t id="weekly">Weekly Expeditions</t>
-            <t id="daily">Recurring Expeditions</t>
-            <t id="tutorial">Discovery Expeditions</t>
-            <t id="season">Seasonal Expeditions</t>
-            <t id="event">Event Expeditions</t>
-            <t id="leveling">Ranks Expeditions</t>
-            <t id="ranked">Ranked Expeditions</t>
-            <t id="campaign">Campaign Expeditions</t>
-            <t id="conquest">Conquest Expeditions</t>
-            <t id="achievement">Achievement Expeditions</t>
+            <t id="weekly">ﯽﮕﺘﻔﻫ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="daily">ﻩﺪﻧﻮﺷﺭﺍﺮﮑﺗ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="tutorial">ﺵﻭﺎﮐ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="season">ﯽﻠﺼﻓ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="event">ﺩﺍﺪﯾﻭﺭ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="leveling">ﯼﺪﻨﺑﻪﺒﺗﺭ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="ranked">ﯽﺘﺑﺎﻗﺭ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="campaign">ﯽﻧﺎﺘﺳﺍﺩ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="conquest">ﺢﺘﻓ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+            <t id="achievement">ﺎﻫﺩﺭﻭﺎﺘﺳﺩ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
         </g>
-        <t id="reward_list">Reward:</t>
-        <t id="step_unlock">Congrats, you have unlocked a new step! You win:</t>
-        <t id="step_unlock_error">This step can't be unlocked. Network error: ::errorCode::</t>
-        <t id="step_unlock_error_null">This step can't be unlocked due to an unkown network error.</t>
-        <t id="step_unlock_error_quota">You already obtained the reward.</t>
-        <t id="weekly_expeditions">Weekly Expeditions</t>
-        <t id="current_expeditions">Current Expeditions</t>
-        <t id="past_expeditions">Past Expeditions</t>
+        <t id="reward_list">:ﺵﺍﺩﺎﭘ</t>
+        <t id="step_unlock">:ﺎﻤﺷ ﺵﺍﺩﺎﭘ !ﺪﯾﺩﺮﮐ ﺯﺎﺑ ﺍﺭ ﯼﺪﯾﺪﺟ ﻪﻠﺣﺮﻣ ،ﮏﯾﺮﺒﺗ</t>
+        <t id="step_unlock_error">::errorCode:: :ﻪﮑﺒﺷ ﯼﺎﻄﺧ .ﺖﺴﯿﻧ ﻥﺪﺷ ﺯﺎﺑ ﻞﺑﺎﻗ ﻪﻠﺣﺮﻣ ﻦﯾﺍ</t>
+        <t id="step_unlock_error_null">.ﺖﺴﯿﻧ ﻥﺪﺷ ﺯﺎﺑ ﻞﺑﺎﻗ ﻪﮑﺒﺷ ﺺﺨﺸﻣﺎﻧ ﯼﺎﻄﺧ ﮏﯾ ﻞﯿﻟﺩ ﻪﺑ ﻪﻠﺣﺮﻣ ﻦﯾﺍ</t>
+        <t id="step_unlock_error_quota">.ﺪﯾﺍﻩﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ ﺍﺭ ﺵﺍﺩﺎﭘ ﻦﯾﺍ ﺮﺗﺶﯿﭘ ﺎﻤﺷ</t>
+        <t id="weekly_expeditions">ﯽﮕﺘﻔﻫ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+        <t id="current_expeditions">ﯽﻠﻌﻓ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
+        <t id="past_expeditions">ﻪﺘﺷﺬﮔ ﯼﺎﻫﺖﯾﺭﻮﻣﺎﻣ</t>
         <g id="forge">
             <t id="menu_button">ﺎﻫﻪﻨﯿﺠﻨﮔ</t>
-            <t id="sort_by">Sort by</t>
+            <t id="sort_by">ﺱﺎﺳﺍ ﺮﺑ ﯼﺯﺎﺳﺐﺗﺮﻣ</t>
             <t id="sort_clan">ﻪﻠﯿﺒﻗ</t>
-            <t id="sort_default">Default</t>
-            <t id="sort_name">Name A-&gt;Z</t>
-            <t id="sort_name_inv">Name Z-&gt;A</t>
-            <t id="sort_rarity">Rarity (ascending)</t>
-            <t id="sort_rarity_inv">Rarity (descending)</t>
-            <t id="sort_date">Date</t>
-            <t id="tab_resources">Tablets</t>
-            <t id="tab_townhalls">Town Halls</t>
-            <t id="tab_warchiefs">Warchiefs</t>
-            <t id="tab_units">Units</t>
-            <t id="tab_placeables">Decorations</t>
-            <t id="tab_ornaments">Ornaments</t>
-            <t id="filter">Filter</t>
-            <t id="filter_all">All</t>
-            <t id="filter_unlockable">Unlockable</t>
-            <t id="filter_owned">Owned</t>
-            <t id="filter_equiped">Equipped</t>
-            <t id="filter_generic">Generic</t>
-            <t id="acquired_filter">Acquired Filter</t>
-            <t id="clan_filter">Clan Filter</t>
-            <t id="skin_owned">Owned</t>
-            <t id="skin_locked_dlc">Locked</t>
-            <t id="skin_locked_expe">Special</t>
-            <t id="skin_locked_redeem">Special</t>
-            <t id="unlock">Unlock</t>
-            <t id="confirm_unlock">Are you sure you want to unlock ::cosmetic_name:: at the cost of ::price::?</t>
-            <t id="buy_clan">Buy clan</t>
-            <t id="need_clan">You need to unlock ::theClanOfTheAnimal:: to be able to unlock this skin.</t>
-            <t id="need_expe">You need to complete ::expeditionName:: expedition to be able to unlock this skin.</t>
-            <t id="need_redeem">You need to use a redeem code to be able to unlock this skin.</t>
-            <t id="need_bifrost">You need to finish a Bifrost game in Classic or Challenge difficuly to unlock this skin.</t>
-            <t id="need_platinium">Earn every achievements to unlock this skin.</t>
-            <t id="expe_completed">You own this skin because you have completed ::expeditionName:: expedition.</t>
-            <t id="replace">Click to replace</t>
-            <t id="equip">Click to equip</t>
-            <t id="unequip">Click to unequip</t>
-            <t id="equipped">Equipped</t>
-            <t id="equip_for">Equip for:</t>
-            <t id="equip_placeable">Equip:</t>
-            <t id="no_resources">No resource to display.</t>
-            <t id="no_townhalls">No Town Hall to display.</t>
-            <t id="no_units">No Units to display.</t>
-            <t id="no_placeables">No Decoration to display.</t>
-            <t id="no_ornaments">No Ornaments to display.</t>
-            <t id="more_wc_coming_soon">More warchief skins coming soon for this clan.</t>
-            <t id="more_th_coming_soon">More town hall skins coming soon for this clan.</t>
-            <t id="convert">Convert your Stones</t>
-            <t id="convert_gain">to gain</t>
-            <t id="nothing_covert">Choose some Stones to convert</t>
-            <t id="cant_convert">You don't have enough resources to convert</t>
-            <t id="cant_unlock">You don't have enough resources to unlock</t>
-            <t id="do_convert">Convert</t>
+            <t id="sort_default">ﺽﺮﻓﺶﯿﭘ</t>
+            <t id="sort_name">(ﯼ ﺎﺗ ﻒﻟﺍ) ﻡﺎﻧ</t>
+            <t id="sort_name_inv">(ﻒﻟﺍ ﺎﺗ ﯼ) ﻡﺎﻧ</t>
+            <t id="sort_rarity">(ﯼﺩﻮﻌﺻ) ﯽﺑﺎﯿﻤﮐ</t>
+            <t id="sort_rarity_inv">(ﯽﻟﻭﺰﻧ) ﯽﺑﺎﯿﻤﮐ</t>
+            <t id="sort_date">ﺦﯾﺭﺎﺗ</t>
+            <t id="tab_resources">ﺡﺍﻮﻟﺍ</t>
+            <t id="tab_townhalls">ﺮﻬﺷ ﯼﺎﻫﺭﻻﺎﺗ</t>
+            <t id="tab_warchiefs">ﻥﺎﻫﺪﻧﺎﻣﺮﻓ</t>
+            <t id="tab_units">ﺎﻫﻭﺮﯿﻧ</t>
+            <t id="tab_placeables">ﺕﺎﻨﯿﺋﺰﺗ</t>
+            <t id="tab_ornaments">ﺕﻻﺁﺭﻮﯾﺯ</t>
+            <t id="filter">ﺮﺘﻠﯿﻓ</t>
+            <t id="filter_all">ﻪﻤﻫ</t>
+            <t id="filter_unlockable">ﻥﺩﺮﮐ ﺯﺎﺑ ﻞﺑﺎﻗ</t>
+            <t id="filter_owned">ﺎﻫﯽﯾﺍﺭﺍﺩ</t>
+            <t id="filter_equiped">ﻩﺪﺷﺰﻬﺠﻣ</t>
+            <t id="filter_generic">ﯽﻣﻮﻤﻋ</t>
+            <t id="acquired_filter">ﺖﯿﮑﻟﺎﻣ ﺖﯿﻌﺿﻭ ﺮﺘﻠﯿﻓ</t>
+            <t id="clan_filter">ﻪﻠﯿﺒﻗ ﺮﺘﻠﯿﻓ</t>
+            <t id="skin_owned">ﺪﯾﺭﺍﺩ ﺭﺎﯿﺘﺧﺍ ﺭﺩ</t>
+            <t id="skin_locked_dlc">ﻩﺪﺷﻞﻔﻗ</t>
+            <t id="skin_locked_expe">ﻩﮋﯾﻭ</t>
+            <t id="skin_locked_redeem">ﻩﮋﯾﻭ</t>
+            <t id="unlock">ﻥﺩﺮﮐ ﺯﺎﺑ</t>
+            <t id="confirm_unlock">؟ﺪﯿﻨﮐ ﺯﺎﺑ ::price:: ﺖﻤﯿﻗ ﻪﺑ ﺍﺭ ::cosmetic_name:: ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ</t>
+            <t id="buy_clan">ﻪﻠﯿﺒﻗ ﺪﯾﺮﺧ</t>
+            <t id="need_clan">.ﺪﯿﻨﮐ ﺯﺎﺑ ﺍﺭ ::theClanOfTheAnimal:: ﺪﯾﺎﺑ ﺍﺪﺘﺑﺍ ،ﻪﺘﺳﻮﭘ ﻦﯾﺍ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+            <t id="need_expe">.ﺪﯿﻨﮐ ﻞﯿﻤﮑﺗ ﺍﺭ ::expeditionName:: ﺖﯾﺭﻮﻣﺎﻣ ﺪﯾﺎﺑ ،ﻪﺘﺳﻮﭘ ﻦﯾﺍ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+            <t id="need_redeem">.ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﻪﯾﺪﻫ ﺪﮐ ﮏﯾ ﺯﺍ ﺪﯾﺎﺑ ،ﻪﺘﺳﻮﭘ ﻦﯾﺍ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+            <t id="need_bifrost">.ﺪﯿﻧﺎﺳﺮﺑ ﻥﺎﯾﺎﭘ ﻪﺑ ﯽﺸﻟﺎﭼ ﺎﯾ ﮏﯿﺳﻼﮐ ﯽﺘﺨﺳ ﻪﺟﺭﺩ ﺭﺩ ﺍﺭ ﺖﺳﺍﺮﻔﯿﺑ ﯼﺯﺎﺑ ﮏﯾ ﺪﯾﺎﺑ ،ﻪﺘﺳﻮﭘ ﻦﯾﺍ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+            <t id="need_platinium">.ﺪﯿﻨﮐ ﺐﺴﮐ ﺍﺭ ﺎﻫﺩﺭﻭﺎﺘﺳﺩ ﻡﺎﻤﺗ ،ﻪﺘﺳﻮﭘ ﻦﯾﺍ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ</t>
+            <t id="expe_completed">.ﺪﯿﺘﺴﻫ ﻪﺘﺳﻮﭘ ﻦﯾﺍ ﮏﻟﺎﻣ ::expeditionName:: ﺖﯾﺭﻮﻣﺎﻣ ﻞﯿﻤﮑﺗ ﻞﯿﻟﺩ ﻪﺑ</t>
+            <t id="replace">ﺪﯿﻨﮐ ﮏﯿﻠﮐ ﯽﻨﯾﺰﮕﯾﺎﺟ ﯼﺍﺮﺑ</t>
+            <t id="equip">ﺪﯿﻨﮐ ﮏﯿﻠﮐ ﺰﯿﻬﺠﺗ ﯼﺍﺮﺑ</t>
+            <t id="unequip">ﺪﯿﻨﮐ ﮏﯿﻠﮐ ﻦﺘﺷﺍﺩﺮﺑ ﯼﺍﺮﺑ</t>
+            <t id="equipped">ﻩﺪﺷﺰﻬﺠﻣ</t>
+            <t id="equip_for">:ﯼﺍﺮﺑ ﺰﯿﻬﺠﺗ</t>
+            <t id="equip_placeable">:ﺰﯿﻬﺠﺗ</t>
+            <t id="no_resources">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺶﯾﺎﻤﻧ ﯼﺍﺮﺑ ﯽﻌﺒﻨﻣ</t>
+            <t id="no_townhalls">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺶﯾﺎﻤﻧ ﯼﺍﺮﺑ ﯼﺮﻬﺷ ﺭﻻﺎﺗ</t>
+            <t id="no_units">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺶﯾﺎﻤﻧ ﯼﺍﺮﺑ ﯽﯾﻭﺮﯿﻧ</t>
+            <t id="no_placeables">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺶﯾﺎﻤﻧ ﯼﺍﺮﺑ ﯽﺗﺎﻨﯿﺋﺰﺗ</t>
+            <t id="no_ornaments">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺶﯾﺎﻤﻧ ﯼﺍﺮﺑ ﯽﺗﻻﺁﺭﻮﯾﺯ</t>
+            <t id="more_wc_coming_soon">.ﺪﻧﻮﺷﯽﻣ ﻪﻓﺎﺿﺍ ﯼﺩﻭﺯﻪﺑ ﻪﻠﯿﺒﻗ ﻦﯾﺍ ﻩﺪﻧﺎﻣﺮﻓ ﯼﺍﺮﺑ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﻪﺘﺳﻮﭘ</t>
+            <t id="more_th_coming_soon">.ﺪﻧﻮﺷﯽﻣ ﻪﻓﺎﺿﺍ ﯼﺩﻭﺯﻪﺑ ﻪﻠﯿﺒﻗ ﻦﯾﺍ ﺮﻬﺷ ﺭﻻﺎﺗ ﯼﺍﺮﺑ ﯼﺮﺘﺸﯿﺑ ﯼﺎﻫﻪﺘﺳﻮﭘ</t>
+            <t id="convert">ﺎﻤﺷ ﯼﺎﻫﮓﻨﺳ ﻞﯾﺪﺒﺗ</t>
+            <t id="convert_gain">ﺖﻓﺎﯾﺭﺩ ﯼﺍﺮﺑ</t>
+            <t id="nothing_covert">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻞﯾﺪﺒﺗ ﯼﺍﺮﺑ ﮓﻨﺳ ﯼﺩﺍﺪﻌﺗ</t>
+            <t id="cant_convert">ﺪﯾﺭﺍﺪﻧ ﻞﯾﺪﺒﺗ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﻊﺑﺎﻨﻣ</t>
+            <t id="cant_unlock">ﺪﯾﺭﺍﺪﻧ ﻥﺩﺮﮐ ﺯﺎﺑ ﯼﺍﺮﺑ ﯽﻓﺎﮐ ﻊﺑﺎﻨﻣ</t>
+            <t id="do_convert">ﻞﯾﺪﺒﺗ</t>
             <g id="gallery">
-                <t id="title">Gallery</t>
-                <t id="artist">Artist:</t>
+                <t id="title">ﯼﺮﻟﺎﮔ</t>
+                <t id="artist">:ﺪﻨﻣﺮﻨﻫ</t>
                 <g id="lock_reason">
-                    <t id="expedition">You need to complete <font color="#R"><b>::expeditionName::</b></font>.</t>
+                    <t id="expedition">.ﺪﯿﻨﮐ ﻞﯿﻤﮑﺗ ﺍﺭ <font color="#R"><b>::expeditionName::</b></font> ﺪﯾﺎﺑ</t>
                 </g>
             </g>
             <g id="redeem">
-                <t id="title">Redeem Code</t>
-                <t id="button">Redeem</t>
-                <t id="enter_code">Enter Code</t>
-                <t id="explanation">Here you can redeem codes you obtained from our communication platforms or partners to unlock one or more cosmetics for free.</t>
-                <t id="successful">You obtained the following items:</t>
+                <t id="title">ﻪﯾﺪﻫ ﺪﮐ</t>
+                <t id="button">ﺪﮐ ﺖﺒﺛ</t>
+                <t id="enter_code">ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺍﺭ ﺪﮐ</t>
+                <t id="explanation">.ﺪﯿﻨﮐ ﺯﺎﺑ ﻥﺎﮕﯾﺍﺭﻪﺑ ﺍﺭ ﯽﻨﯿﺋﺰﺗ ﻢﺘﯾﺁ ﺪﻨﭼ ﺎﯾ ﮏﯾ ﺎﺗ ﺪﯿﻨﮐ ﺩﺭﺍﻭ ﺪﯾﺍﻩﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ ﺎﻣ ﯼﺎﮐﺮﺷ ﺎﯾ ﺎﻣ ﯽﻃﺎﺒﺗﺭﺍ ﯼﺎﻫﻡﺮﻔﺘﻠﭘ ﺯﺍ ﻪﮐ ﺍﺭ ﯽﯾﺎﻫﺪﮐ ﺪﯿﻧﺍﻮﺗﯽﻣ ﺎﺠﻨﯾﺍ ﺭﺩ</t>
+                <t id="successful">:ﺪﯾﺩﺮﮐ ﺖﻓﺎﯾﺭﺩ ﺍﺭ ﺮﯾﺯ ﯼﺎﻫﻢﺘﯾﺁ</t>
                 <g id="error">
-                    <t id="unavailable">Too many wrong codes were submitted recently, please try again later.</t>
-                    <t id="already_used">This code has already been used.</t>
-                    <t id="already_got">You already have this cosmetic.</t>
-                    <t id="unknown">An unknown error has occured.</t>
+                    <t id="unavailable">.ﺪﯿﻨﮐ ﺵﻼﺗ ﻩﺭﺎﺑﻭﺩ ﺍﺪﻌﺑ ﺎﻔﻄﻟ ،ﺖﺳﺍ ﻩﺪﺷ ﺖﺒﺛ ﺍﺮﯿﺧﺍ ﻩﺎﺒﺘﺷﺍ ﺪﮐ ﯼﺩﺎﯾﺯ ﺩﺍﺪﻌﺗ</t>
+                    <t id="already_used">.ﺖﺳﺍ ﻩﺪﺷ ﻩﺩﺎﻔﺘﺳﺍ ﻼﺒﻗ ﺪﮐ ﻦﯾﺍ</t>
+                    <t id="already_got">.ﺪﯾﺭﺍﺩ ﺍﺭ ﯽﻨﯿﺋﺰﺗ ﻢﺘﯾﺁ ﻦﯾﺍ ﻞﺒﻗ ﺯﺍ ﺎﻤﺷ</t>
+                    <t id="unknown">.ﺖﺳﺍ ﻩﺩﺍﺩ ﺥﺭ ﯽﺼﺨﺸﻣﺎﻧ ﯼﺎﻄﺧ</t>
                 </g>
             </g>
-            <t id="new_treasures">Congratulations! You unlocked new treasures!</t>
+            <t id="new_treasures">!ﺪﯾﺩﺮﮐ ﺯﺎﺑ ﯼﺪﯾﺪﺟ ﯼﺎﻫﻪﻨﯿﺠﻨﮔ ﺎﻤﺷ !ﮏﯾﺮﺒﺗ</t>
         </g>
-        <t id="oneVictory">1 victory</t>
-        <t id="nbVictories">::nb:: victories</t>
+        <t id="oneVictory">ﯼﺯﻭﺮﯿﭘ ۱</t>
+        <t id="nbVictories">ﯼﺯﻭﺮﯿﭘ ::nb::</t>
     </g>
     <g id="campaign">
-        <t id="back">Back to Menu</t>
-        <t id="chapter">CHAPTER ::x::</t>
-        <t id="act">Act ::x::</t>
-        <t id="cinematic_play">PLAY</t>
-        <t id="cinematic_locked">LOCKED</t>
-        <t id="cinematic_act_ending">ACT ENDING</t>
-        <t id="cinematic_prologue">PROLOGUE</t>
-        <t id="cinematic_epilogue">EPILOGUE</t>
-        <t id="main_objectives">Objectives</t>
-        <t id="bonus">Bonus</t>
-        <t id="bonus_objectives">Bonus Objectives</t>
-        <t id="bonus_hidden">Bonus objectives will be revealed once you complete the chapter for the first time.</t>
-        <t id="select_bannerman">Select a Bannerman</t>
-        <t id="change_bannerman">Change Bannerman</t>
-        <t id="skip">Skip &gt;</t>
-        <t id="allied_banner">Ally</t>
-        <t id="no_build">Building unavailable in this chapter</t>
-        <t id="all_bonuses_unlocked">Congratulations! You can now use Story Mode Heroes as Warchiefs in single-player and multiplayer modes!</t>
-        <t id="fame_bear">Inherited lineage</t>
-        <t id="select_advisor">Select Advisor</t>
-        <t id="change_advisor">Change Advisor</t>
-        <t id="tip_select_advisor">You need to select an advisor</t>
-        <t id="advisor">Advisor</t>
-        <t id="bonuses">Bonuses</t>
-        <t id="objectives">Objectives</t>
-        <t id="resolution">Resolution</t>
-        <t id="complete_mission_advisor">Complete the mission with this advisor</t>
-        <t id="advisor_alive">(With [!::advisorId::] still alive)</t>
+        <t id="back">ﻮﻨﻣ ﻪﺑ ﺖﺸﮔﺯﺎﺑ</t>
+        <t id="chapter">::x:: ﻞﺼﻓ</t>
+        <t id="act">::x:: ﻩﺩﺮﭘ</t>
+        <t id="cinematic_play">ﺶﺨﭘ</t>
+        <t id="cinematic_locked">ﻩﺪﺷﻞﻔﻗ</t>
+        <t id="cinematic_act_ending">ﻩﺩﺮﭘ ﻥﺎﯾﺎﭘ</t>
+        <t id="cinematic_prologue">ﺪﻣﺁﺭﺩﺶﯿﭘ</t>
+        <t id="cinematic_epilogue">ﺭﺎﺘﻔﮔﺲﭘ</t>
+        <t id="main_objectives">ﻑﺍﺪﻫﺍ</t>
+        <t id="bonus">ﺵﺍﺩﺎﭘ</t>
+        <t id="bonus_objectives">ﯽﻋﺮﻓ ﻑﺍﺪﻫﺍ</t>
+        <t id="bonus_hidden">.ﺪﺷ ﺪﻨﻫﺍﻮﺧ ﺭﺎﮑﺷﺁ ﺭﺎﺑ ﻦﯿﺘﺴﺨﻧ ﯼﺍﺮﺑ ﻞﺼﻓ ﻦﯾﺍ ﻞﯿﻤﮑﺗ ﺯﺍ ﺲﭘ ﯽﻋﺮﻓ ﻑﺍﺪﻫﺍ</t>
+        <t id="select_bannerman">ﺭﺍﺪﻤﭼﺮﭘ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="change_bannerman">ﺭﺍﺪﻤﭼﺮﭘ ﺮﯿﯿﻐﺗ</t>
+        <t id="skip">« ﻥﺩﺮﮐ ﺩﺭ</t>
+        <t id="allied_banner">ﺪﺤﺘﻣ</t>
+        <t id="no_build">ﺖﺴﯿﻧ ﺱﺮﺘﺳﺩ ﺭﺩ ﻞﺼﻓ ﻦﯾﺍ ﺭﺩ ﻥﺎﻤﺘﺧﺎﺳ</t>
+        <t id="all_bonuses_unlocked">!ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ ﻩﺮﻔﻧﺪﻨﭼ ﻭ ﻩﺮﻔﻧﮏﺗ ﯼﺎﻫﺖﻟﺎﺣ ﺭﺩ ﮓﻨﺟ ﻩﺪﻧﺎﻣﺮﻓ ﻥﺍﻮﻨﻋ ﻪﺑ ﯽﻧﺎﺘﺳﺍﺩ ﺶﺨﺑ ﻥﺎﻧﺎﻣﺮﻬﻗ ﺯﺍ ﺪﯿﻧﺍﻮﺗﯽﻣ ﻥﻮﻨﮐﺍ !ﮏﯾﺮﺒﺗ</t>
+        <t id="fame_bear">ﯽﺛﻭﺭﻮﻣ ﺭﺎﺒﺗ</t>
+        <t id="select_advisor">ﺭﻭﺎﺸﻣ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="change_advisor">ﺭﻭﺎﺸﻣ ﺮﯿﯿﻐﺗ</t>
+        <t id="tip_select_advisor">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺭﻭﺎﺸﻣ ﮏﯾ ﺪﯾﺎﺑ</t>
+        <t id="advisor">ﺭﻭﺎﺸﻣ</t>
+        <t id="bonuses">ﺎﻫﺵﺍﺩﺎﭘ</t>
+        <t id="objectives">ﻑﺍﺪﻫﺍ</t>
+        <t id="resolution">ﻡﺎﺟﺮﻓ</t>
+        <t id="complete_mission_advisor">ﺪﯿﻨﮐ ﻞﯿﻤﮑﺗ ﺭﻭﺎﺸﻣ ﻦﯾﺍ ﺎﺑ ﺍﺭ ﺖﯾﺭﻮﻣﺄﻣ</t>
+        <t id="advisor_alive">(ﺖﺳﺍ ﻩﺪﻧﺯ ﻥﺎﻨﭽﻤﻫ [!::advisorId::] ﻪﮐ ﯽﻟﺎﺣ ﺭﺩ)</t>
     </g>
     <g id="conquest">
         <g id="menu">
@@ -3264,358 +3264,358 @@
         </g>
     </g>
     <g id="editor">
-        <t id="title">Creative</t>
-        <t id="tag">Editor</t>
-        <t id="tag_mod">Modded game</t>
-        <t id="create">Create map</t>
-        <t id="load">Edit map</t>
-        <t id="save">Save map</t>
-        <t id="saved_maps">Saved maps</t>
-        <t id="back">Return to map</t>
-        <t id="how_to">How to Mod</t>
-        <t id="mod_list">Installed Mods</t>
-        <t id="get_mod">Get Mods</t>
-        <t id="upload">Upload Mod</t>
-        <t id="launch_hide">Launch Northgard Editor</t>
-        <t id="zone_id">Zone ::zoneId:::</t>
-        <t id="max_buildings">Max</t>
-        <t id="bt_choose">Add Mods</t>
-        <t id="no_choose_mod">You don't have any valid Mod.</t>
-        <t id="choose_win">Select the Mods you want to add in your game:</t>
-        <t id="victory_desc">Mods</t>
-        <t id="local_mods">Local Mods</t>
-        <t id="uploaded_mods">My uploaded Mods</t>
-        <t id="empty_mod">This Mod is empty.</t>
-        <t id="obsolete_mod">This Mod's map is obsolete. In case of a published Mod, the Mod author needs to re-open its map in the Map Editor, then save and update Steam Workshop with its new saved map.</t>
-        <t id="already_map_mod">You can only select one Mod with an edited map.</t>
-        <t id="already_script_mod">You can only select one Mod with a script.</t>
-        <t id="has_error">This Mod contains some major errors. Please fix them in the Map Editor.</t>
+        <t id="title">ﻪﻧﺎﻗﻼﺧ</t>
+        <t id="tag">ﺮﮕﺸﯾﺍﺮﯾﻭ</t>
+        <t id="tag_mod">ﺩﺎﻣ ﺎﺑ ﯼﺯﺎﺑ</t>
+        <t id="create">ﻪﺸﻘﻧ ﺖﺧﺎﺳ</t>
+        <t id="load">ﻪﺸﻘﻧ ﺶﯾﺍﺮﯾﻭ</t>
+        <t id="save">ﻪﺸﻘﻧ ﻩﺮﯿﺧﺫ</t>
+        <t id="saved_maps">ﻩﺪﺷﻩﺮﯿﺧﺫ ﯼﺎﻫﻪﺸﻘﻧ</t>
+        <t id="back">ﻪﺸﻘﻧ ﻪﺑ ﺖﺸﮔﺯﺎﺑ</t>
+        <t id="how_to">ﺩﺎﻣ ﺖﺧﺎﺳ ﺵﺯﻮﻣﺁ</t>
+        <t id="mod_list">ﻩﺪﺷﺐﺼﻧ ﯼﺎﻫﺩﺎﻣ</t>
+        <t id="get_mod">ﺎﻫﺩﺎﻣ ﺖﻓﺎﯾﺭﺩ</t>
+        <t id="upload">ﺩﺎﻣ ﯼﺭﺍﺬﮔﺭﺎﺑ</t>
+        <t id="launch_hide">ﺩﺭﺎﮕﺛﺭﻮﻧ ﺮﮕﺸﯾﺍﺮﯾﻭ ﯼﺍﺮﺟﺍ</t>
+        <t id="zone_id">:::zoneId:: ﻪﻘﻄﻨﻣ</t>
+        <t id="max_buildings">ﺮﺜﮐﺍﺪﺣ</t>
+        <t id="bt_choose">ﺩﺎﻣ ﻥﺩﻭﺰﻓﺍ</t>
+        <t id="no_choose_mod">.ﺪﯾﺭﺍﺪﻧ ﯼﺮﺒﺘﻌﻣ ﺩﺎﻣ ﭻﯿﻫ</t>
+        <t id="choose_win">:ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺪﻧﻮﺷ ﻪﻓﺎﺿﺍ ﯼﺯﺎﺑ ﻪﺑ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺍﺭ ﯽﯾﺎﻫﺩﺎﻣ</t>
+        <t id="victory_desc">ﺎﻫﺩﺎﻣ</t>
+        <t id="local_mods">ﯽﻠﺤﻣ ﯼﺎﻫﺩﺎﻣ</t>
+        <t id="uploaded_mods">ﻦﻣ ﻩﺪﺷﯼﺭﺍﺬﮔﺭﺎﺑ ﯼﺎﻫﺩﺎﻣ</t>
+        <t id="empty_mod">.ﺖﺳﺍ ﯽﻟﺎﺧ ﺩﺎﻣ ﻦﯾﺍ</t>
+        <t id="obsolete_mod">.ﺪﻨﮐ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﺪﯾﺪﺟ ﻪﺸﻘﻧ ﺎﺑ ﺍﺭ ﻢﯿﺘﺳﺍ ﻩﺎﮔﺭﺎﮐ ﻭ ﻩﺩﺮﮐ ﻩﺮﯿﺧﺫ ﺲﭙﺳ ،ﺪﻨﮐ ﺯﺎﺑ ﻪﺸﻘﻧ ﺮﮕﺸﯾﺍﺮﯾﻭ ﺭﺩ ﻩﺭﺎﺑﻭﺩ ﺍﺭ ﻥﺁ ﻪﺸﻘﻧ ﺪﯾﺎﺑ ﻩﺪﻧﺯﺎﺳ ،ﻩﺪﺷ ﺮﺸﺘﻨﻣ ﺩﺎﻣ ﻦﯾﺍ ﺮﮔﺍ .ﺖﺳﺍ ﻩﺪﺷ ﺥﻮﺴﻨﻣ ﺩﺎﻣ ﻦﯾﺍ ﻪﺸﻘﻧ</t>
+        <t id="already_map_mod">.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻩﺪﺷﺶﯾﺍﺮﯾﻭ ﻪﺸﻘﻧ ﯼﺍﺭﺍﺩ ﺩﺎﻣ ﮏﯾ ﺪﯿﻧﺍﻮﺗﯽﻣ ﻂﻘﻓ</t>
+        <t id="already_script_mod">.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺖﭙﯾﺮﮑﺳﺍ ﯼﺍﺭﺍﺩ ﺩﺎﻣ ﮏﯾ ﺪﯿﻧﺍﻮﺗﯽﻣ ﻂﻘﻓ</t>
+        <t id="has_error">.ﺪﯿﻨﮐ ﻑﺮﻃﺮﺑ ﻪﺸﻘﻧ ﺮﮕﺸﯾﺍﺮﯾﻭ ﺭﺩ ﺍﺭ ﺎﻫﻥﺁ ﺎﻔﻄﻟ .ﺖﺳﺍ ﯽﺳﺎﺳﺍ ﯼﺎﻫﺎﻄﺧ ﯼﺍﺭﺍﺩ ﺩﺎﻣ ﻦﯾﺍ</t>
         <g id="mod_desc">
-            <t id="has_map">This Mod contains an edited map</t>
-            <t id="no_map">This Mod has no edited map</t>
-            <t id="has_script">This Mod contains a script</t>
-            <t id="no_script">This Mod has no script</t>
-            <t id="has_data">This Mod contains modified data</t>
-            <t id="no_data">This Mod has no modified data</t>
+            <t id="has_map">ﺖﺳﺍ ﻩﺪﺷﺶﯾﺍﺮﯾﻭ ﻪﺸﻘﻧ ﻞﻣﺎﺷ ﺩﺎﻣ ﻦﯾﺍ</t>
+            <t id="no_map">ﺩﺭﺍﺪﻧ ﻩﺪﺷﺶﯾﺍﺮﯾﻭ ﻪﺸﻘﻧ ﺩﺎﻣ ﻦﯾﺍ</t>
+            <t id="has_script">ﺖﺳﺍ ﺖﭙﯾﺮﮑﺳﺍ ﻞﻣﺎﺷ ﺩﺎﻣ ﻦﯾﺍ</t>
+            <t id="no_script">ﺩﺭﺍﺪﻧ ﺖﭙﯾﺮﮑﺳﺍ ﺩﺎﻣ ﻦﯾﺍ</t>
+            <t id="has_data">ﺖﺳﺍ ﻪﺘﻓﺎﯾﺮﯿﯿﻐﺗ ﯼﺎﻫﻩﺩﺍﺩ ﻞﻣﺎﺷ ﺩﺎﻣ ﻦﯾﺍ</t>
+            <t id="no_data">ﺩﺭﺍﺪﻧ ﯼﺍﻪﺘﻓﺎﯾﺮﯿﯿﻐﺗ ﻩﺩﺍﺩ ﺩﺎﻣ ﻦﯾﺍ</t>
         </g>
         <g id="new_map">
-            <t id="new_edit">Create a custom map</t>
-            <t id="nb_players_title">Number of players</t>
-            <t id="nb_players">Number of players: ::nb::</t>
-            <t id="ok">Create map</t>
-            <t id="too_many_players">Warning! There are too many players.</t>
+            <t id="new_edit">ﯽﺷﺭﺎﻔﺳ ﻪﺸﻘﻧ ﺖﺧﺎﺳ</t>
+            <t id="nb_players_title">ﻥﺎﻨﮑﯾﺯﺎﺑ ﺩﺍﺪﻌﺗ</t>
+            <t id="nb_players">::nb:: :ﻥﺎﻨﮑﯾﺯﺎﺑ ﺩﺍﺪﻌﺗ</t>
+            <t id="ok">ﻪﺸﻘﻧ ﺖﺧﺎﺳ</t>
+            <t id="too_many_players">.ﺖﺳﺍ ﺩﺎﯾﺯ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﻥﺎﻨﮑﯾﺯﺎﺑ ﺩﺍﺪﻌﺗ !ﺭﺍﺪﺸﻫ</t>
         </g>
         <g id="mod_visibility">
-            <t id="public_mod">Public</t>
-            <t id="friends">Friends Only</t>
-            <t id="private_mod">Private</t>
+            <t id="public_mod">ﯽﻣﻮﻤﻋ</t>
+            <t id="friends">ﻥﺎﺘﺳﻭﺩ ﻂﻘﻓ</t>
+            <t id="private_mod">ﯽﺻﻮﺼﺧ</t>
         </g>
         <g id="upload_menu">
-            <t id="no_local_mods">You don't have any Mod to upload. See "How to Mod" menu if you want to create one.</t>
-            <t id="choose_local">Select the Mod you want to create or update:</t>
-            <t id="choose_uploaded">Select the Mod that will be replaced on Steam Workshop:</t>
-            <t id="new_mod">Create new Mod</t>
-            <t id="diff_cat">Changes since last upload</t>
-            <t id="ok">Upload</t>
-            <t id="upload_in_progress">::modName::: Upload in progress</t>
-            <t id="upload_ok">::modName::: Upload successful</t>
-            <t id="upload_not_ok">::modName::: Oops... Upload has failed.<br/>Error code: ::errorCode::</t>
-            <t id="no_changes">No major changes</t>
-            <t id="mod_name">Mod title</t>
-            <t id="mod_desc">Mod description</t>
-            <t id="mod_type">Mod content kind</t>
-            <t id="mod_preview">Mod preview image</t>
-            <t id="notes">Add a description for this update</t>
-            <t id="confirm_upload">You are about to update the Mod ::modName::. Continue?</t>
-            <t id="legal_agreement_1">By submitting this item, you agree to the</t>
-            <t id="legal_agreement_2">workshop terms of service</t>
-            <t id="need_legal_agreement">You need to accept the workshop terms of service</t>
-            <t id="visibility">Visibility in the Workshop</t>
+            <t id="no_local_mods">.ﺪﯿﻨﯿﺒﺑ ﺍﺭ «ﺩﺎﻣ ﺖﺧﺎﺳ ﺵﺯﻮﻣﺁ» ﯼﻮﻨﻣ ،ﺪﯾﺯﺎﺴﺑ ﯼﺩﺎﻣ ﺪﯿﻫﺍﻮﺧﯽﻣ ﺮﮔﺍ .ﺪﯾﺭﺍﺪﻧ ﯼﺭﺍﺬﮔﺭﺎﺑ ﯼﺍﺮﺑ ﯼﺩﺎﻣ ﭻﯿﻫ</t>
+            <t id="choose_local">:ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺪﯿﻨﮐ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﺎﯾ ﺪﯾﺯﺎﺴﺑ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺍﺭ ﯼﺩﺎﻣ</t>
+            <t id="choose_uploaded">:ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺪﺷ ﺪﻫﺍﻮﺧ ﻦﯾﺰﮕﯾﺎﺟ ﻢﯿﺘﺳﺍ ﻩﺎﮔﺭﺎﮐ ﺭﺩ ﻪﮐ ﺍﺭ ﯼﺩﺎﻣ</t>
+            <t id="new_mod">ﺪﯾﺪﺟ ﺩﺎﻣ ﺖﺧﺎﺳ</t>
+            <t id="diff_cat">ﯼﺭﺍﺬﮔﺭﺎﺑ ﻦﯾﺮﺧﺁ ﺯﺍ ﺕﺍﺮﯿﯿﻐﺗ</t>
+            <t id="ok">ﯼﺭﺍﺬﮔﺭﺎﺑ</t>
+            <t id="upload_in_progress">ﯼﺭﺍﺬﮔﺭﺎﺑ ﻝﺎﺣ ﺭﺩ :::modName::</t>
+            <t id="upload_ok">ﺪﺷ ﻡﺎﺠﻧﺍ ﺖﯿﻘﻓﻮﻣ ﺎﺑ ﯼﺭﺍﺬﮔﺭﺎﺑ :::modName::</t>
+            <t id="upload_not_ok">::errorCode:: :ﺎﻄﺧ ﺪﮐ<br/>.ﺩﻮﺑ ﻖﻓﻮﻣﺎﻧ ﯼﺭﺍﺬﮔﺭﺎﺑ ...ﻩﻭﺍ :::modName::</t>
+            <t id="no_changes">ﻩﺪﻤﻋ ﺮﯿﯿﻐﺗ ﻥﻭﺪﺑ</t>
+            <t id="mod_name">ﺩﺎﻣ ﻥﺍﻮﻨﻋ</t>
+            <t id="mod_desc">ﺩﺎﻣ ﺕﺎﺤﯿﺿﻮﺗ</t>
+            <t id="mod_type">ﺩﺎﻣ ﯼﺍﻮﺘﺤﻣ ﻉﻮﻧ</t>
+            <t id="mod_preview">ﺩﺎﻣ ﺶﯾﺎﻤﻧﺶﯿﭘ ﺮﯾﻮﺼﺗ</t>
+            <t id="notes">ﺪﯿﻨﮐ ﻪﻓﺎﺿﺍ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﻦﯾﺍ ﯼﺍﺮﺑ ﯽﺤﯿﺿﻮﺗ</t>
+            <t id="confirm_upload">؟ﺪﯿﻫﺩﯽﻣ ﻪﻣﺍﺩﺍ .ﺪﯿﺘﺴﻫ ::modName:: ﺩﺎﻣ ﯽﻧﺎﺳﺭﺯﻭﺭﻪﺑ ﻝﺎﺣ ﺭﺩ</t>
+            <t id="legal_agreement_1">ﺎﺑ ﺪﯿﻨﮐﯽﻣ ﺖﻘﻓﺍﻮﻣ ﺎﻤﺷ ،ﺩﺭﻮﻣ ﻦﯾﺍ ﻝﺎﺳﺭﺍ ﺎﺑ</t>
+            <t id="legal_agreement_2">ﻩﺎﮔﺭﺎﮐ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻂﯾﺍﺮﺷ</t>
+            <t id="need_legal_agreement">ﺪﯾﺮﯾﺬﭙﺑ ﺍﺭ ﻩﺎﮔﺭﺎﮐ ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﻂﯾﺍﺮﺷ ﺪﯾﺎﺑ</t>
+            <t id="visibility">ﻩﺎﮔﺭﺎﮐ ﺭﺩ ﺶﯾﺎﻤﻧ</t>
         </g>
         <g id="tabs">
             <g id="world">
-                <t id="title">Zone Editor</t>
-                <t id="player">Player</t>
-                <t id="section_mode">Mode</t>
-                <t id="section_infos">Info</t>
-                <t id="show_buildings">Show buildings</t>
-                <t id="show_zones_id">Show zones Ids</t>
-                <t id="show_zones_center">Show zones center</t>
-                <t id="show_cell_pos">Show cells pos</t>
-                <t id="show_all_units">Show all units</t>
-                <t id="show_enemies">Show enemies</t>
-                <t id="show_special_zones">Show special zones</t>
-                <t id="show_chunks">Show chunks</t>
-                <t id="show_chunk_ids">Show chunks id</t>
-                <t id="button_edit_height">Terrain height</t>
-                <t id="button_edit_height_tip">Change the height and the accessibility of each zone</t>
-                <t id="button_edit_fog">Fog of war</t>
-                <t id="button_edit_fog_tip">Change the fog of war for each player</t>
-                <t id="button_edit_lock">Lock/Unlock terrain</t>
-                <t id="button_edit_lock_tip">Lock the textures and decorative elements while changing heights</t>
-                <t id="button_hide">Hide cells</t>
-                <t id="button_show">Show cells</t>
-                <t id="button_apply">Apply changes</t>
-                <t id="button_cancel">Cancel changes</t>
-                <t id="button_reset">Reset places</t>
-                <t id="button_reset_tip">Convert all places back to Empty ones.</t>
-                <t id="map_size_tip">Set the official size of the map.</t>
-                <t id="map_difficulty_tip">Set the map's official difficulty. Impacts environment hostility, AI and resource management difficulty among other things.</t>
-                <t id="dialog_close">Close without applying changes?</t>
-                <t id="dialog_apply_change">Apply all changes to map? This will take a few seconds to reload the new map.</t>
-                <t id="dialog_cancel_change">Cancel and revert all changes to map?</t>
-                <t id="dialog_reset_tiles">Reset all places (except TownHall)?</t>
-                <t id="changes_to_apply">Click on Apply Changes to save your preferences.</t>
+                <t id="title">ﻖﻃﺎﻨﻣ ﺮﮕﺸﯾﺍﺮﯾﻭ</t>
+                <t id="player">ﻦﮑﯾﺯﺎﺑ</t>
+                <t id="section_mode">ﺖﻟﺎﺣ</t>
+                <t id="section_infos">ﺕﺎﻋﻼﻃﺍ</t>
+                <t id="show_buildings">ﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_zones_id">ﻖﻃﺎﻨﻣ ﻪﺳﺎﻨﺷ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_zones_center">ﻖﻃﺎﻨﻣ ﺰﮐﺮﻣ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_cell_pos">ﺎﻫﻝﻮﻠﺳ ﺖﯿﻌﻗﻮﻣ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_all_units">ﺎﻫﻭﺮﯿﻧ ﻪﻤﻫ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_enemies">ﻥﺎﻨﻤﺷﺩ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_special_zones">ﻩﮋﯾﻭ ﻖﻃﺎﻨﻣ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_chunks">ﺕﺎﻌﻄﻗ ﺶﯾﺎﻤﻧ</t>
+                <t id="show_chunk_ids">ﺕﺎﻌﻄﻗ ﻪﺳﺎﻨﺷ ﺶﯾﺎﻤﻧ</t>
+                <t id="button_edit_height">ﻦﯿﻣﺯ ﻉﺎﻔﺗﺭﺍ</t>
+                <t id="button_edit_height_tip">ﻪﻘﻄﻨﻣ ﺮﻫ ﯼﺮﯾﺬﭘﺱﺮﺘﺳﺩ ﻭ ﻉﺎﻔﺗﺭﺍ ﺮﯿﯿﻐﺗ</t>
+                <t id="button_edit_fog">ﮓﻨﺟ ﻪﻣ</t>
+                <t id="button_edit_fog_tip">ﻦﮑﯾﺯﺎﺑ ﺮﻫ ﯼﺍﺮﺑ ﮓﻨﺟ ﻪﻣ ﺮﯿﯿﻐﺗ</t>
+                <t id="button_edit_lock">ﻦﯿﻣﺯ ﻞﻔﻗ ﻥﺩﺮﮐ ﺯﺎﺑ/ﻞﻔﻗ</t>
+                <t id="button_edit_lock_tip">ﻉﺎﻔﺗﺭﺍ ﺮﯿﯿﻐﺗ ﻡﺎﮕﻨﻫ ﯽﻨﯿﺋﺰﺗ ﺮﺻﺎﻨﻋ ﻭ ﺎﻫﺖﻓﺎﺑ ﻥﺩﺮﮐ ﻞﻔﻗ</t>
+                <t id="button_hide">ﺎﻫﻝﻮﻠﺳ ﻥﺩﺮﮐ ﻥﺎﻬﻨﭘ</t>
+                <t id="button_show">ﺎﻫﻝﻮﻠﺳ ﺶﯾﺎﻤﻧ</t>
+                <t id="button_apply">ﺕﺍﺮﯿﯿﻐﺗ ﻝﺎﻤﻋﺍ</t>
+                <t id="button_cancel">ﺕﺍﺮﯿﯿﻐﺗ ﻮﻐﻟ</t>
+                <t id="button_reset">ﺎﻫﻥﺎﮑﻣ ﯽﻧﺎﺸﻧﺯﺎﺑ</t>
+                <t id="button_reset_tip">.ﯽﻟﺎﺧ ﻥﺎﮑﻣ ﻪﺑ ﺎﻫﻥﺎﮑﻣ ﻪﻤﻫ ﻩﺭﺎﺑﻭﺩ ﻞﯾﺪﺒﺗ</t>
+                <t id="map_size_tip">.ﻪﺸﻘﻧ ﯽﻤﺳﺭ ﻩﺯﺍﺪﻧﺍ ﻦﯿﯿﻌﺗ</t>
+                <t id="map_difficulty_tip">.ﺩﺭﺍﺬﮔﯽﻣ ﺮﯿﺛﺄﺗ ﻊﺑﺎﻨﻣ ﺖﯾﺮﯾﺪﻣ ﯼﺭﺍﻮﺷﺩ ﻭ ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ،ﻂﯿﺤﻣ ﺖﻣﻮﺼﺧ ﺮﺑ ﻪﻠﻤﺟ ﺯﺍ .ﻪﺸﻘﻧ ﯽﻤﺳﺭ ﯽﺘﺨﺳ ﻪﺟﺭﺩ ﻦﯿﯿﻌﺗ</t>
+                <t id="dialog_close">؟ﺩﻮﺷ ﻪﺘﺴﺑ ﺕﺍﺮﯿﯿﻐﺗ ﻝﺎﻤﻋﺍ ﻥﻭﺪﺑ</t>
+                <t id="dialog_apply_change">.ﺪﺸﮐﯽﻣ ﻝﻮﻃ ﻪﯿﻧﺎﺛ ﺪﻨﭼ ﺪﯾﺪﺟ ﻪﺸﻘﻧ ﺩﺪﺠﻣ ﯼﺭﺍﺬﮔﺭﺎﺑ ؟ﺪﻧﻮﺷ ﻝﺎﻤﻋﺍ ﻪﺸﻘﻧ ﯼﻭﺭ ﺕﺍﺮﯿﯿﻐﺗ ﻪﻤﻫ</t>
+                <t id="dialog_cancel_change">؟ﺪﻧﻮﺷ ﻩﺪﻧﺍﺩﺮﮔﺮﺑ ﻞﺒﻗ ﺖﻟﺎﺣ ﻪﺑ ﻭ ﻮﻐﻟ ﻪﺸﻘﻧ ﺕﺍﺮﯿﯿﻐﺗ ﻪﻤﻫ</t>
+                <t id="dialog_reset_tiles">؟ﺪﻧﻮﺷ ﯽﻧﺎﺸﻧﺯﺎﺑ (ﺮﻬﺷ ﺭﻻﺎﺗ ﺰﺟ ﻪﺑ) ﺎﻫﻥﺎﮑﻣ ﻪﻤﻫ</t>
+                <t id="changes_to_apply">.ﺪﯿﻨﮐ ﮏﯿﻠﮐ «ﺕﺍﺮﯿﯿﻐﺗ ﻝﺎﻤﻋﺍ» ﯼﻭﺭ ﺩﻮﺧ ﺕﺎﻤﯿﻈﻨﺗ ﻩﺮﯿﺧﺫ ﯼﺍﺮﺑ</t>
             </g>
             <g id="tiles">
-                <t id="title">Places</t>
+                <t id="title">ﺎﻫﻥﺎﮑﻣ</t>
             </g>
             <g id="buildings">
-                <t id="title">Buildings</t>
-                <t id="clear_button">Clear buildings in the zone</t>
-                <t id="clear_no_selection">Select a zone to clear its buildings</t>
-                <t id="clear_no_buildings">Selected zone doesn't have any building</t>
+                <t id="title">ﺎﻫﻥﺎﻤﺘﺧﺎﺳ</t>
+                <t id="clear_button">ﻪﻘﻄﻨﻣ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﻥﺩﺮﮐ ﮎﺎﭘ</t>
+                <t id="clear_no_selection">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻪﻘﻄﻨﻣ ﮏﯾ ﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﻥﺩﺮﮐ ﮎﺎﭘ ﯼﺍﺮﺑ</t>
+                <t id="clear_no_buildings">ﺩﺭﺍﺪﻧ ﯽﻧﺎﻤﺘﺧﺎﺳ ﭻﯿﻫ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻪﻘﻄﻨﻣ</t>
             </g>
             <g id="units">
-                <t id="title">Units</t>
-                <t id="clear_button">Clear units in the zone</t>
-                <t id="clear_no_selection">Select a zone to clear its units</t>
-                <t id="clear_no_units">Selected zone doesn't have any units</t>
-                <t id="cant_spawn">Error: Unit can't be spawned</t>
+                <t id="title">ﺎﻫﻭﺮﯿﻧ</t>
+                <t id="clear_button">ﻪﻘﻄﻨﻣ ﯼﺎﻫﻭﺮﯿﻧ ﻥﺩﺮﮐ ﮎﺎﭘ</t>
+                <t id="clear_no_selection">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻪﻘﻄﻨﻣ ﮏﯾ ﺎﻫﻭﺮﯿﻧ ﻥﺩﺮﮐ ﮎﺎﭘ ﯼﺍﺮﺑ</t>
+                <t id="clear_no_units">ﺩﺭﺍﺪﻧ ﯽﯾﻭﺮﯿﻧ ﭻﯿﻫ ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻪﻘﻄﻨﻣ</t>
+                <t id="cant_spawn">ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﻭﺮﯿﻧ ﻦﯾﺍ ﺩﺎﺠﯾﺍ ﻥﺎﮑﻣﺍ :ﺎﻄﺧ</t>
             </g>
             <g id="elements">
-                <t id="title">Scenery elements</t>
-                <t id="desc">Select more elements to place them at random</t>
-                <t id="plants_button">Plants</t>
-                <t id="trees_button">Trees</t>
-                <t id="rocks_button">Rocks</t>
-                <t id="misc_button">Misc</t>
-                <t id="all">Select all elements</t>
-                <t id="brush">Brush</t>
-                <t id="size_tip">Change the area covered by the brush</t>
-                <t id="concentration_tip">Change the quantity of elements placed per square meter</t>
-                <t id="rotation">Rotation</t>
-                <t id="rotation_tip">Rotate the scenery</t>
-                <t id="random_rotation_tip">Add a random rotation offset for each placed element</t>
-                <t id="scale">Scale</t>
-                <t id="scale_tip">Change the scale of an object</t>
-                <t id="random_scale">Randomize scale</t>
-                <t id="random_scale_tip">Randomize the scale</t>
-                <t id="clear_button">Clear the elements in the zone</t>
-                <t id="clear_no_selection">Select a zone to clear its elements</t>
+                <t id="title">ﯽﻄﯿﺤﻣ ﺮﺻﺎﻨﻋ</t>
+                <t id="desc">ﺪﻧﺮﯿﮔ ﺭﺍﺮﻗ ﯽﻓﺩﺎﺼﺗ ﺕﺭﻮﺻﻪﺑ ﺎﺗ ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﯼﺮﺘﺸﯿﺑ ﺮﺻﺎﻨﻋ</t>
+                <t id="plants_button">ﻥﺎﻫﺎﯿﮔ</t>
+                <t id="trees_button">ﻥﺎﺘﺧﺭﺩ</t>
+                <t id="rocks_button">ﺎﻫﮓﻨﺳ</t>
+                <t id="misc_button">ﻪﻗﺮﻔﺘﻣ</t>
+                <t id="all">ﺮﺻﺎﻨﻋ ﻪﻤﻫ ﺏﺎﺨﺘﻧﺍ</t>
+                <t id="brush">ﻮﻣﻢﻠﻗ</t>
+                <t id="size_tip">ﻮﻣﻢﻠﻗ ﺶﺷﻮﭘ ﻩﺩﻭﺪﺤﻣ ﺮﯿﯿﻐﺗ</t>
+                <t id="concentration_tip">ﻊﺑﺮﻣ ﺮﺘﻣ ﺮﻫ ﺭﺩ ﻪﺘﻓﺮﮔﺭﺍﺮﻗ ﺮﺻﺎﻨﻋ ﺩﺍﺪﻌﺗ ﺮﯿﯿﻐﺗ</t>
+                <t id="rotation">ﺶﺧﺮﭼ</t>
+                <t id="rotation_tip">ﯽﻄﯿﺤﻣ ﺮﺻﺎﻨﻋ ﻥﺪﻧﺎﺧﺮﭼ</t>
+                <t id="random_rotation_tip">ﻪﺘﻓﺮﮔﺭﺍﺮﻗ ﺮﺼﻨﻋ ﺮﻫ ﻪﺑ ﯽﻓﺩﺎﺼﺗ ﺶﺧﺮﭼ ﻥﺩﻭﺰﻓﺍ</t>
+                <t id="scale">ﺱﺎﯿﻘﻣ</t>
+                <t id="scale_tip">ﺀﯽﺷ ﮏﯾ ﺱﺎﯿﻘﻣ ﺮﯿﯿﻐﺗ</t>
+                <t id="random_scale">ﯽﻓﺩﺎﺼﺗ ﺱﺎﯿﻘﻣ</t>
+                <t id="random_scale_tip">ﺱﺎﯿﻘﻣ ﯼﺯﺎﺳﯽﻓﺩﺎﺼﺗ</t>
+                <t id="clear_button">ﻪﻘﻄﻨﻣ ﺮﺻﺎﻨﻋ ﻥﺩﺮﮐ ﮎﺎﭘ</t>
+                <t id="clear_no_selection">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻪﻘﻄﻨﻣ ﮏﯾ ﺮﺻﺎﻨﻋ ﻥﺩﺮﮐ ﮎﺎﭘ ﯼﺍﺮﺑ</t>
                 <g id="decoration_groups">
-                    <t id="plants">Plants</t>
-                    <t id="trees">Trees</t>
-                    <t id="rocks">Rocks</t>
-                    <t id="misc">Misc</t>
+                    <t id="plants">ﻥﺎﻫﺎﯿﮔ</t>
+                    <t id="trees">ﻥﺎﺘﺧﺭﺩ</t>
+                    <t id="rocks">ﺎﻫﮓﻨﺳ</t>
+                    <t id="misc">ﻪﻗﺮﻔﺘﻣ</t>
                 </g>
             </g>
             <g id="brushes">
-                <t id="title">Brushes</t>
-                <t id="grass">Grass</t>
-                <t id="dirt">Dirt</t>
-                <t id="forest">Forest</t>
-                <t id="forest_tip">Replace grass only</t>
-                <t id="rock">Rock</t>
-                <t id="pavement">Pavement</t>
-                <t id="pavement2">Pavement Alt.</t>
-                <t id="mud">Mud</t>
-                <t id="texture">Texture</t>
-                <t id="tool">Tools</t>
-                <t id="size">Size</t>
-                <t id="size_tip">Change area covered by the brush</t>
-                <t id="sharpness">Sharpness</t>
-                <t id="sharpness_tip">Brush hardness</t>
-                <t id="fill_zone">Fill zone</t>
-                <t id="brush_tip_title">Brush</t>
-                <t id="brush_tip">Paint a zone with your cursor</t>
-                <t id="fill_tip_title">Fill</t>
-                <t id="fill_tip">Fill a whole zone with a single texture</t>
+                <t id="title">ﺎﻫﻮﻣﻢﻠﻗ</t>
+                <t id="grass">ﻦﻤﭼ</t>
+                <t id="dirt">ﮎﺎﺧ</t>
+                <t id="forest">ﻞﮕﻨﺟ</t>
+                <t id="forest_tip">ﺩﻮﺷﯽﻣ ﻦﻤﭼ ﻦﯾﺰﮕﯾﺎﺟ ﻂﻘﻓ</t>
+                <t id="rock">ﮓﻨﺳ</t>
+                <t id="pavement">ﺵﺮﻓﮓﻨﺳ</t>
+                <t id="pavement2">ﻦﯾﺰﮕﯾﺎﺟ ﺵﺮﻓﮓﻨﺳ</t>
+                <t id="mud">ﯼﻻﻭﻞﮔ</t>
+                <t id="texture">ﺖﻓﺎﺑ</t>
+                <t id="tool">ﺎﻫﺭﺍﺰﺑﺍ</t>
+                <t id="size">ﻩﺯﺍﺪﻧﺍ</t>
+                <t id="size_tip">ﻮﻣﻢﻠﻗ ﺶﺷﻮﭘ ﻩﺩﻭﺪﺤﻣ ﺮﯿﯿﻐﺗ</t>
+                <t id="sharpness">ﯼﺰﯿﺗ</t>
+                <t id="sharpness_tip">ﻮﻣﻢﻠﻗ ﯽﺘﺨﺳ</t>
+                <t id="fill_zone">ﻪﯿﺣﺎﻧ ﻥﺩﺮﮐ ﺮﭘ</t>
+                <t id="brush_tip_title">ﻮﻣﻢﻠﻗ</t>
+                <t id="brush_tip">ﺱﻭﺎﻣ ﺮﮕﻧﺎﺸﻧ ﺎﺑ ﻪﯿﺣﺎﻧ ﮏﯾ ﯼﺰﯿﻣﺁﮓﻧﺭ</t>
+                <t id="fill_tip_title">ﻥﺩﺮﮐ ﺮﭘ</t>
+                <t id="fill_tip">ﺪﺣﺍﻭ ﺖﻓﺎﺑ ﮏﯾ ﺎﺑ ﻪﯿﺣﺎﻧ ﮏﯾ ﻞﮐ ﻥﺩﺮﮐ ﺮﭘ</t>
             </g>
             <g id="players">
-                <t id="title">Factions</t>
-                <t id="players">Players and AI</t>
-                <t id="neutral_factions">Neutral Factions</t>
-                <t id="add_player">Add player</t>
-                <t id="add_player_tip">Add a new player and their [TownHall] in the selected zone</t>
-                <t id="add_player_no_zone">Add a new player without [TownHall]</t>
-                <t id="add_player_too_many">You have reached the maximum number of players</t>
-                <t id="player_no_territory">The player doesn't own any zone</t>
-                <t id="player_no_townhall">The player doesn't have any [TownHall]</t>
-                <t id="add_faction">Add ::faction_name::<br/>Hold ::key:: to conserve the zone appearance and prevent regeneration.</t>
-                <t id="faction_no_presence">The faction isn't present on the map</t>
-                <t id="faction_no_territory">The faction doesn't own any zone</t>
-                <t id="home_action_focus_townhall">Pan camera to the [TownHall]</t>
-                <t id="home_action_focus_territory">Pan camera to territory</t>
-                <t id="claim_action_select_zone">Select a zone to colonize it</t>
-                <t id="claim_action_claim_zone">Colonize selected zone</t>
-                <t id="claim_action_unclaim_zone">Decolonize selected zone</t>
-                <t id="claim_action_overwrite_player">Will replace zone owner</t>
-                <t id="claim_action_control_place">Hold ::key:: to keep buildings in the zone</t>
-                <t id="delete_player">Delete a player and remove their territory from the map</t>
-                <t id="minimum_player">At least one player must be present on the map</t>
-                <t id="confirm_delete_player">Are you sure you want to remove the player ::playerName:: and their territory from the map?</t>
-                <t id="confirm_delete_faction">Are you sure you want to remove the faction ::factionName:: and their territory from the map?</t>
-                <t id="force_ai_on">Allow human player</t>
-                <t id="force_ai_off">Force player as AI</t>
-                <t id="ai_level_label">AI modifier</t>
-                <t id="ai_level_desc">Additional AI difficulty</t>
-                <t id="me">You</t>
-                <t id="random_name">Random name</t>
-                <t id="locked_team">Team Locked</t>
-                <t id="allow_team">Allowed team pick</t>
+                <t id="title">ﺎﻫﺡﺎﻨﺟ</t>
+                <t id="players">ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ﻭ ﻥﺎﻨﮑﯾﺯﺎﺑ</t>
+                <t id="neutral_factions">ﻑﺮﻃﯽﺑ ﯼﺎﻫﺡﺎﻨﺟ</t>
+                <t id="add_player">ﻦﮑﯾﺯﺎﺑ ﻥﺩﻭﺰﻓﺍ</t>
+                <t id="add_player_tip">ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻪﯿﺣﺎﻧ ﺭﺩ ﻭﺍ [TownHall] ﻩﺍﺮﻤﻫ ﻪﺑ ﺪﯾﺪﺟ ﻦﮑﯾﺯﺎﺑ ﮏﯾ ﻥﺩﻭﺰﻓﺍ</t>
+                <t id="add_player_no_zone">[TownHall] ﻥﻭﺪﺑ ﺪﯾﺪﺟ ﻦﮑﯾﺯﺎﺑ ﮏﯾ ﻥﺩﻭﺰﻓﺍ</t>
+                <t id="add_player_too_many">ﺪﯾﺍﻩﺪﯿﺳﺭ ﻥﺎﻨﮑﯾﺯﺎﺑ ﺯﺎﺠﻣ ﺩﺍﺪﻌﺗ ﺮﺜﮐﺍﺪﺣ ﻪﺑ</t>
+                <t id="player_no_territory">ﺖﺴﯿﻧ ﯼﺍﻪﯿﺣﺎﻧ ﭻﯿﻫ ﮏﻟﺎﻣ ﻦﮑﯾﺯﺎﺑ ﻦﯾﺍ</t>
+                <t id="player_no_townhall">ﺩﺭﺍﺪﻧ [TownHall] ﭻﯿﻫ ﻦﮑﯾﺯﺎﺑ ﻦﯾﺍ</t>
+                <t id="add_faction">.ﺪﯾﺭﺍﺩ ﻪﮕﻧ ﺍﺭ ::key:: ،ﻥﺁ ﺪﯿﻟﻮﺗﺯﺎﺑ ﺯﺍ ﯼﺮﯿﮔﻮﻠﺟ ﻭ ﻪﯿﺣﺎﻧ ﺮﻫﺎﻇ ﻆﻔﺣ ﯼﺍﺮﺑ<br/>::faction_name:: ﻥﺩﻭﺰﻓﺍ</t>
+                <t id="faction_no_presence">ﺩﺭﺍﺪﻧ ﺭﻮﻀﺣ ﻪﺸﻘﻧ ﺭﺩ ﺡﺎﻨﺟ ﻦﯾﺍ</t>
+                <t id="faction_no_territory">ﺖﺴﯿﻧ ﯼﺍﻪﯿﺣﺎﻧ ﭻﯿﻫ ﮏﻟﺎﻣ ﺡﺎﻨﺟ ﻦﯾﺍ</t>
+                <t id="home_action_focus_townhall">[TownHall] ﺖﻤﺳ ﻪﺑ ﻦﯿﺑﺭﻭﺩ ﺖﮐﺮﺣ</t>
+                <t id="home_action_focus_territory">ﻭﺮﻤﻠﻗ ﺖﻤﺳ ﻪﺑ ﻦﯿﺑﺭﻭﺩ ﺖﮐﺮﺣ</t>
+                <t id="claim_action_select_zone">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻪﯿﺣﺎﻧ ﮏﯾ ،ﻑﺮﺼﺗ ﯼﺍﺮﺑ</t>
+                <t id="claim_action_claim_zone">ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻪﯿﺣﺎﻧ ﻑﺮﺼﺗ</t>
+                <t id="claim_action_unclaim_zone">ﻩﺪﺷﺏﺎﺨﺘﻧﺍ ﻪﯿﺣﺎﻧ ﻑﺮﺼﺗ ﻮﻐﻟ</t>
+                <t id="claim_action_overwrite_player">ﺩﻮﺷﯽﻣ ﻦﯾﺰﮕﯾﺎﺟ ﻪﯿﺣﺎﻧ ﯽﻠﻌﻓ ﮏﻟﺎﻣ</t>
+                <t id="claim_action_control_place">ﺪﯾﺭﺍﺩ ﻪﮕﻧ ﺍﺭ ::key:: ،ﻪﯿﺣﺎﻧ ﺭﺩ ﺩﻮﺟﻮﻣ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﻆﻔﺣ ﯼﺍﺮﺑ</t>
+                <t id="delete_player">ﻪﺸﻘﻧ ﺯﺍ ﻭﺍ ﻭﺮﻤﻠﻗ ﻥﺩﺮﮐ ﮎﺎﭘ ﻭ ﻦﮑﯾﺯﺎﺑ ﮏﯾ ﻑﺬﺣ</t>
+                <t id="minimum_player">ﺪﺷﺎﺑ ﻪﺘﺷﺍﺩ ﺭﻮﻀﺣ ﻪﺸﻘﻧ ﺭﺩ ﺪﯾﺎﺑ ﻦﮑﯾﺯﺎﺑ ﮏﯾ ﻞﻗﺍﺪﺣ</t>
+                <t id="confirm_delete_player">؟ﺪﯿﻨﮐ ﻑﺬﺣ ﻪﺸﻘﻧ ﺯﺍ ﺍﺭ ﻭﺍ ﻭﺮﻤﻠﻗ ﻭ ::playerName:: ﻦﮑﯾﺯﺎﺑ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ</t>
+                <t id="confirm_delete_faction">؟ﺪﯿﻨﮐ ﻑﺬﺣ ﻪﺸﻘﻧ ﺯﺍ ﺍﺭ ﻥﺁ ﻭﺮﻤﻠﻗ ﻭ ::factionName:: ﺡﺎﻨﺟ ﺪﯿﻫﺍﻮﺧﯽﻣ ﻪﮐ ﺪﯿﺘﺴﻫ ﻦﺌﻤﻄﻣ ﺎﯾﺁ</t>
+                <t id="force_ai_on">ﯽﻧﺎﺴﻧﺍ ﻦﮑﯾﺯﺎﺑ ﻪﺑ ﻩﺯﺎﺟﺍ</t>
+                <t id="force_ai_off">ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ﻪﺑ ﻦﮑﯾﺯﺎﺑ ﺭﺎﺒﺟﺍ</t>
+                <t id="ai_level_label">ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ﺮﮔﻞﯾﺪﻌﺗ</t>
+                <t id="ai_level_desc">ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ﯽﻓﺎﺿﺍ ﯼﺭﺍﻮﺷﺩ ﺢﻄﺳ</t>
+                <t id="me">ﺎﻤﺷ</t>
+                <t id="random_name">ﯽﻓﺩﺎﺼﺗ ﻡﺎﻧ</t>
+                <t id="locked_team">ﻩﺪﺷﻞﻔﻗ ﻢﯿﺗ</t>
+                <t id="allow_team">ﻢﯿﺗ ﺏﺎﺨﺘﻧﺍ ﻩﺯﺎﺟﺍ</t>
             </g>
         </g>
         <g id="infos">
             <t id="cursor_info">x: ::xCoord::, y: ::yCoord::</t>
-            <t id="no_error">Your map is valid.</t>
-            <t id="has_error">Your map is invalid:</t>
-            <t id="has_warnings">Your map has warnings:</t>
-            <t id="no_townhall">::player_name:: doesn't have a [TownHall]</t>
-            <t id="no_territory">::player_name:: doesn't own any zones</t>
-            <t id="no_discovered">::player_name:: doesn't have any discovered zones.</t>
-            <t id="too_much_townhall">::player_name:: has more than one [TownHall].</t>
-            <t id="all_ai_players">You can't have all your players forced as AI.</t>
-            <t id="lots_of_elements">Your map have a huge number of elements. (::nb_elements::)</t>
-            <t id="player_building_in_neutral">Player buildings in neutral zones will burn once the game starts if no script behaviour says otherwise</t>
-            <t id="neutral_zone_without_unit">::faction_name:: has a zone without units, it cannot be taken.</t>
-            <t id="neutral_switch_variant">Variant</t>
+            <t id="no_error">.ﺖﺳﺍ ﺮﺒﺘﻌﻣ ﺎﻤﺷ ﻪﺸﻘﻧ</t>
+            <t id="has_error">:ﺖﺳﺍ ﺮﺒﺘﻌﻣﺎﻧ ﺎﻤﺷ ﻪﺸﻘﻧ</t>
+            <t id="has_warnings">:ﺖﺳﺍ ﺭﺍﺪﺸﻫ ﯼﺍﺭﺍﺩ ﺎﻤﺷ ﻪﺸﻘﻧ</t>
+            <t id="no_townhall">ﺖﺳﺍ [TownHall] ﺪﻗﺎﻓ ::player_name::</t>
+            <t id="no_territory">ﺖﺴﯿﻧ ﯼﺍﻪﯿﺣﺎﻧ ﭻﯿﻫ ﮏﻟﺎﻣ ::player_name::</t>
+            <t id="no_discovered">.ﺩﺭﺍﺪﻧ ﯼﺍﻩﺪﺷﻒﺸﮐ ﻪﯿﺣﺎﻧ ﭻﯿﻫ ::player_name::</t>
+            <t id="too_much_townhall">.ﺩﺭﺍﺩ [TownHall] ﮏﯾ ﺯﺍ ﺶﯿﺑ ::player_name::</t>
+            <t id="all_ai_players">.ﺪﯿﻨﮐ ﯽﻋﻮﻨﺼﻣ ﺵﻮﻫ ﻪﺑ ﺭﻮﺒﺠﻣ ﺍﺭ ﻥﺎﻨﮑﯾﺯﺎﺑ ﻪﻤﻫ ﺪﯿﻧﺍﻮﺗﯽﻤﻧ</t>
+            <t id="lots_of_elements">(::nb_elements::) .ﺩﺭﺍﺩ ﺮﺼﻨﻋ ﯼﺩﺎﯾﺯ ﺭﺎﯿﺴﺑ ﺩﺍﺪﻌﺗ ﺎﻤﺷ ﻪﺸﻘﻧ</t>
+            <t id="player_building_in_neutral">ﺪﻨﮐ ﻦﯿﯿﻌﺗ ﺍﺭ ﻥﺁ ﻑﻼﺧ ﺖﭙﯾﺮﮑﺳﺍ ﺭﺎﺘﻓﺭ ﻪﮑﻨﯾﺍ ﺮﮕﻣ ،ﺪﻧﺮﯿﮔﯽﻣ ﺶﺗﺁ ﯼﺯﺎﺑ ﻉﻭﺮﺷ ﺎﺑ ﻑﺮﻃﯽﺑ ﯽﺣﺍﻮﻧ ﺭﺩ ﻦﮑﯾﺯﺎﺑ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ</t>
+            <t id="neutral_zone_without_unit">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﻥﺁ ﻑﺮﺼﺗ ﻥﺎﮑﻣﺍ ﻭ ﺩﺭﺍﺩ ﺪﺣﺍﻭ ﻥﻭﺪﺑ ﯼﺍﻪﯿﺣﺎﻧ ::faction_name::</t>
+            <t id="neutral_switch_variant">ﻪﻧﻮﮔ</t>
         </g>
         <g id="fish">
-            <t id="no_lake">There is no lake to place fishes in.</t>
-            <t id="ocean_zone">You can't manually place fishes in the ocean.</t>
-            <t id="coast_zone">You can't place fishes on a coastal zone.</t>
-            <t id="no_space">The zone is too small to have fishes.</t>
+            <t id="no_lake">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯽﻫﺎﻣ ﻥﺩﺍﺩ ﺭﺍﺮﻗ ﯼﺍﺮﺑ ﯼﺍﻪﭼﺎﯾﺭﺩ ﭻﯿﻫ</t>
+            <t id="ocean_zone">.ﺪﯿﻫﺩ ﺭﺍﺮﻗ ﯽﻫﺎﻣ ﺱﻮﻧﺎﯿﻗﺍ ﺭﺩ ﯽﺘﺳﺩ ﺕﺭﻮﺻﻪﺑ ﺪﯿﻧﺍﻮﺗﯽﻤﻧ</t>
+            <t id="coast_zone">.ﺪﯿﻫﺩ ﺭﺍﺮﻗ ﯽﻫﺎﻣ ﯽﻠﺣﺎﺳ ﻪﯿﺣﺎﻧ ﮏﯾ ﺭﺩ ﺪﯿﻧﺍﻮﺗﯽﻤﻧ</t>
+            <t id="no_space">.ﺖﺳﺍ ﮏﭼﻮﮐ ﺪﺣ ﺯﺍ ﺶﯿﺑ ﯽﻫﺎﻣ ﻦﺘﺷﺍﺩ ﯼﺍﺮﺑ ﻪﯿﺣﺎﻧ ﻦﯾﺍ</t>
         </g>
         <g id="controls">
             <t id="ctrl_key">Ctrl</t>
-            <t id="shortcuts">Shortcuts</t>
+            <t id="shortcuts">ﺎﻫﺮﺑﻥﺎﯿﻣ</t>
             <g id="raise_zone">
-                <t id="title">Raise</t>
+                <t id="title">ﻥﺩﺮﺑ ﻻﺎﺑ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="raise_all">
-                <t id="title">Raise all zones</t>
+                <t id="title">ﯽﺣﺍﻮﻧ ﻪﻤﻫ ﻥﺩﺮﺑ ﻻﺎﺑ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="lower_zone">
-                <t id="title">Lower</t>
+                <t id="title">ﻥﺩﺭﻭﺁ ﻦﯿﯾﺎﭘ</t>
                 <t id="key">$icon(CMouseRight)</t>
             </g>
             <g id="lower_all">
-                <t id="title">Lower all zones</t>
+                <t id="title">ﯽﺣﺍﻮﻧ ﻪﻤﻫ ﻥﺩﺭﻭﺁ ﻦﯿﯾﺎﭘ</t>
                 <t id="key">$icon(CMouseRight)</t>
             </g>
             <g id="brush_size_up">
-                <t id="title">Brush size increase</t>
+                <t id="title">ﻮﻣﻢﻠﻗ ﻩﺯﺍﺪﻧﺍ ﺶﯾﺍﺰﻓﺍ</t>
                 <t id="key">Numpad 3</t>
             </g>
             <g id="brush_size_down">
-                <t id="title">Brush size decrease</t>
+                <t id="title">ﻮﻣﻢﻠﻗ ﻩﺯﺍﺪﻧﺍ ﺶﻫﺎﮐ</t>
                 <t id="key">Numpad 1</t>
             </g>
             <g id="sharpen_down">
-                <t id="title">Sharpen down</t>
+                <t id="title">ﯼﺰﯿﺗ ﺶﻫﺎﮐ</t>
                 <t id="key">Numpad 0</t>
             </g>
             <g id="sharpen_up">
-                <t id="title">Sharpen up</t>
+                <t id="title">ﯼﺰﯿﺗ ﺶﯾﺍﺰﻓﺍ</t>
                 <t id="key">Numpad 2</t>
             </g>
             <g id="scale_up">
-                <t id="title">Scale up</t>
+                <t id="title">ﺱﺎﯿﻘﻣ ﺶﯾﺍﺰﻓﺍ</t>
                 <t id="key">Numpad 6</t>
             </g>
             <g id="scale_down">
-                <t id="title">Scale down</t>
+                <t id="title">ﺱﺎﯿﻘﻣ ﺶﻫﺎﮐ</t>
                 <t id="key">Numpad 4</t>
             </g>
             <g id="rotate_left">
-                <t id="title">Rotate left</t>
+                <t id="title">ﭗﭼ ﻪﺑ ﺶﺧﺮﭼ</t>
                 <t id="key">Numpad 7</t>
             </g>
             <g id="rotate_right">
-                <t id="title">Rotate right</t>
+                <t id="title">ﺖﺳﺍﺭ ﻪﺑ ﺶﺧﺮﭼ</t>
                 <t id="key">Numpad 9</t>
             </g>
             <g id="swap_previous">
-                <t id="title">Swap with previous</t>
+                <t id="title">ﯽﻠﺒﻗ ﺎﺑ ﯽﯾﺎﺟﻪﺑﺎﺟ</t>
                 <t id="key">Numpad 5</t>
             </g>
             <g id="swap_next">
-                <t id="title">Swap with next</t>
+                <t id="title">ﯼﺪﻌﺑ ﺎﺑ ﯽﯾﺎﺟﻪﺑﺎﺟ</t>
                 <t id="key">Numpad 8</t>
             </g>
             <g id="add_fog">
-                <t id="title">Cover</t>
+                <t id="title">ﻥﺪﻧﺎﺷﻮﭘ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="remove_fog">
-                <t id="title">Discover</t>
+                <t id="title">ﻥﺩﺮﮐ ﻒﺸﮐ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="lock">
-                <t id="title">Lock</t>
+                <t id="title">ﻥﺩﺮﮐ ﻞﻔﻗ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="unlock">
-                <t id="title">Unlock</t>
+                <t id="title">ﻞﻔﻗ ﻥﺩﺮﮐ ﺯﺎﺑ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="open_border">
-                <t id="title">Unblock</t>
+                <t id="title">ﺩﺍﺪﺴﻧﺍ ﻊﻓﺭ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="close_border">
-                <t id="title">Block</t>
+                <t id="title">ﻥﺩﺮﮐ ﺩﻭﺪﺴﻣ</t>
                 <t id="key">$icon(CMouseLeft)</t>
             </g>
             <g id="erase_elements">
-                <t id="title">Delete elements</t>
+                <t id="title">ﺮﺻﺎﻨﻋ ﻑﺬﺣ</t>
                 <t id="key">$icon(CMouseRight)</t>
             </g>
         </g>
         <g id="dialog">
-            <t id="cant_add_place">[::place_name::] does not meet all requirements to fit in this zone.</t>
+            <t id="cant_add_place">.ﺩﺭﺍﺪﻧ ﺍﺭ ﻪﯿﺣﺎﻧ ﻦﯾﺍ ﺭﺩ ﻦﺘﻓﺮﮔ ﺭﺍﺮﻗ ﯼﺍﺮﺑ ﻡﺯﻻ ﯼﺎﻫﺯﺎﯿﻧﺶﯿﭘ ﻪﻤﻫ [::place_name::]</t>
         </g>
         <g id="building">
-            <t id="builder">Built by:</t>
-            <t id="missing_owner">Warning! Player buildings in neutral zones will burn once the game starts if no script behaviour says otherwise</t>
-            <t id="reset_upgrades">Reset building upgrade level</t>
+            <t id="builder">:ﻂﺳﻮﺗ ﻩﺪﺷﻪﺘﺧﺎﺳ</t>
+            <t id="missing_owner">ﺪﻨﮐ ﻦﯿﯿﻌﺗ ﺍﺭ ﻥﺁ ﻑﻼﺧ ﺖﭙﯾﺮﮑﺳﺍ ﺭﺎﺘﻓﺭ ﻪﮑﻨﯾﺍ ﺮﮕﻣ ،ﺪﻧﺮﯿﮔﯽﻣ ﺶﺗﺁ ﯼﺯﺎﺑ ﻉﻭﺮﺷ ﺎﺑ ﻑﺮﻃﯽﺑ ﯽﺣﺍﻮﻧ ﺭﺩ ﻦﮑﯾﺯﺎﺑ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ !ﺭﺍﺪﺸﻫ</t>
+            <t id="reset_upgrades">ﻥﺎﻤﺘﺧﺎﺳ ﯼﺎﻘﺗﺭﺍ ﺢﻄﺳ ﯽﻧﺎﺸﻧﺯﺎﺑ</t>
         </g>
-        <t id="owner">Owner:</t>
-        <t id="delete">Remove</t>
-        <t id="missing_clan_building">Warning! Missing building for ::clanName:: clan: ::buildingName::</t>
-        <t id="move_unit_shortcut">Click $icon(CMouseRight) to move the unit around.</t>
-        <t id="add_shoal">Add</t>
-        <t id="remove_shoal">Remove</t>
+        <t id="owner">:ﮏﻟﺎﻣ</t>
+        <t id="delete">ﻑﺬﺣ</t>
+        <t id="missing_clan_building">ﺪﺸﻧ ﺖﻓﺎﯾ ::clanName:: ﻪﻠﯿﺒﻗ ﯼﺍﺮﺑ ::buildingName:: ﻥﺎﻤﺘﺧﺎﺳ !ﺭﺍﺪﺸﻫ</t>
+        <t id="move_unit_shortcut">.ﺪﯿﻨﮐ ﮏﯿﻠﮐ (CMouseRight)icon$ ﯼﻭﺭ ،ﻑﺍﺮﻃﺍ ﺭﺩ ﺪﺣﺍﻭ ﯽﯾﺎﺟﻪﺑﺎﺟ ﯼﺍﺮﺑ</t>
+        <t id="add_shoal">ﻥﺩﻭﺰﻓﺍ</t>
+        <t id="remove_shoal">ﻑﺬﺣ</t>
         <g id="unit_groups">
-            <t id="civil">Civilian units</t>
-            <t id="military">Military units</t>
-            <t id="hero">Heroes</t>
-            <t id="neutrals">Neutral faction units</t>
-            <t id="foe">Basic foes</t>
-            <t id="mystical">Mystical foes</t>
-            <t id="passive">Passive units</t>
+            <t id="civil">ﯽﻣﺎﻈﻧﺮﯿﻏ ﯼﺎﻫﺪﺣﺍﻭ</t>
+            <t id="military">ﯽﻣﺎﻈﻧ ﯼﺎﻫﺪﺣﺍﻭ</t>
+            <t id="hero">ﻥﺎﻧﺎﻣﺮﻬﻗ</t>
+            <t id="neutrals">ﻑﺮﻃﯽﺑ ﯼﺎﻫﺡﺎﻨﺟ ﯼﺎﻫﺪﺣﺍﻭ</t>
+            <t id="foe">ﯼﺩﺎﻋ ﻥﺎﻨﻤﺷﺩ</t>
+            <t id="mystical">ﯼﺍﻪﻧﺎﺴﻓﺍ ﻥﺎﻨﻤﺷﺩ</t>
+            <t id="passive">ﯽﻤﺟﺎﻬﺗﺮﯿﻏ ﯼﺎﻫﺪﺣﺍﻭ</t>
         </g>
         <g id="building_groups">
-            <t id="production">Production buildings</t>
-            <t id="military">Military buildings</t>
-            <t id="other">Special buildings</t>
-            <t id="place_res">Resources features</t>
-            <t id="place">World features</t>
-            <t id="faction">Faction</t>
-            <t id="spawner">Spawners</t>
-            <t id="relic">Relics</t>
-            <t id="victory">Victory buildings</t>
-            <t id="collider">Collider</t>
+            <t id="production">ﯼﺪﯿﻟﻮﺗ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ</t>
+            <t id="military">ﯽﻣﺎﻈﻧ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ</t>
+            <t id="other">ﻩﮋﯾﻭ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ</t>
+            <t id="place_res">ﻊﺑﺎﻨﻣ ﺽﺭﺍﻮﻋ</t>
+            <t id="place">ﻥﺎﻬﺟ ﺽﺭﺍﻮﻋ</t>
+            <t id="faction">ﺡﺎﻨﺟ</t>
+            <t id="spawner">ﺪﯿﻟﻮﺗ ﻁﺎﻘﻧ</t>
+            <t id="relic">ﺎﻫﻪﻘﯿﺘﻋ</t>
+            <t id="victory">ﯼﺯﻭﺮﯿﭘ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ</t>
+            <t id="collider">ﺩﺭﻮﺧﺮﺑ ﻊﻧﺎﻣ</t>
         </g>
-        <t id="error">Warning</t>
-        <t id="play">Continue anyway</t>
-        <t id="quit">Quit game</t>
-        <t id="failed_script">The Mod ::modName:: cannot load its script due to the following error:</t>
-        <t id="contact_modder">Please contact the Mod author for more information.</t>
-        <t id="no_mods_installed">You don't have any Mods installed.</t>
+        <t id="error">ﺭﺍﺪﺸﻫ</t>
+        <t id="play">ﺕﺭﻮﺻ ﺮﻫ ﺭﺩ ﻪﻣﺍﺩﺍ</t>
+        <t id="quit">ﯼﺯﺎﺑ ﺯﺍ ﺝﻭﺮﺧ</t>
+        <t id="failed_script">:ﺖﺴﯿﻧ ﺩﻮﺧ ﺖﭙﯾﺮﮑﺳﺍ ﯼﺭﺍﺬﮔﺭﺎﺑ ﻪﺑ ﺭﺩﺎﻗ ﺮﯾﺯ ﯼﺎﻄﺧ ﻞﯿﻟﺩ ﻪﺑ ::modName:: ﺩﺎﻣ</t>
+        <t id="contact_modder">.ﺪﯾﺮﯿﮕﺑ ﺱﺎﻤﺗ ﺩﺎﻣ ﻩﺪﻧﺯﺎﺳ ﺎﺑ ﺮﺘﺸﯿﺑ ﺕﺎﻋﻼﻃﺍ ﯼﺍﺮﺑ ﺎﻔﻄﻟ</t>
+        <t id="no_mods_installed">.ﺪﯾﺍﻩﺩﺮﮑﻧ ﺐﺼﻧ ﯼﺩﺎﻣ ﭻﯿﻫ</t>
     </g>
     <g id="generation_quotes">
         <t _id="sculptingislandterrain">...ﻩﺮﯾﺰﺟ ﻦﯿﻣﺯ ﯽﻫﺩﻞﮑﺷ ﻝﺎﺣ ﺭﺩ</t>
@@ -3666,25 +3666,17 @@
 ﻪﮕﻧ ﻻﺎﺑ ﻦﮑﻤﻣ ﺪﺣ ﺎﺗ ﺍﺭ ﻥﺁ<br/>.ﺪﯾﺭﺍﺩ</p></t>
     </g>
     <g id="tuto_pad">
-        <t id="build">
-			Select <font color="#G">Zone Actions</font> then <font color="#G">Build Menu</font> to construct a building.
-			Select any empty spot in the zone to place the building.
-        </t>
-        <t id="if_house">
-			Select <font color="#G">Zone Actions</font> to construct another building.
-			Select either a <font color="#R">Woodcutter's Lodge</font> to produce [Wood] or a <font color="#R">Scout Camp</font> to discover new zones.
-        </t>
-        <t id="recruit_wood">Move to your <font color="#G">Woodcutter's Lodge</font> and use <font color="#G">Assign</font> to turn your [Villager]s into [Woodcutter]s.</t>
-        <t id="recruit_scout">Move to your <font color="#G">Scout Camp</font> and use <font color="#G">Assign</font> to turn your [Villager]s into [Scout]s.</t>
-        <t id="recruit_warrior">
-			This new zone is defended by enemies!
-			Build a <font color="#G">$build(::building::)</font> in the Military Buildings section and turn one of your [Villager]s into a [::unit::].
-        </t>
-        <t id="attack">Hold <font color="#G">Armies</font> button, send your [::military_unit::] to the zone occupied by foes to attack them!</t>
-        <t id="colonize">
-			To expand your territory, you need to <font color="#G">colonize</font> the new zone using [Food].
-			Move to the empty zone and colonize it.
-        </t>
+        <t id="build">.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ <font color="#G">ﺖﺧﺎﺳ ﯼﻮﻨﻣ</font> ﺲﭙﺳ ﻭ <font color="#G">ﻪﻘﻄﻨﻣ ﺕﺎﻣﺍﺪﻗﺍ</font> ،ﻥﺎﻤﺘﺧﺎﺳ ﮏﯾ ﻦﺘﺧﺎﺳ ﯼﺍﺮﺑ
+.ﺩﺮﯿﮕﺑ ﺭﺍﺮﻗ ﻥﺁ ﺭﺩ ﻥﺎﻤﺘﺧﺎﺳ ﺎﺗ ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻪﻘﻄﻨﻣ ﺭﺩ ﯽﻟﺎﺧ ﯼﺎﺟ ﮏﯾ			</t>
+        <t id="if_house">.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ <font color="#G">ﻪﻘﻄﻨﻣ ﺕﺎﻣﺍﺪﻗﺍ</font> ،ﺮﮕﯾﺩ ﯽﻧﺎﻤﺘﺧﺎﺳ ﻦﺘﺧﺎﺳ ﯼﺍﺮﺑ
+.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ <font color="#R">ﮓﻨﻫﺎﺸﯿﭘ ﻩﺎﮔﻭﺩﺭﺍ</font> ،ﺪﯾﺪﺟ ﯼﺎﻫﻪﻘﻄﻨﻣ ﻒﺸﮐ ﯼﺍﺮﺑ ﺎﯾ <font color="#R">ﻦﮑﺷﻡﺰﯿﻫ ﻪﺒﻠﮐ</font> ،[Wood] ﺪﯿﻟﻮﺗ ﯼﺍﺮﺑ			</t>
+        <t id="recruit_wood">.ﺪﯿﻨﮐ ﻞﯾﺪﺒﺗ [Woodcutter]s ﻪﺑ ﺍﺭ [Villager]s ﺎﺗ ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ <font color="#G">ﻥﺩﺭﺎﻤﮔ</font> ﺯﺍ ﻭ ﺪﯾﻭﺮﺑ <font color="#G">ﻦﮑﺷﻡﺰﯿﻫ ﻪﺒﻠﮐ</font> ﻪﺑ</t>
+        <t id="recruit_scout">.ﺪﯿﻨﮐ ﻞﯾﺪﺒﺗ [Scout]s ﻪﺑ ﺍﺭ [Villager]s ﺎﺗ ﺪﯿﻨﮐ ﻩﺩﺎﻔﺘﺳﺍ <font color="#G">ﻥﺩﺭﺎﻤﮔ</font> ﺯﺍ ﻭ ﺪﯾﻭﺮﺑ <font color="#G">ﮓﻨﻫﺎﺸﯿﭘ ﻩﺎﮔﻭﺩﺭﺍ</font> ﻪﺑ</t>
+        <t id="recruit_warrior">!ﺪﻨﻨﮐﯽﻣ ﻉﺎﻓﺩ ﺪﯾﺪﺟ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺯﺍ ﻥﺎﻨﻤﺷﺩ
+.ﺪﯿﻨﮐ ﻞﯾﺪﺒﺗ [::unit::] ﻪﺑ ﺍﺭ ﺩﻮﺧ [Villager]s ﺯﺍ ﯽﮑﯾ ﻭ ﺪﯾﺯﺎﺴﺑ <font color="#G">(::building::)build$</font> ﮏﯾ ﯽﻣﺎﻈﻧ ﯼﺎﻫﻥﺎﻤﺘﺧﺎﺳ ﺶﺨﺑ ﺭﺩ			</t>
+        <t id="attack">!ﺪﯿﺘﺳﺮﻔﺑ ﺖﺳﺍ ﻥﺎﻨﻤﺷﺩ ﺖﺳﺩ ﺭﺩ ﻪﮐ ﯼﺍﻪﻘﻄﻨﻣ ﻪﺑ ﻪﻠﻤﺣ ﯼﺍﺮﺑ ﺍﺭ ﺩﻮﺧ [::military_unit::] ﻭ ﺪﯾﺭﺍﺩ ﻪﮕﻧ ﺍﺭ <font color="#G">ﺎﻫﺶﺗﺭﺍ</font> ﻪﻤﮐﺩ</t>
+        <t id="colonize">.ﺪﯿﻨﮐ <font color="#G">ﻑﺮﺼﺗ</font> [Food] ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ ﺎﺑ ﺍﺭ ﺪﯾﺪﺟ ﻪﻘﻄﻨﻣ ﺪﯾﺎﺑ ،ﺩﻮﺧ ﻭﺮﻤﻠﻗ ﺵﺮﺘﺴﮔ ﯼﺍﺮﺑ
+.ﺪﯿﻨﮐ ﻑﺮﺼﺗ ﺍﺭ ﻥﺁ ﻭ ﺪﯾﻭﺮﺑ ﯽﻟﺎﺧ ﻪﻘﻄﻨﻣ ﻪﺑ			</t>
     </g>
     <g id="events">
         <t id="title">ﺎﻫﺩﺍﺪﯾﻭﺭ</t>
@@ -4059,99 +4051,99 @@
     </g>
     <g id="pad">
         <t id="main_menu">ﯽﻠﺻﺍ ﯼﻮﻨﻣ</t>
-        <t id="game_menus">Menus</t>
-        <t id="zone_actions">Zone Actions</t>
-        <t id="building_actions">::name:: Actions</t>
-        <t id="building_select">Select Building</t>
-        <t id="category_select">Select Category</t>
-        <t id="category_choose">Choose Building Category</t>
-        <t id="action_select">Select Action</t>
-        <t id="action_choose">Choose Action</t>
-        <t id="close_radial_menu">Close</t>
-        <t id="forbidden_action">Forbidden Action.</t>
-        <t id="choose_sacrifice_unit">Choose unit to sacrifice</t>
-        <t id="hero">Hero</t>
-        <t id="buy">Buy</t>
-        <t id="zone_full">Zone is full.</t>
-        <t id="building_repair">Building is being repaired: ::value:: %"</t>
-        <t id="building_damaged">Building is damage.</t>
-        <t id="building_undamaged">Building is undamaged.</t>
-        <t id="building_upgraded">Building is upgraded.</t>
-        <t id="building_cant_upgrade">Can't be upgraded at the moment.</t>
-        <t id="military_group">Military Group ::number::</t>
-        <t id="military_nogroup">Ungrouped Military Units</t>
-        <t id="open_military_group">Military Groups</t>
+        <t id="game_menus">ﺎﻫﻮﻨﻣ</t>
+        <t id="zone_actions">ﻪﻘﻄﻨﻣ ﺕﺎﻣﺍﺪﻗﺍ</t>
+        <t id="building_actions">::name:: ﺕﺎﻣﺍﺪﻗﺍ</t>
+        <t id="building_select">ﻥﺎﻤﺘﺧﺎﺳ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="category_select">ﻪﺘﺳﺩ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="category_choose">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ ﻥﺎﻤﺘﺧﺎﺳ ﻪﺘﺳﺩ</t>
+        <t id="action_select">ﻡﺍﺪﻗﺍ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="action_choose">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﺍﺭ ﻡﺍﺪﻗﺍ</t>
+        <t id="close_radial_menu">ﻦﺘﺴﺑ</t>
+        <t id="forbidden_action">.ﺖﺳﺍ ﺯﺎﺠﻣﺮﯿﻏ ﻡﺍﺪﻗﺍ</t>
+        <t id="choose_sacrifice_unit">ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻥﺩﺮﮐ ﯽﻧﺎﺑﺮﻗ ﯼﺍﺮﺑ ﺍﺭ ﯼﺪﺣﺍﻭ</t>
+        <t id="hero">ﻥﺎﻣﺮﻬﻗ</t>
+        <t id="buy">ﺪﯾﺮﺧ</t>
+        <t id="zone_full">.ﺖﺳﺍ ﺮﭘ ﻪﻘﻄﻨﻣ</t>
+        <t id="building_repair">% ::value:: :ﺖﺳﺍ ﺮﯿﻤﻌﺗ ﻝﺎﺣ ﺭﺩ ﻥﺎﻤﺘﺧﺎﺳ</t>
+        <t id="building_damaged">.ﺖﺳﺍ ﻩﺪﯾﺩ ﺐﯿﺳﺁ ﻥﺎﻤﺘﺧﺎﺳ</t>
+        <t id="building_undamaged">.ﺖﺳﺍ ﻢﻟﺎﺳ ﻥﺎﻤﺘﺧﺎﺳ</t>
+        <t id="building_upgraded">.ﺖﺳﺍ ﻪﺘﻓﺎﯾ ﺎﻘﺗﺭﺍ ﻥﺎﻤﺘﺧﺎﺳ</t>
+        <t id="building_cant_upgrade">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﺎﻘﺗﺭﺍ ﻥﺎﮑﻣﺍ ﺮﺿﺎﺣ ﻝﺎﺣ ﺭﺩ</t>
+        <t id="military_group">::number:: ﯽﻣﺎﻈﻧ ﻩﻭﺮﮔ</t>
+        <t id="military_nogroup">ﻩﻭﺮﮔ ﻥﻭﺪﺑ ﯽﻣﺎﻈﻧ ﯼﺎﻫﺪﺣﺍﻭ</t>
+        <t id="open_military_group">ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﻭﺮﮔ</t>
         <t id="open_lore_tree">(Lore Tree) ﺶﻧﺍﺩ ﺖﺧﺭﺩ</t>
-        <t id="group_assign">Assign to ::number::</t>
-        <t id="group_unassign">Unassign</t>
-        <t id="tool_upgrade">Improve Tool</t>
-        <t id="choose_category">Choose Category</t>
-        <t id="choose_building">Choose Building</t>
-        <t id="no_sheep">There is no sheep in this zone.</t>
-        <t id="zone_upgrade">Develop Zone</t>
-        <t id="already_upgraded">Zone is already upgraded.</t>
-        <t id="area_not_full">Zone is not full.</t>
-        <t id="cancel">Cancel</t>
-        <t id="build">Build</t>
-        <t id="flip">Flip</t>
-        <t id="repair">Repair</t>
-        <t id="activate">Activate</t>
-        <t id="attack">Attack</t>
-        <t id="send_army_group">Send Group ::n::</t>
-        <t id="send_army_all">Send Army</t>
-        <t id="army_group_menu">Armies</t>
-        <t id="abilities_menu">Abilities</t>
-        <t id="use_ability">Use ::name::</t>
-        <t id="colonize">Colonize Zone : <img src="/r/::res::"/><font color="::color::">::cost::</font></t>
-        <t id="explore_area">Explore Zone</t>
-        <t id="explore_ruins">Explore Ruins</t>
-        <t id="civil_assist">Civilian assist</t>
-        <t id="civil_move">Move Civilian</t>
-        <t id="retreat_civil">Retreat Civilians</t>
-        <t id="retreat">Retreat Units</t>
-        <t id="target_tower">Target Tower</t>
-        <t id="target_tower_stop">Stop Target Tower</t>
-        <t id="target_units">Target Units</t>
-        <t id="no_event">No Event announced.</t>
-        <t id="no_abilities">No abilities available</t>
-        <t id="ruins_exploring">Currently Exploring...</t>
-        <t id="zone_choose">Choose Zone</t>
-        <t id="previous">Previous</t>
-        <t id="next">Next</t>
-        <t id="play_pause">Play/Pause</t>
-        <t id="save_delete">Delete</t>
-        <t id="save_select">Select</t>
-        <t id="start_menu">Press [key] to Start</t>
-        <t id="save_progress">Save in progress</t>
-        <t id="previous_page">Previous page</t>
-        <t id="next_page">Next Page</t>
-        <t id="choose_transfer_ally">Choose an Ally to transfer this zone.</t>
-        <t id="focus_warchief">Warchief Focus</t>
-        <t id="ping_team">Ping Team</t>
-        <t id="lobby_kick_player">Remove from lobby</t>
+        <t id="group_assign">::number:: ﻪﺑ ﺹﺎﺼﺘﺧﺍ</t>
+        <t id="group_unassign">ﺹﺎﺼﺘﺧﺍ ﻮﻐﻟ</t>
+        <t id="tool_upgrade">ﺭﺍﺰﺑﺍ ﯼﺎﻘﺗﺭﺍ</t>
+        <t id="choose_category">ﻪﺘﺳﺩ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="choose_building">ﻥﺎﻤﺘﺧﺎﺳ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="no_sheep">.ﺩﺭﺍﺪﻧ ﺩﻮﺟﻭ ﯼﺪﻨﻔﺳﻮﮔ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﺭﺩ</t>
+        <t id="zone_upgrade">ﻪﻘﻄﻨﻣ ﻪﻌﺳﻮﺗ</t>
+        <t id="already_upgraded">.ﺖﺳﺍ ﻪﺘﻓﺎﯾ ﺎﻘﺗﺭﺍ ﻞﺒﻗ ﺯﺍ ﻪﻘﻄﻨﻣ</t>
+        <t id="area_not_full">.ﺖﺴﯿﻧ ﺮﭘ ﻪﻘﻄﻨﻣ</t>
+        <t id="cancel">ﻮﻐﻟ</t>
+        <t id="build">ﻦﺘﺧﺎﺳ</t>
+        <t id="flip">ﻥﺪﻧﺎﺧﺮﭼ</t>
+        <t id="repair">ﺮﯿﻤﻌﺗ</t>
+        <t id="activate">ﯼﺯﺎﺳﻝﺎﻌﻓ</t>
+        <t id="attack">ﻪﻠﻤﺣ</t>
+        <t id="send_army_group">::n:: ﻩﻭﺮﮔ ﻡﺍﺰﻋﺍ</t>
+        <t id="send_army_all">ﺶﺗﺭﺍ ﻡﺍﺰﻋﺍ</t>
+        <t id="army_group_menu">ﺎﻫﺶﺗﺭﺍ</t>
+        <t id="abilities_menu">ﺎﻫﯽﯾﺎﻧﺍﻮﺗ</t>
+        <t id="use_ability">::name:: ﺯﺍ ﻩﺩﺎﻔﺘﺳﺍ</t>
+        <t id="colonize"><font color="::color::">::cost::</font><img src="/r/::res::"/> :ﻪﻘﻄﻨﻣ ﻑﺮﺼﺗ</t>
+        <t id="explore_area">ﻪﻘﻄﻨﻣ ﺵﻭﺎﮐ</t>
+        <t id="explore_ruins">ﺎﻫﻪﻧﺍﺮﯾﻭ ﺵﻭﺎﮐ</t>
+        <t id="civil_assist">ﻥﺎﯿﻣﺎﻈﻧﺮﯿﻏ ﮏﻤﮐ</t>
+        <t id="civil_move">ﯽﻣﺎﻈﻧﺮﯿﻏ ﯽﯾﺎﺟﻪﺑﺎﺟ</t>
+        <t id="retreat_civil">ﻥﺎﯿﻣﺎﻈﻧﺮﯿﻏ ﯽﻨﯿﺸﻧﺐﻘﻋ</t>
+        <t id="retreat">ﺎﻫﺪﺣﺍﻭ ﯽﻨﯿﺸﻧﺐﻘﻋ</t>
+        <t id="target_tower">ﺝﺮﺑ ﯼﺮﯿﮔﻑﺪﻫ</t>
+        <t id="target_tower_stop">ﺝﺮﺑ ﯼﺮﯿﮔﻑﺪﻫ ﻒﻗﻮﺗ</t>
+        <t id="target_units">ﺎﻫﺪﺣﺍﻭ ﯼﺮﯿﮔﻑﺪﻫ</t>
+        <t id="no_event">.ﺖﺳﺍ ﻩﺪﺸﻧ ﻡﻼﻋﺍ ﯼﺩﺍﺪﯾﻭﺭ</t>
+        <t id="no_abilities">ﺖﺴﯿﻧ ﺱﺮﺘﺳﺩ ﺭﺩ ﯼﺍﯽﯾﺎﻧﺍﻮﺗ</t>
+        <t id="ruins_exploring">...ﺵﻭﺎﮐ ﻝﺎﺣ ﺭﺩ</t>
+        <t id="zone_choose">ﻪﻘﻄﻨﻣ ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="previous">ﯽﻠﺒﻗ</t>
+        <t id="next">ﯼﺪﻌﺑ</t>
+        <t id="play_pause">ﻒﻗﻮﺗ/ﺶﺨﭘ</t>
+        <t id="save_delete">ﻑﺬﺣ</t>
+        <t id="save_select">ﺏﺎﺨﺘﻧﺍ</t>
+        <t id="start_menu">ﺪﯿﻫﺩ ﺭﺎﺸﻓ ﺍﺭ [key] ،ﻉﻭﺮﺷ ﯼﺍﺮﺑ</t>
+        <t id="save_progress">ﯼﺯﺎﺳﻩﺮﯿﺧﺫ ﻝﺎﺣ ﺭﺩ</t>
+        <t id="previous_page">ﯽﻠﺒﻗ ﻪﺤﻔﺻ</t>
+        <t id="next_page">ﯼﺪﻌﺑ ﻪﺤﻔﺻ</t>
+        <t id="choose_transfer_ally">.ﺪﯿﻨﮐ ﺏﺎﺨﺘﻧﺍ ﻪﻘﻄﻨﻣ ﻦﯾﺍ ﻝﺎﻘﺘﻧﺍ ﯼﺍﺮﺑ ﺍﺭ ﯼﺪﺤﺘﻣ</t>
+        <t id="focus_warchief">ﮓﻨﺟ ﻩﺪﻧﺎﻣﺮﻓ ﯼﻭﺭ ﺰﮐﺮﻤﺗ</t>
+        <t id="ping_team">ﻢﯿﺗ ﻪﺑ ﻥﺩﺍﺩ ﺖﻣﻼﻋ</t>
+        <t id="lobby_kick_player">ﯽﺑﻻ ﺯﺍ ﻑﺬﺣ</t>
         <g id="margin">
-            <t id="option_category">Screen</t>
-            <t id="button_label">Margin Settings</t>
-            <t id="desc">Adjust Screen Margin to fit your display.</t>
-            <t id="save_settings">Save Settings</t>
-            <t id="cancel">Cancel</t>
+            <t id="option_category">ﺶﯾﺎﻤﻧﻪﺤﻔﺻ</t>
+            <t id="button_label">ﻪﯿﺷﺎﺣ ﺕﺎﻤﯿﻈﻨﺗ</t>
+            <t id="desc">.ﺪﯿﻨﮐ ﻢﯿﻈﻨﺗ ﺩﻮﺧ ﺮﮕﺸﯾﺎﻤﻧ ﺎﺑ ﺐﺳﺎﻨﺘﻣ ﺍﺭ ﻪﺤﻔﺻ ﻪﯿﺷﺎﺣ</t>
+            <t id="save_settings">ﺕﺎﻤﯿﻈﻨﺗ ﻩﺮﯿﺧﺫ</t>
+            <t id="cancel">ﻮﻐﻟ</t>
         </g>
         <g id="keys_label">
-            <t id="event_focus">Goto Last Event</t>
-            <t id="minimap_display">Toggle Minimap Display</t>
-            <t id="world_info">Toggle World Info</t>
-            <t id="calendar_info">Toggle Calendar Info</t>
-            <t id="camera_move">Camera Move</t>
-            <t id="camera_speed_up">Camera Speed Up</t>
-            <t id="zoom_in_out">Zoom In/Out</t>
-            <t id="townhall_back">Back to Townhall</t>
-            <t id="special_menu">Open Special Menu</t>
-            <t id="game_menu">Open Game Menu</t>
-            <t id="contextual_buttons">Contextual Actions</t>
-            <t id="menu_abilities">(Hold) Display Abilities Actions</t>
-            <t id="menu_armies">(Hold) Display Armies Actions</t>
-            <t id="menu_lore_tree">Display Lore Tree</t>
-            <t id="menu_military_group">Display Military Groups</t>
+            <t id="event_focus">ﺩﺍﺪﯾﻭﺭ ﻦﯾﺮﺧﺁ ﻪﺑ ﻦﺘﻓﺭ</t>
+            <t id="minimap_display">ﮏﭼﻮﮐ ﻪﺸﻘﻧ ﻥﺩﺮﮐ ﯽﻔﺨﻣ/ﺶﯾﺎﻤﻧ</t>
+            <t id="world_info">ﻥﺎﻬﺟ ﺕﺎﻋﻼﻃﺍ ﻥﺩﺮﮐ ﯽﻔﺨﻣ/ﺶﯾﺎﻤﻧ</t>
+            <t id="calendar_info">ﻢﯾﻮﻘﺗ ﺕﺎﻋﻼﻃﺍ ﻥﺩﺮﮐ ﯽﻔﺨﻣ/ﺶﯾﺎﻤﻧ</t>
+            <t id="camera_move">ﻦﯿﺑﺭﻭﺩ ﺖﮐﺮﺣ</t>
+            <t id="camera_speed_up">ﻦﯿﺑﺭﻭﺩ ﺖﻋﺮﺳ ﺶﯾﺍﺰﻓﺍ</t>
+            <t id="zoom_in_out">ﯽﯾﺎﻤﻧﮏﭼﻮﮐ/ﯽﯾﺎﻤﻧﮒﺭﺰﺑ</t>
+            <t id="townhall_back">ﺮﻬﺷ ﺭﻻﺎﺗ ﻪﺑ ﺖﺸﮔﺯﺎﺑ</t>
+            <t id="special_menu">ﻩﮋﯾﻭ ﯼﻮﻨﻣ ﻥﺩﺮﮐ ﺯﺎﺑ</t>
+            <t id="game_menu">ﯼﺯﺎﺑ ﯼﻮﻨﻣ ﻥﺩﺮﮐ ﺯﺎﺑ</t>
+            <t id="contextual_buttons">ﯼﺍﻪﻨﯿﻣﺯ ﺕﺎﻣﺍﺪﻗﺍ</t>
+            <t id="menu_abilities">ﺎﻫﯽﯾﺎﻧﺍﻮﺗ ﺕﺎﻣﺍﺪﻗﺍ ﺶﯾﺎﻤﻧ (ﺪﯾﺭﺍﺩ ﻪﮕﻧ)</t>
+            <t id="menu_armies">ﺎﻫﺶﺗﺭﺍ ﺕﺎﻣﺍﺪﻗﺍ ﺶﯾﺎﻤﻧ (ﺪﯾﺭﺍﺩ ﻪﮕﻧ)</t>
+            <t id="menu_lore_tree">ﺶﻧﺍﺩ ﺖﺧﺭﺩ ﺶﯾﺎﻤﻧ</t>
+            <t id="menu_military_group">ﯽﻣﺎﻈﻧ ﯼﺎﻫﻩﻭﺮﮔ ﺶﯾﺎﻤﻧ</t>
         </g>
     </g>
     <g id="multi_agreement">
