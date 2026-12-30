@@ -52,9 +52,21 @@
 
 ## 📸 تصاویر داخل بازی
 
-| منوی اصلی و تنظیمات | HUD داخل بازی، تالار شهر و شهرت | گیم‌پلی زنده نسخه v1.2.0 |
-| :---: | :---: | :---: |
-| ![منوی اصلی Northgard فارسی](docs/screenshots/main-menu.jpg) | ![گیم‌پلی Northgard فارسی](docs/screenshots/gameplay-hud.jpg) | ![گیم‌پلی v1.2.0 فارسی](docs/screenshots/gameplay-v120.png) |
+| منوی اصلی و مأموریت‌ها | انتخاب قبیله و جزئیات (نوستریا) |
+| :---: | :---: |
+| ![منوی اصلی Northgard فارسی](docs/screenshots/01-main-menu.jpg) | ![انتخاب قبیله Northgard فارسی](docs/screenshots/02-clan-selection.jpg) |
+
+| زیرنویس سینماتیک بخش داستانی | صفحه مراحل و بیوگرافی بخش داستانی |
+| :---: | :---: |
+| ![زیرنویس سینماتیک فارسی](docs/screenshots/04-cinematic-subtitles.jpg) | ![بخش داستانی Northgard فارسی](docs/screenshots/05-story-mode.jpg) |
+
+| درخت دانش و ایمان (Faith / Lore) | درخت دانش داخل بازی |
+| :---: | :---: |
+| ![درخت دانش نوستریا فارسی](docs/screenshots/03-faith-tree.jpg) | ![درخت دانش داخل بازی فارسی](docs/screenshots/06-lore-tree-ingame.jpg) |
+
+| گیم‌پلی، تالار شهر و اهداف داخل بازی |
+| :---: |
+| ![گیم‌پلی Northgard فارسی](docs/screenshots/07-gameplay-hud.jpg) |
 
 ---
 
