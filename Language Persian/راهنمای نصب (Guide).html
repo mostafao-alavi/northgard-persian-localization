@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>راهنمای نصب فارسی‌ساز Northgard (نسخه نهایی v1.2.0)</title>
+<style>
+  body { font-family: Tahoma, "Segoe UI", sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 32px 16px; line-height: 1.9; }
+  .card { max-width: 780px; margin: 0 auto; background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 32px; box-shadow: 0 20px 50px rgba(0,0,0,0.45); }
+  h1 { margin-top: 0; color: #38bdf8; font-size: 24px; border-bottom: 1px solid #334155; padding-bottom: 14px; }
+  h2 { color: #fbbf24; font-size: 18px; margin-top: 28px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .badge { background: #0f172a; border: 1px solid #475569; padding: 4px 12px; border-radius: 999px; font-size: 13px; color: #a5f3fc; }
+  ol { padding-right: 22px; }
+  li { margin-bottom: 10px; }
+  code { background: #0f172a; color: #34d399; padding: 2px 8px; border-radius: 6px; font-family: Consolas, monospace; direction: ltr; unicode-bidi: embed; }
+  .box { background: #0f172a; border-right: 4px solid #38bdf8; padding: 14px 18px; border-radius: 8px; margin: 16px 0; }
+  .warn { border-right-color: #f59e0b; }
+  .ok { border-right-color: #22c55e; }
+  a { color: #38bdf8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #334155; font-size: 13px; color: #94a3b8; text-align: center; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🛡️ راهنمای نصب فارسی‌ساز Northgard: Definitive Edition</h1>
+  <div class="badges">
+    <span class="badge">نسخه نهایی v1.2.0</span>
+    <span class="badge">۱۱٬۰۶۷ رشته فارسی (۱۰۰٪ کامل)</span>
+    <span class="badge">فونت وزیرمتن (Vazirmatn)</span>
+    <span class="badge">متن‌باز (MIT)</span>
+  </div>
+
+  <h2>🚀 مراحل نصب در پوشه بازی (۳۰ ثانیه)</h2>
+  <ol>
+    <li>ابتدا مطمئن شوید بازی <code>Northgard</code> کاملاً <strong>بسته</strong> است.</li>
+    <li>فایل زیپ را استخراج (Extract) کنید و پوشه <code>Language Persian</code> (یا تمام محتویات آن) را داخل <strong>پوشه اصلی بازی</strong> (در کنار <code>Northgard.exe</code> و <code>res.client.pak</code>) کپی کنید.</li>
+    <li>داخل پوشه بازی، روی فایل <code>Install_Persian.bat</code> دوبار کلیک کنید.</li>
+    <li>حدود ۲۰ تا ۳۰ ثانیه صبر کنید تا نصب‌کننده به‌طور خودکار از <code>res.client.pak</code> بکاپ (<code>res.client.pak.bak</code>) بگیرد، فارسی‌ساز را اعمال کند و پیام سبز <code>[SUCCESS]</code> نمایش داده شود.</li>
+    <li>بازی را اجرا کنید (با <code>EOSAuthLauncher.exe</code> یا <code>Northgard.exe</code>) و از مسیر زیر زبان را انتخاب کنید:</li>
+  </ol>
+
+  <div class="box ok">
+    <strong>مسیر فعال‌سازی در بازی:</strong><br>
+    <code>Options → General → Language → Türkçe</code>
+  </div>
+
+  <div class="box warn">
+    <strong>چرا گزینه Türkçe؟</strong><br>
+    به دلیل باگ داخلی بازی Northgard در خواندن <code>export.xml</code> از پوشه زبان‌های سفارشی، کل ترجمه ۱۰۰٪ فارسی (از پایه انگلیسی و با ۰ کلمه ترکی) روی این اسلات قرار گرفته تا <strong>درخت مهارت، قبایل، بخش داستانی و دستاوردها</strong> همگی کامل لود شوند؛ در حالی که زبان انگلیسی و ۱۰ زبان دیگر ۱۰۰٪ دست‌نخورده می‌مانند.
+  </div>
+
+  <h2>📦 چه بخش‌هایی فارسی شده؟ (۱۰۰٪ کامل)</h2>
+  <ul>
+    <li>تمامی منوها، تنظیمات، کلیدهای میانبر، نوتیفیکیشن‌ها و راهنماها</li>
+    <li>همه ۲۲ قبیله، درخت دانش (Lore)، مسیرهای نظامی و ۵۵۲ توانایی</li>
+    <li>۱۰۰٪ هر دو فصل بخش داستانی (<strong>حماسه ریگ</strong> و <strong>صلیب ویدار</strong> — ۱٬۷۳۲ فیلد)</li>
+    <li>حالت‌های فتح سرزمین (Conquest)، بایفراست (Bifröst)، مأموریت‌ها و گنجینه‌ها</li>
+    <li>۱۰۰٪ تمام ۲۸۹ دستاورد (Achievements)، دسته بازی و ویرایشگر نقشه</li>
+  </ul>
+
+  <h2>🔄 حذف فارسی‌ساز و بازگشت به حالت اولیه</h2>
+  <p>هر زمان خواستید بازی به حالت کاملاً اورجینال برگردد، بازی را ببندید و داخل پوشه بازی روی <code>Uninstall_Restore_Original.bat</code> دوبار کلیک کنید.</p>
+
+  <div class="footer">
+    پروژه کاملاً متن‌باز (MIT) • مخزن گیت‌هاب:
+    <a href="https://github.com/mostafao-alavi/northgard-persian-localization" target="_blank">github.com/mostafao-alavi/northgard-persian-localization</a>
+  </div>
+</div>
+</body>
+</html>
